@@ -28,6 +28,20 @@ def slug(s):
     return re.sub(r'[^a-z0-9]+', '-', s).strip('-')[:60]
 
 
+def apercu(c):
+    """URL d'aperçu en largeur standard. Les vignettes d'Openverse (api.openverse.org/…/thumb/) échouent souvent :
+    on repasse par l'original sur Wikimedia ou Flickr quand on le connaît."""
+    m = c.get('url_media') or ''
+    w = re.match(r'https://upload\.wikimedia\.org/wikipedia/commons/([0-9a-f])/([0-9a-f]{2})/([^/]+)$', m)
+    if w and not m.lower().endswith(('.tif', '.tiff', '.webm', '.ogv', '.pdf', '.djvu')):
+        a, b, nom = w.groups()
+        return f'https://upload.wikimedia.org/wikipedia/commons/thumb/{a}/{b}/{nom}/330px-{nom}'
+    if 'staticflickr.com' in m:
+        return re.sub(r'(_[a-z])?\.(jpg|png)$', r'_n.\2', m)
+    url = c.get('url_apercu') or m
+    return re.sub(r'/\d+px-', '/330px-', url)   # largeur standard de Wikimedia
+
+
 def planche(ep, q, cands):
     from PIL import Image, ImageDraw, ImageFont
     cands = [c for c in cands if c['accepte']][:16]
@@ -42,8 +56,7 @@ def planche(ep, q, cands):
         font = ImageFont.load_default()
     for i, c in enumerate(cands):
         x, y = (i % cols) * W, (i // cols) * (H + L)
-        url = c.get('url_apercu') or c.get('url_media') or ''
-        url = re.sub(r'/\d+px-', '/330px-', url)   # largeur standard de Wikimedia
+        url = apercu(c)
         try:
             time.sleep(0.5)
             im = Image.open(io.BytesIO(collecte.get(url, essais=1, brut=True, headers={'Accept': 'image/*'}))).convert('RGB')
@@ -65,6 +78,16 @@ def main():
     fait_f = ep / 'medias' / 'demande-fait.json'
     fait = json.loads(fait_f.read_text()) if fait_f.exists() else {'chercher': [], 'prendre': []}
     echecs_total = 0
+    # « planches_version » : l'augmenter dans demande.json refait toutes les planches depuis candidats.json, sans rechercher
+    if dem.get('planches_version', 0) > fait.get('planches_version', 0):
+        cf = ep / 'medias' / 'candidats.json'
+        cands = json.loads(cf.read_text(encoding='utf-8')) if cf.exists() else {}
+        for r in dem.get('chercher', []):
+            liste = [c for c in cands.values() if c.get('requete') == r['q']]
+            if liste:
+                print(f"planche refaite : {planche(ep, r['q'], liste)}")
+        fait['planches_version'] = dem['planches_version']
+        fait_f.write_text(json.dumps(fait, ensure_ascii=False, indent=1))
     for r in dem.get('chercher', []):
         cle = f"{r['q']}|{r.get('sources', 'commons,openverse,loc')}|{r.get('type', 'image')}"
         if cle in fait['chercher']:

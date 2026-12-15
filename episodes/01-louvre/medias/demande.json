@@ -116,5 +116,42 @@
    "n": 12
   }
  ],
- "prendre": []
+ "prendre": [
+  {
+   "id": "commons:138601914",
+   "nom": "emeraudes-collier",
+   "traitement": "objet"
+  },
+  {
+   "id": "commons:138601911",
+   "nom": "emeraudes-boucles",
+   "traitement": "objet"
+  },
+  {
+   "id": "commons:177011709",
+   "nom": "saphirs-collier",
+   "traitement": "objet"
+  },
+  {
+   "id": "commons:162026565",
+   "nom": "facade-louvre-seine",
+   "traitement": "photo"
+  },
+  {
+   "id": "commons:39076860",
+   "nom": "quai-francois-mitterrand",
+   "traitement": "photo"
+  },
+  {
+   "id": "commons:160411602",
+   "nom": "eugenie-portrait",
+   "traitement": "photo"
+  },
+  {
+   "id": "commons:6958119",
+   "nom": "vitrine-joyaux-couronne",
+   "traitement": "photo"
+  }
+ ],
+ "planches_version": 1
 }
