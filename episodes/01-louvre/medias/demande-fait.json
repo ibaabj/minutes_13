@@ -4,7 +4,22 @@
   "Parure émeraudes Marie-Louise Louvre|commons,openverse|image",
   "Parure saphirs reine Marie-Amélie Louvre|commons,openverse|image",
   "Broche reliquaire Mazarin Louvre|commons,openverse|image",
-  "Louvre quai François-Mitterrand façade|commons,openverse|image"
+  "Louvre quai François-Mitterrand façade|commons,openverse|image",
+  "Galerie d'Apollon Louvre|commons,openverse|image",
+  "Couronne impératrice Eugénie Louvre|commons,openverse|image",
+  "Régent diamant Louvre|commons,openverse|image",
+  "Sancy diamant Louvre|commons,openverse|image",
+  "Pyramide du Louvre|commons,openverse|image",
+  "Grande Galerie Louvre|commons,openverse|image",
+  "Galerie d'Apollon plafond|commons,openverse|image",
+  "Delacroix Apollon vainqueur du serpent Python|commons,openverse|image",
+  "Jardin de l'Infante Louvre|commons,openverse|image",
+  "Aéroport Paris-Charles-de-Gaulle terminal|commons,openverse|image",
+  "Aubervilliers|commons,openverse|image"
  ],
- "prendre": []
+ "prendre": [
+  "emeraudes-collier",
+  "saphirs-collier"
+ ],
+ "planches_version": 1
 }
