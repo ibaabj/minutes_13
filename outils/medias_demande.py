@@ -56,13 +56,20 @@ def planche(ep, q, cands):
         font = ImageFont.load_default()
     for i, c in enumerate(cands):
         x, y = (i % cols) * W, (i // cols) * (H + L)
-        url = apercu(c)
-        try:
-            time.sleep(0.5)
-            im = Image.open(io.BytesIO(collecte.get(url, essais=1, brut=True, headers={'Accept': 'image/*'}))).convert('RGB')
-            im.thumbnail((W - 8, H - 8)); P.paste(im, (x + (W - im.width) // 2, y + (H - im.height) // 2))
-        except Exception as e:
-            d.text((x + 10, y + H // 2), f'aperçu indisponible ({type(e).__name__})', fill=(120, 0, 0), font=font)
+        # plusieurs adresses possibles (vignette reconstruite, vignette de l'API), avec nouvelles tentatives sur 429
+        urls = [u for u in dict.fromkeys([apercu(c), re.sub(r'/\d+px-', '/330px-', c.get('url_apercu') or '')]) if u]
+        err = 'aucune URL'
+        for url in urls:
+            try:
+                time.sleep(1.2)
+                im = Image.open(io.BytesIO(collecte.get(url, essais=2, brut=True, headers={'Accept': 'image/*'}))).convert('RGB')
+                im.thumbnail((W - 8, H - 8)); P.paste(im, (x + (W - im.width) // 2, y + (H - im.height) // 2))
+                err = None; break
+            except Exception as e:
+                err = f'HTTP {e.code}' if hasattr(e, 'code') else type(e).__name__
+        if err:
+            print(f'  aperçu indisponible {c["id"]} : {err}', file=sys.stderr)
+            d.text((x + 10, y + H // 2), f'aperçu indisponible ({err})', fill=(120, 0, 0), font=font)
         d.text((x + 6, y + H + 4), c['id'], fill=(0, 0, 0), font=font)
         d.text((x + 6, y + H + 22), f"{c['licence'][:22]}  {c['taille']}", fill=(60, 60, 60), font=font)
         d.text((x + 6, y + H + 40), c['titre'][:44], fill=(60, 60, 60), font=font)
