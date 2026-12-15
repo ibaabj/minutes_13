@@ -3,7 +3,7 @@
 # Seuls les épisodes dont NOTES-avancement.md coche la VALIDATION 1 et la VALIDATION 2 (ou « mode autonome ») sont compilés.
 # Résultat : une pré-version GitHub « epNN-… » avec le film, le Short, la miniature, youtube.md, NOTES.md,
 # la réécoute de la voix et les images de contrôle. Rien n'est publié sur YouTube.
-# Secrets à créer (Settings > Secrets and variables > Actions) : FISH_API_KEY, FISH_VOICE_ID. Variable facultative : FISH_MODEL.
+# Secret à créer (Settings > Secrets and variables > Actions) : FISH_API_KEY. FISH_VOICE_ID a une valeur par défaut (voix choisie). Variable facultative : FISH_MODEL.
 name: Compiler un épisode
 
 on:
@@ -68,7 +68,8 @@ jobs:
     env:
       EP: episodes/${{ matrix.ep }}
       FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
-      FISH_VOICE_ID: ${{ secrets.FISH_VOICE_ID }}
+      # Voix choisie le 15/12/2026 : « Voix de documentaire » (Fish Audio, publique). Un secret FISH_VOICE_ID la remplace s'il existe.
+      FISH_VOICE_ID: ${{ secrets.FISH_VOICE_ID || 'b6efa2e7896645c28589046c576ddb2e' }}
       FISH_MODEL: ${{ vars.FISH_MODEL }}
     steps:
       - uses: actions/checkout@v4
