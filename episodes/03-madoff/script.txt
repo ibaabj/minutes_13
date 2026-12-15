@@ -1,0 +1,157 @@
+# Minutes 13 — Épisode 03 — Bernard Madoff, la plus grande pyramide de l'histoire
+# Faits : recherche/faits.md (vérifiés le 15/12/2026). Correspondance phrase par phrase : recherche/correspondance.md.
+# Angle : les 64,8 milliards qui n'ont jamais existé, et les alertes que personne n'a voulu entendre.
+# Les fils de Madoff ne sont jamais nommés. Aucun fait à source unique (F14, F29, F30, F73, F86) n'est dit à l'antenne.
+# Les lignes qui commencent par # ne sont pas lues par la voix.
+
+## Accroche
+
+New York. Mercredi 10 décembre 2008. Le soir.
+
+Dans un restaurant mexicain de Manhattan, une société de Wall Street fête la fin de l'année. Les employés sont là. Le patron aussi. Une employée se souviendra seulement qu'il paraissait bien plus silencieux que d'habitude.
+
+Il a ses raisons. Quelques heures plus tôt, dans son appartement, il a dit à ses deux fils une phrase qui tient en quelques mots : « Tout ça n'est qu'un grand mensonge. »
+
+Le lendemain matin, deux agents du FBI sonnent à sa porte. L'un d'eux lui explique qu'il vient voir s'il existe une explication innocente. Réponse du patron : « Il n'y a pas d'explication innocente. »
+
+Ce patron, c'est Bernard Madoff. Ancien président du conseil du Nasdaq. Un pilier de Wall Street. Et l'auteur de la plus grande pyramide financière de l'histoire.
+
+Sur les derniers relevés de ses clients, le total affiché atteint soixante-quatre milliards huit cents millions de dollars. C'est le chiffre qu'on retient. Le problème, c'est que l'essentiel de cette somme n'a jamais existé.
+
+Ici Minutes 13. Aujourd'hui, on ouvre le dossier Madoff. L'histoire d'un homme qui a fabriqué des milliards avec du papier. Et de ceux qui l'avaient vu venir.
+
+## Contexte
+
+Bernard Madoff naît à New York en 1938. Il grandit à Laurelton, un quartier de classe moyenne du Queens.
+
+En 1960, il fonde sa propre société de courtage. Avec ses économies. Une partie vient de ses étés comme maître-nageur.
+
+Et ça marche. Vraiment. Dès 1988, sa société automatise la prise d'ordres : une transaction exécutée en moins de dix secondes. Madoff contribue presque seul à créer ce qu'on appelle le « troisième marché » : des actions de la Bourse de New York échangées en dehors de la Bourse. Au début des années 1970, sa société est déjà l'un des cinq premiers courtiers du Nasdaq.
+
+À partir de 1986, il siège au conseil de l'organisme qui surveille les courtiers. Au début des années 1990, il préside le conseil du Nasdaq. Un poste largement honorifique, selon la presse spécialisée. Mais sur une carte de visite, ça rassure.
+
+Ses bureaux se trouvent dans un immeuble célèbre de Manhattan. Le Lipstick Building. Une tour ovale de trente-quatre étages, en granit rouge, dessinée par Philip Johnson et John Burgee, achevée en 1986. Son surnom vient de sa forme : un tube de rouge à lèvres.
+
+Madoff y occupe trois étages, à partir de 1987. Le dix-septième, le dix-huitième et le dix-neuvième. En haut, le courtage, le vrai, et son bureau. En bas, au dix-septième, une autre activité : la gestion de fortune.
+
+Retiens bien ce dix-septième étage. C'est là que tout se passe.
+
+Car en parallèle du courtage, Madoff gère l'argent de clients. Des fonds spéculatifs. Des banques. Des fondations caritatives. Des écoles. Des fonds de pension. Des particuliers. Beaucoup ne le connaissent même pas : ils passent par des fonds intermédiaires, dits « nourriciers », qui lui confient l'argent de leurs propres clients.
+
+Et ce qu'il leur offre, ce n'est pas des gains spectaculaires. C'est plus rare que ça. C'est la régularité. Selon une revue spécialisée, en mai 2001, ses fonds n'ont perdu de l'argent que quatre mois sur cent trente-neuf. Jamais plus d'un demi-pour cent.
+
+Quatre mois sur cent trente-neuf. Les marchés montent, les marchés baissent. Madoff, lui, monte.
+
+## Le plan
+
+Qu'est-ce qui se passe vraiment au dix-septième étage ?
+
+Madoff l'a dit lui-même, au tribunal. Il n'a jamais fait les investissements promis. Il a gardé l'argent. Et il a fait envoyer aux clients de faux avis d'opérations et de faux relevés.
+
+Sur le papier, il applique une stratégie au nom savant : la « split strike conversion ». Des actions de grandes entreprises, protégées par des options. Dans la réalité, il n'y a pas de stratégie. Quand un client veut récupérer son argent, Madoff le paie avec l'argent versé par d'autres clients.
+
+Ça a un nom. Une pyramide de Ponzi. Du nom de Charles Ponzi, un immigré italien qui promettait des fortunes, à Boston, en 1920, avec des coupons-réponse de la poste. Un journal de Boston avait fini par montrer qu'il n'existait pas assez de ces coupons dans le monde entier pour produire les gains promis.
+
+Une pyramide ne fabrique rien. Elle déplace de l'argent. Et elle tient tant que l'argent qui entre dépasse l'argent qui sort.
+
+Depuis quand ? Là, les versions divergent. Madoff, au tribunal, parle du début des années 1990, pendant une récession, pour satisfaire ses clients « à tout prix ». Son directeur financier, entré dans la société en 1975, et les procureurs, eux, font remonter les fausses opérations aux années 1970.
+
+Pendant ce temps, Madoff reste un notable de la finance. En octobre 2007, lors d'une table ronde sur l'avenir de Wall Street, il a cette phrase : « Dans l'environnement réglementaire actuel, il est pratiquement impossible d'enfreindre les règles. »
+
+Il est bien placé pour le savoir.
+
+## Bascule
+
+Car quelqu'un l'a repéré. Et depuis longtemps.
+
+Il s'appelle Harry Markopolos. À la fin des années 1990, il dirige les investissements d'une société de gestion de Boston. Son patron lui demande de reproduire les résultats de Madoff.
+
+Devant le Congrès américain, Markopolos racontera : « Il m'a fallu cinq minutes. » Cinq minutes pour se douter que c'était faux. Puis environ quatre heures de calculs pour le démontrer.
+
+Ses arguments tiennent en trois points. Un secret obsessionnel. Des rendements impossibles, surtout par leur régularité. Et un volume d'options qui n'existe tout simplement pas sur le marché.
+
+En mai 2000, il alerte la SEC, le gendarme de la Bourse américaine. Huit pages. Il écrit que soit les rendements viennent d'autre chose que la stratégie annoncée, soit tout le fonds n'est qu'une pyramide de Ponzi. En mars 2001, il recommence. En octobre 2005, il envoie un nouveau mémo. Son titre ne laisse aucune place au doute : « Le plus grand fonds spéculatif du monde est une fraude ». Une trentaine de signaux d'alerte.
+
+Il envoie ses rapports sans les signer. Devant le Congrès, il dira que son équipe et lui ont craint pour leur vie.
+
+Il n'est pas seul à douter. En mai 2001, deux articles de presse spécialisée s'étonnent déjà de la régularité des chiffres de Madoff.
+
+Et la SEC ? En 2009, son propre inspecteur général rend un rapport. Le constat est sévère. De juin 1992 à décembre 2008, la SEC a reçu six plaintes sérieuses. Elle a mené trois examens et deux enquêtes. Et elle n'a jamais vérifié les opérations de Madoff auprès d'un tiers indépendant. L'inspecteur général précise qu'il n'a trouvé ni collusion, ni relation inappropriée. Juste un dossier qu'on n'a pas ouvert jusqu'au bout.
+
+Le rapport remonte même à 1992. Cette année-là, la SEC ferme une petite société de placement qui avait confié environ quatre cent quarante et un millions de dollars de plus de trois mille deux cents clients… à Madoff. Les clients sont remboursés. Mais personne ne cherche d'où vient l'argent. Selon l'inspecteur général, une simple demande au dépositaire central des titres aurait eu d'excellentes chances de révéler la pyramide. Dès 1992.
+
+Et puis il y a 2006. Le 19 mai, Madoff témoigne devant la SEC. De son plein gré. Sans avocat. Et il donne lui-même le numéro de son compte au dépositaire central. Il racontera plus tard à l'inspecteur général : « J'ai cru que c'était la fin. Lundi matin, ils appelleront le dépositaire et ce sera fini. » Et il ajoute : « Ce n'est jamais arrivé. »
+
+Il s'en est dit stupéfait. Quand l'escroc lui-même est surpris de ne pas être pris, c'est que quelque chose ne tourne pas rond.
+
+Ce qui va arrêter Madoff, finalement, ce n'est pas un contrôle. C'est la crise.
+
+## La chute
+
+Le 15 septembre 2008, la banque d'affaires Lehman Brothers dépose le bilan. La crise financière s'emballe. Partout, les investisseurs veulent récupérer leur argent.
+
+Et une pyramide ne survit pas à ça. Selon l'accusation, début décembre, Madoff confie à un employé que des clients demandent environ sept milliards de dollars de retraits. Et qu'il peine à réunir l'argent.
+
+Mercredi 10 décembre 2008. Madoff réunit ses deux fils et son frère au bureau. Puis il emmène ses fils dans son appartement de Manhattan.
+
+Là, selon la plainte, il leur avoue tout. La gestion de fortune est une fraude. « Tout ça n'est qu'un grand mensonge. » « En gros, une pyramide de Ponzi géante. » Et encore : « Je suis fini. » « Je n'ai absolument plus rien. »
+
+Il estime lui-même les pertes à au moins cinquante milliards de dollars. Il lui reste, dit-il, deux à trois cents millions. Il veut les distribuer à des employés, à des proches, à des amis choisis. Et ensuite, se rendre. Il demande à ses fils d'attendre environ une semaine.
+
+Ils n'attendent pas. Dans l'après-midi, ils consultent des avocats. Le jour même, ils font leur déposition devant les procureurs fédéraux et la SEC.
+
+Et le soir, Madoff va à la fête de Noël de sa société. Dans le restaurant mexicain.
+
+Jeudi 11 décembre, au matin, les deux agents du FBI se présentent à son appartement. « Il n'y a pas d'explication innocente. » Il est arrêté le jour même. La SEC porte plainte le même jour.
+
+Il ressort sous caution, dix millions de dollars, et il est assigné à résidence. Dans son appartement de Manhattan. Devant son immeuble, les photographes attendent.
+
+Reste à mesurer les dégâts. Sur les derniers relevés, datés du 30 novembre 2008, les clients se croient créanciers de soixante-quatre milliards huit cents millions de dollars. Mais l'argent réellement versé, et perdu, est bien plus faible. Environ dix-sept milliards et demi selon le liquidateur et l'Associated Press. Environ vingt milliards selon l'estimation la plus récente du liquidateur.
+
+La différence, quarante-cinq milliards environ, ce sont des gains qui n'ont jamais existé. Des chiffres imprimés sur des relevés. En 2010, un juge des faillites les qualifiera d'« entièrement fictifs ».
+
+Les victimes, elles, sont bien réelles. Des dizaines de milliers de personnes dans plus de cent vingt pays. Deux grandes fondations, qui avaient presque tout placé chez Madoff, annoncent en décembre 2008 qu'elles arrêtent leurs dons et vont fermer. En Europe, plusieurs grandes banques découvrent que des fonds proposés à leurs clients avaient confié des centaines de millions, voire des milliards, à Madoff.
+
+## Verdict
+
+Le 12 mars 2009, au tribunal fédéral de Manhattan, Bernard Madoff plaide coupable. Onze chefs d'accusation : fraude boursière, fraude postale, blanchiment, parjure, faux documents… Il n'a passé aucun accord avec le parquet. Le juge Denny Chin révoque sa liberté sous caution. Il part directement en prison.
+
+Dans sa déclaration, il dit : « Je savais que ce que je faisais était mal, et même criminel. » Il se dit profondément désolé et honteux. Il explique qu'il avait cru que tout s'arrêterait vite, et qu'il pourrait s'en sortir, lui et ses clients.
+
+Le 26 juin, le juge ordonne la confiscation de cent soixante-dix milliards huit cents millions de dollars. Ce n'est pas la somme volée. C'est tout l'argent qui est passé par la fraude.
+
+Le 29 juin 2009, la peine tombe. La défense demandait douze ans. Les services de probation, cinquante. Le juge Chin prononce cent cinquante ans de prison. Le maximum. Il qualifie la fraude d'« extraordinairement maléfique ». Madoff a soixante et onze ans. Neuf victimes ont témoigné à l'audience.
+
+Le juge relève un autre détail. Dans les affaires financières, les condamnés reçoivent d'habitude des lettres de soutien. De proches, d'amis, de collègues. Pour Madoff, aucune. « L'absence d'un tel soutien, dit le juge, en dit long. »
+
+Le 14 juillet 2009, il arrive à la prison fédérale de Butner, en Caroline du Nord. Détenu numéro 61727-054.
+
+Et il n'était pas seul. Son frère, directeur de la conformité de la société, est condamné en 2012 à dix ans de prison. En 2014, cinq anciens employés sont condamnés à des peines de deux ans et demi à dix ans. Son directeur financier, qui avait plaidé coupable et témoigné contre eux, meurt en 2015 avant d'être condamné.
+
+Quant à l'auditeur chargé de vérifier les comptes de cette fortune de plusieurs milliards, il travaillait dans un petit cabinet de banlieue. Deux associés, dont un seul en activité. Et une secrétaire à temps partiel. Il plaide coupable, coopère, et il est condamné à un an de détention à domicile.
+
+Ses deux fils, eux, qui travaillaient dans le courtage légal et qui l'ont dénoncé, n'ont jamais été poursuivis.
+
+En 2020, gravement malade des reins, Madoff demande une libération pour raisons humanitaires. Le juge Chin refuse. Son intention, écrit-il, était qu'il passe le reste de sa vie en prison.
+
+Bernard Madoff meurt le 14 avril 2021, à quatre-vingt-deux ans, au centre médical de la prison de Butner.
+
+## Leçon
+
+Et l'argent ? Depuis décembre 2008, un liquidateur, Irving Picard, le cherche. Il est toujours en poste. Fin novembre 2026, il avait récupéré ou obtenu par accord environ quinze milliards et demi de dollars. Auprès de banques, de fonds intermédiaires, et de clients qui avaient retiré plus qu'ils n'avaient versé.
+
+En 2010, la succession d'un des plus gros investisseurs de Madoff accepte de rendre sept milliards deux cents millions de dollars. La plus grosse confiscation de l'histoire des États-Unis, selon le parquet. En 2014, la banque JPMorgan Chase, par laquelle transitait l'argent de Madoff, accepte une confiscation d'un milliard sept cents millions, pour ne pas avoir signalé d'activité suspecte.
+
+Après dix-sept distributions, les clients directs ont récupéré au moins soixante-douze pour cent de ce qu'ils avaient réellement versé. Un second fonds, créé par le ministère de la Justice pour les autres victimes, a versé plus de quatre milliards trois cents millions de dollars à quarante mille neuf cent trente victimes, dans cent vingt-sept pays. En moyenne, quatre-vingt-treize pour cent de leurs pertes.
+
+Ce fonds est dirigé par Richard Breeden. Un ancien président de la SEC. L'institution qui était passée à côté aura au moins aidé à rendre l'argent.
+
+En novembre 2009, les biens saisis de Madoff sont vendus aux enchères au profit des victimes. Sa veste de baseball des New York Mets, estimée à sept cent vingt dollars au plus, part pour quatorze mille cinq cents. La seule chose de Madoff qui ait vraiment pris de la valeur.
+
+Reste la leçon. Le signal d'alerte n'était pas que Madoff gagnait beaucoup. C'est qu'il gagnait tout le temps. Mois après mois. Année après année. Dès 2001, Markopolos écrivait que ses chiffres étaient vraiment trop beaux pour être vrais.
+
+Un homme a eu besoin de cinq minutes pour avoir un doute. Il a fallu seize ans de plaintes pour que le doute devienne une enquête. Et c'est une crise mondiale qui a fini par faire le travail.
+
+Alors la prochaine fois qu'on te promet des gains sans jamais une mauvaise année, pense au dix-septième étage du Lipstick Building.
+
+Le crime paie… jusqu'au jour où il envoie la facture.
