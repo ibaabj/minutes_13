@@ -1,0 +1,90 @@
+{
+ "fps": 30,
+ "total": 28642,
+ "duree_s": 954.746,
+ "source": "estimation",
+ "taille": "1920x1080",
+ "scenes": [
+  {
+   "nom": "intro",
+   "fichier": "scenes/intro.html",
+   "de": 0,
+   "a": 90,
+   "chapitre": null,
+   "titre": null,
+   "debut_s": 0
+  },
+  {
+   "nom": "ch1",
+   "fichier": "scenes/ch1.html",
+   "de": 90,
+   "a": 1935,
+   "chapitre": 1,
+   "titre": "Un dimanche matin",
+   "debut_s": 3
+  },
+  {
+   "nom": "ch2",
+   "fichier": "scenes/ch2.html",
+   "de": 1935,
+   "a": 7750,
+   "chapitre": 2,
+   "titre": "La galerie d'Apollon",
+   "debut_s": 64.5
+  },
+  {
+   "nom": "ch3",
+   "fichier": "scenes/ch3.html",
+   "de": 7750,
+   "a": 12287,
+   "chapitre": 3,
+   "titre": "Le plan",
+   "debut_s": 258.33
+  },
+  {
+   "nom": "ch4",
+   "fichier": "scenes/ch4.html",
+   "de": 12287,
+   "a": 17018,
+   "chapitre": 4,
+   "titre": "Huit minutes",
+   "debut_s": 409.57
+  },
+  {
+   "nom": "ch5",
+   "fichier": "scenes/ch5.html",
+   "de": 17018,
+   "a": 22619,
+   "chapitre": 5,
+   "titre": "Les traces",
+   "debut_s": 567.27
+  },
+  {
+   "nom": "ch6",
+   "fichier": "scenes/ch6.html",
+   "de": 22619,
+   "a": 25886,
+   "chapitre": 6,
+   "titre": "Le butin",
+   "debut_s": 753.97
+  },
+  {
+   "nom": "ch7",
+   "fichier": "scenes/ch7.html",
+   "de": 25886,
+   "a": 28419,
+   "chapitre": 7,
+   "titre": "La facture",
+   "debut_s": 862.87
+  },
+  {
+   "nom": "fin",
+   "fichier": "scenes/fin.html",
+   "de": 28419,
+   "a": 28642,
+   "chapitre": null,
+   "titre": null,
+   "debut_s": 947.3
+  }
+ ]
+}

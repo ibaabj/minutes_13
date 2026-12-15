@@ -1,0 +1,1427 @@
+{
+ "episode": 1,
+ "titre": "Le casse des bijoux de la Couronne au Louvre",
+ "rubrique": "Braquages et vols",
+ "_aide": "Chaque plan commence sur le mot « mot » (copié du script). Médias relatifs à medias/. Types : voir motion-studio/gabarits.js. Les chiffres affichés viennent tous du script (donc de faits.md).",
+ "chapitres": [
+  {
+   "titre": "Un dimanche matin",
+   "note": "19.10.2025",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "Le musée le plus visité",
+     "type": "heure",
+     "heure": "9 h 00",
+     "date": "Dimanche 19 octobre 2025",
+     "lieu": "ouverture du Louvre"
+    },
+    {
+     "mot": "Disons que tu es agent",
+     "type": "photo",
+     "img": "images/traitees/louvre-pyramide.jpg",
+     "legende": "Musée du Louvre",
+     "date": "Paris",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Les premiers visiteurs entrent",
+     "type": "photo",
+     "img": "images/traitees/louvre-grande-galerie.jpg",
+     "legende": "Le Louvre",
+     "date": "salles du musée",
+     "mouvement": "gauche"
+    },
+    {
+     "mot": "Certains filent vers la Joconde",
+     "type": "photo",
+     "img": "images/traitees/joconde.jpg",
+     "mise": "tirage",
+     "legende": "La Joconde",
+     "date": "Léonard de Vinci"
+    },
+    {
+     "mot": "Sauf que dehors",
+     "type": "photo",
+     "img": "images/traitees/louvre-facade-seine.jpg",
+     "legende": "Le Louvre, côté Seine",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Un camion avec une nacelle",
+     "type": "mot",
+     "etiquette": "Véhicule",
+     "texte": "Camion-nacelle",
+     "note": "plateforme qui monte"
+    },
+    {
+     "mot": "À bord, deux hommes",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 2,
+     "etiquette": "Deux hommes",
+     "statut": "en gilets de chantier"
+    },
+    {
+     "mot": "Vers neuf heures trente, la nacelle",
+     "type": "heure",
+     "heure": "9 h 30",
+     "date": "19.10.2025",
+     "lieu": "la nacelle monte"
+    },
+    {
+     "mot": "Vers neuf heures trente-huit",
+     "type": "heure",
+     "heure": "9 h 38",
+     "date": "19.10.2025",
+     "lieu": "tout est fini"
+    },
+    {
+     "mot": "Huit bijoux de la Couronne",
+     "type": "D4",
+     "titre": "Bijoux de la Couronne disparus",
+     "objets": [
+      {
+       "img": "images/traitees/diademe-eugenie.png",
+       "icone": "couronne",
+       "nom": "Diadème d'Eugénie",
+       "date": "perles"
+      },
+      {
+       "img": "images/traitees/noeud-corsage.png",
+       "icone": "diamant",
+       "nom": "Grand nœud",
+       "date": "de corsage"
+      },
+      {
+       "img": "images/traitees/collier-emeraudes.png",
+       "icone": "diamant",
+       "nom": "Collier",
+       "date": "émeraudes"
+      },
+      {
+       "img": "images/traitees/diademe-saphirs.png",
+       "icone": "couronne",
+       "nom": "Diadème",
+       "date": "saphirs"
+      }
+     ]
+    },
+    {
+     "mot": "Estimation du musée",
+     "type": "chiffre",
+     "valeur": 88,
+     "unite": "millions d'euros",
+     "legende": "estimation du musée"
+    },
+    {
+     "mot": "Et la question qui va occuper",
+     "type": "C3",
+     "phrase": "Huit bijoux. Aucune trace."
+    },
+    {
+     "mot": "Ici Minutes 13",
+     "type": "mot",
+     "etiquette": "Minutes 13 — dossier n° 01",
+     "texte": "Le casse du Louvre",
+     "rouge": true
+    }
+   ]
+  },
+  {
+   "titre": "La galerie d'Apollon",
+   "note": "1661",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "Au premier étage du Louvre",
+     "type": "photo",
+     "img": "images/traitees/galerie-apollon.jpg",
+     "legende": "Galerie d'Apollon",
+     "date": "aile Denon, premier étage",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Après un incendie",
+     "type": "frise",
+     "titre": "Galerie d'Apollon",
+     "evts": [
+      {
+       "t": "1661",
+       "l": "incendie, reconstruction"
+      },
+      {
+       "t": "XIXe s.",
+       "l": "Delacroix peint le plafond"
+      },
+      {
+       "t": "1887",
+       "l": "les diamants de la Couronne"
+      }
+     ]
+    },
+    {
+     "mot": "L'architecte Le Vau",
+     "type": "photo",
+     "img": "images/traitees/apollon-plafond.jpg",
+     "legende": "Le décor de la galerie",
+     "date": "Le Vau, Le Brun",
+     "mouvement": "arriere"
+    },
+    {
+     "mot": "Il faut attendre le milieu",
+     "type": "photo",
+     "img": "images/traitees/delacroix-apollon.jpg",
+     "mise": "tirage",
+     "legende": "Eugène Delacroix",
+     "date": "centre du plafond"
+    },
+    {
+     "mot": "Depuis 1887, cette galerie",
+     "type": "mot",
+     "etiquette": "Troisième République",
+     "texte": "Vente de 1887",
+     "note": "presque tout est vendu"
+    },
+    {
+     "mot": "Elle garde quelques pièces",
+     "type": "photo",
+     "img": "images/traitees/regent.jpg",
+     "mise": "tirage",
+     "legende": "Le Régent",
+     "date": "diamant"
+    },
+    {
+     "mot": "un diamant d'environ cent quarante",
+     "type": "chiffre",
+     "valeur": 140,
+     "prefixe": "≈ ",
+     "unite": "carats",
+     "legende": "le Régent"
+    },
+    {
+     "mot": "Depuis, le Louvre rachète",
+     "type": "D3",
+     "icone": "diamant",
+     "legende": "rachetés un par un"
+    },
+    {
+     "mot": "Le 19 octobre 2025, il y a donc",
+     "type": "D4",
+     "titre": "Galerie d'Apollon, 19.10.2025",
+     "objets": [
+      {
+       "img": "images/traitees/regent.png",
+       "icone": "diamant",
+       "nom": "Le Régent",
+       "date": "≈ 140 carats"
+      },
+      {
+       "img": "images/traitees/sancy.png",
+       "icone": "diamant",
+       "nom": "Le Sancy",
+       "date": "≈ 55 carats"
+      },
+      {
+       "icone": "couronne",
+       "nom": "Parures",
+       "date": "XIXe siècle"
+      }
+     ]
+    },
+    {
+     "mot": "Il y a la parure d'émeraudes",
+     "type": "photo",
+     "img": "images/traitees/parure-emeraudes.jpg",
+     "mise": "tirage",
+     "legende": "Parure d'émeraudes",
+     "date": "Marie-Louise, 1810"
+    },
+    {
+     "mot": "Il y a la parure de saphirs",
+     "type": "photo",
+     "img": "images/traitees/parure-saphirs.jpg",
+     "mise": "tirage",
+     "legende": "Parure de saphirs",
+     "date": "achetée en 1985"
+    },
+    {
+     "mot": "Et il y a les bijoux de l'impératrice",
+     "type": "photo",
+     "img": "images/traitees/diademe-eugenie.jpg",
+     "legende": "Diadème de l'impératrice Eugénie",
+     "date": "revenu en 1992",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Un diadème de deux cent douze",
+     "type": "chiffre",
+     "valeur": 212,
+     "unite": "perles",
+     "legende": "et près de 2 000 diamants"
+    },
+    {
+     "mot": "Une immense broche en forme",
+     "type": "photo",
+     "img": "images/traitees/noeud-corsage.jpg",
+     "mise": "tirage",
+     "legende": "Grand nœud de corsage",
+     "date": "vendu en 1887"
+    },
+    {
+     "mot": "Le Louvre l'a rachetée en 2008",
+     "type": "chiffre",
+     "valeur": 6720000,
+     "unite": "€",
+     "legende": "racheté par le Louvre en 2008"
+    },
+    {
+     "mot": "Et enfin, la couronne",
+     "type": "photo",
+     "img": "images/traitees/couronne-eugenie.jpg",
+     "legende": "Couronne de l'impératrice Eugénie",
+     "date": "au Louvre depuis 1988",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Cinquante-six émeraudes",
+     "type": "chiffre",
+     "valeur": 1300,
+     "prefixe": "+ de ",
+     "unite": "diamants",
+     "legende": "56 émeraudes, 8 aigles d'or"
+    },
+    {
+     "mot": "Ils ont même déjà été volés",
+     "type": "frise",
+     "titre": "Déjà volés",
+     "evts": [
+      {
+       "t": "1792",
+       "l": "le Garde-Meuble pillé"
+      },
+      {
+       "t": "1793",
+       "l": "le Régent retrouvé"
+      },
+      {
+       "t": "1976",
+       "l": "l'épée de Charles X"
+      }
+     ]
+    },
+    {
+     "mot": "En septembre 1792",
+     "type": "photo",
+     "img": "images/traitees/garde-meuble.jpg",
+     "legende": "Le Garde-Meuble",
+     "date": "pillé en septembre 1792",
+     "mouvement": "droite"
+    },
+    {
+     "mot": "Et en 1976",
+     "type": "mot",
+     "etiquette": "1976 — galerie d'Apollon",
+     "texte": "L'épée du sacre",
+     "note": "jamais retrouvée"
+    },
+    {
+     "mot": "Autrement dit",
+     "type": "D3",
+     "icone": "porte"
+    },
+    {
+     "mot": "Et il y a un détail",
+     "type": "mot",
+     "etiquette": "Audit de sécurité, 2018",
+     "texte": "Van Cleef & Arpels"
+    },
+    {
+     "mot": "Selon Le Monde, ce rapport",
+     "type": "D2",
+     "titre": "Audit 2018, selon Le Monde",
+     "blocs": [
+      {
+       "t": "Balcon côté Seine",
+       "s": "un point faible",
+       "i": "porte"
+      },
+      {
+       "t": "Nacelle",
+       "s": "risque d'intrusion",
+       "i": "echelle"
+      }
+     ]
+    },
+    {
+     "mot": "Après cet audit",
+     "type": "frise",
+     "titre": "Après l'audit",
+     "evts": [
+      {
+       "t": "2018",
+       "l": "audit"
+      },
+      {
+       "t": "ensuite",
+       "l": "nouvelles vitrines"
+      },
+      {
+       "t": "2021",
+       "l": "nouvelle direction"
+      },
+      {
+       "t": "oct. 2025",
+       "l": "rapport découvert après le vol"
+      }
+     ]
+    },
+    {
+     "mot": "Retiens bien ce balcon",
+     "type": "photo",
+     "img": "images/traitees/balcon-apollon.jpg",
+     "legende": "Le balcon, côté Seine",
+     "c4": {
+      "x": 50,
+      "y": 45
+     },
+     "mouvement": "avant"
+    }
+   ]
+  },
+  {
+   "titre": "Le plan",
+   "note": "10.10.2025",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "Le 10 octobre 2025, dans",
+     "type": "D6",
+     "titre": "Val-d'Oise, au nord de Paris",
+     "centre": [
+      2.43,
+      48.955
+     ],
+     "zoom": 82000,
+     "points": [
+      {
+       "lon": 2.3376,
+       "lat": 48.8606,
+       "l": "Paris, Louvre",
+       "g": true
+      },
+      {
+       "lon": 2.505,
+       "lat": 49.0436,
+       "l": "Louvres",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Louvres. Avec un s.",
+     "type": "mot",
+     "etiquette": "Commune du Val-d'Oise",
+     "texte": "Louvres",
+     "note": "≠ Louvre",
+     "rouge": true
+    },
+    {
+     "mot": "Là-bas, le propriétaire",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 2,
+     "etiquette": "Deux hommes",
+     "statut": "repartent avec le camion"
+    },
+    {
+     "mot": "Le prétexte du rendez-vous",
+     "type": "D2",
+     "titre": "Deux versions",
+     "blocs": [
+      {
+       "t": "Fausse location",
+       "s": "selon la procureure",
+       "i": "document"
+      },
+      {
+       "t": "Petite annonce",
+       "s": "selon franceinfo",
+       "i": "telephone"
+      }
+     ]
+    },
+    {
+     "mot": "Pourquoi une nacelle",
+     "type": "photo",
+     "img": "images/traitees/balcon-apollon.jpg",
+     "mise": "tirage",
+     "legende": "La porte-fenêtre du balcon",
+     "date": "galerie d'Apollon"
+    },
+    {
+     "mot": "Et ce balcon, justement",
+     "type": "D3",
+     "icone": "oeil"
+    },
+    {
+     "mot": "Pour répondre, il y a un document",
+     "type": "mot",
+     "etiquette": "Cour des comptes",
+     "texte": "Rapport sur le Louvre",
+     "note": "publié après le vol"
+    },
+    {
+     "mot": "En 2024, seules trente-neuf",
+     "type": "chiffre",
+     "valeur": 39,
+     "unite": "%",
+     "legende": "des salles ont au moins une caméra (2024)"
+    },
+    {
+     "mot": "Dans l'aile Denon",
+     "type": "chiffre",
+     "valeur": 1,
+     "prefixe": "+ d'",
+     "unite": "salle sur 3",
+     "legende": "sans caméra, aile Denon"
+    },
+    {
+     "mot": "Le grand plan de sûreté",
+     "type": "chiffre",
+     "de": 29,
+     "valeur": 83,
+     "unite": "millions d'euros",
+     "legende": "plan de sûreté : 29 M€ estimés en 2019"
+    },
+    {
+     "mot": "Entre 2018 et 2024",
+     "type": "chiffre",
+     "valeur": 3,
+     "unite": "millions d'euros",
+     "legende": "investis entre 2018 et 2024"
+    },
+    {
+     "mot": "Et les travaux ne doivent pas",
+     "type": "mot",
+     "etiquette": "Fin prévue des travaux",
+     "texte": "2032"
+    },
+    {
+     "mot": "Pour la Cour, le musée",
+     "type": "mot",
+     "etiquette": "Selon la Cour des comptes",
+     "texte": "Priorité au visible"
+    },
+    {
+     "mot": "Il y a autre chose",
+     "type": "D3",
+     "icone": "grille",
+     "legende": "une grille protégeait la porte-fenêtre"
+    },
+    {
+     "mot": "Elle a été retirée",
+     "type": "frise",
+     "titre": "La grille",
+     "evts": [
+      {
+       "t": "début 2000",
+       "l": "retirée"
+      },
+      {
+       "t": "2018",
+       "l": "rénovation : pas remise"
+      }
+     ]
+    },
+    {
+     "mot": "Reste la mise en scène",
+     "type": "D4",
+     "titre": "La mise en scène",
+     "objets": [
+      {
+       "icone": "camion",
+       "nom": "Camion-nacelle",
+       "date": "pris à Louvres"
+      },
+      {
+       "icone": "gilet",
+       "nom": "Gilets de chantier",
+       "date": "selon la présidente"
+      },
+      {
+       "icone": "scooter",
+       "nom": "Deux scooters",
+       "date": "pour la fuite"
+      }
+     ]
+    },
+    {
+     "mot": "Le commando compte quatre",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 4,
+     "etiquette": "Le commando",
+     "statut": "quatre hommes, selon les médias"
+    },
+    {
+     "mot": "Deux vont monter",
+     "type": "D2",
+     "titre": "Le plan",
+     "blocs": [
+      {
+       "t": "Nacelle",
+       "s": "deux hommes montent",
+       "i": "echelle"
+      },
+      {
+       "t": "Balcon",
+       "s": "porte-fenêtre",
+       "i": "porte"
+      },
+      {
+       "t": "Vitrines",
+       "s": "galerie d'Apollon",
+       "i": "diamant"
+      },
+      {
+       "t": "Fuite",
+       "s": "deux scooters",
+       "i": "scooter"
+      }
+     ]
+    },
+    {
+     "mot": "Le jour ? Un dimanche",
+     "type": "heure",
+     "heure": "9 h 00",
+     "date": "Un dimanche",
+     "lieu": "juste après l'ouverture"
+    },
+    {
+     "mot": "Voilà le plan",
+     "type": "C3",
+     "phrase": "Simple n'est pas discret."
+    },
+    {
+     "mot": "Mais dans ce genre d'affaire",
+     "type": "D3",
+     "icone": "loupe"
+    }
+   ]
+  },
+  {
+   "titre": "Huit minutes",
+   "note": "9 h 34",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "Le camion est en place",
+     "type": "photo",
+     "img": "images/traitees/louvre-facade-seine.jpg",
+     "legende": "Le quai",
+     "date": "au pied de la galerie d'Apollon",
+     "mouvement": "droite"
+    },
+    {
+     "mot": "La nacelle monte jusqu'au",
+     "type": "D2",
+     "titre": "19 octobre 2025",
+     "blocs": [
+      {
+       "t": "Nacelle",
+       "s": "9 h 30",
+       "i": "echelle"
+      },
+      {
+       "t": "Galerie",
+       "s": "9 h 34",
+       "i": "porte"
+      },
+      {
+       "t": "Vitrines",
+       "s": "deux fracturées",
+       "i": "diamant"
+      },
+      {
+       "t": "Fuite",
+       "s": "9 h 38",
+       "i": "scooter"
+      }
+     ]
+    },
+    {
+     "mot": "Ils attaquent la porte-fenêtre",
+     "type": "heure",
+     "heure": "9 h 34",
+     "date": "19.10.2025",
+     "lieu": "dans la galerie"
+    },
+    {
+     "mot": "Selon la présidente du Louvre, l'alarme",
+     "type": "mot",
+     "etiquette": "9 h 34, selon la présidente",
+     "texte": "Alarme",
+     "note": "porte-fenêtre",
+     "rouge": true
+    },
+    {
+     "mot": "À l'intérieur, il y a des visiteurs",
+     "type": "photo",
+     "img": "images/traitees/galerie-apollon.jpg",
+     "cadrage": {
+      "x": 50,
+      "y": 60
+     },
+     "mouvement": "gauche"
+    },
+    {
+     "mot": "Cinq sont dans la salle",
+     "type": "chiffre",
+     "valeur": 5,
+     "unite": "agents",
+     "legende": "dans la salle et les espaces voisins"
+    },
+    {
+     "mot": "Neuf heures trente-cinq : appel",
+     "type": "frise",
+     "titre": "Alerte",
+     "evts": [
+      {
+       "t": "9 h 35",
+       "l": "appel au commissariat"
+      },
+      {
+       "t": "9 h 36",
+       "l": "alerte à la préfecture de police"
+      },
+      {
+       "t": "9 h 37",
+       "l": "portes fermées"
+      }
+     ]
+    },
+    {
+     "mot": "Des vitrines de haute sécurité",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "de haute sécurité, selon le ministère"
+    },
+    {
+     "mot": "Selon la présidente du Louvre, le verre",
+     "type": "mot",
+     "etiquette": "Le verre des vitrines",
+     "texte": "Fendu",
+     "note": "pas brisé"
+    },
+    {
+     "mot": "De la parure de saphirs",
+     "type": "D4",
+     "titre": "Parure de saphirs",
+     "objets": [
+      {
+       "img": "images/traitees/diademe-saphirs.png",
+       "icone": "couronne",
+       "nom": "Diadème",
+       "date": "saphirs"
+      },
+      {
+       "img": "images/traitees/collier-saphirs.png",
+       "icone": "diamant",
+       "nom": "Collier",
+       "date": "saphirs"
+      },
+      {
+       "icone": "diamant",
+       "nom": "Une boucle d'oreille",
+       "date": "une seule"
+      }
+     ]
+    },
+    {
+     "mot": "De la parure d'émeraudes",
+     "type": "D4",
+     "titre": "Parure d'émeraudes",
+     "objets": [
+      {
+       "img": "images/traitees/collier-emeraudes.png",
+       "icone": "diamant",
+       "nom": "Collier",
+       "date": "émeraudes"
+      },
+      {
+       "icone": "diamant",
+       "nom": "Boucles d'oreilles",
+       "date": "une ou deux, selon la source"
+      }
+     ]
+    },
+    {
+     "mot": "La broche dite reliquaire",
+     "type": "photo",
+     "img": "images/traitees/broche-reliquaire.jpg",
+     "mise": "tirage",
+     "legende": "Broche reliquaire",
+     "date": "diamants légués par Mazarin"
+    },
+    {
+     "mot": "Le diadème de perles",
+     "type": "photo",
+     "img": "images/traitees/diademe-eugenie.jpg",
+     "cadrage": {
+      "x": 40,
+      "y": 50
+     },
+     "legende": "Diadème de perles",
+     "date": "impératrice Eugénie",
+     "mouvement": "droite"
+    },
+    {
+     "mot": "Et son grand nœud",
+     "type": "chiffre",
+     "valeur": 2400,
+     "prefixe": "+ de ",
+     "unite": "diamants",
+     "legende": "grand nœud de corsage"
+    },
+    {
+     "mot": "Huit objets",
+     "type": "chiffre",
+     "valeur": 8,
+     "unite": "objets",
+     "legende": "et une neuvième pièce : la couronne"
+    },
+    {
+     "mot": "Neuf heures trente-huit. Les deux",
+     "type": "heure",
+     "heure": "9 h 38",
+     "date": "19.10.2025",
+     "lieu": "fuite en scooter"
+    },
+    {
+     "mot": "Combien de temps a duré",
+     "type": "D2",
+     "titre": "Combien de temps ?",
+     "blocs": [
+      {
+       "t": "≈ 4 min",
+       "s": "ministre de la Culture",
+       "i": "chrono"
+      },
+      {
+       "t": "7 min",
+       "s": "ministre de l'Intérieur",
+       "i": "chrono"
+      },
+      {
+       "t": "< 4 min",
+       "s": "présidente du Louvre",
+       "i": "chrono"
+      },
+      {
+       "t": "≈ 8 min",
+       "s": "nacelle → fuite",
+       "i": "chrono"
+      }
+     ]
+    },
+    {
+     "mot": "Pendant ce temps, la Joconde",
+     "type": "photo",
+     "img": "images/traitees/regent.jpg",
+     "legende": "Le Régent",
+     "date": "resté dans sa vitrine",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Le casse du siècle",
+     "type": "C3",
+     "phrase": "En plein jour, au cœur de Paris."
+    },
+    {
+     "mot": "Mais en bas",
+     "type": "D3",
+     "icone": "couronne"
+    }
+   ]
+  },
+  {
+   "titre": "Les traces",
+   "note": "189 scellés",
+   "humeur": "chute",
+   "plans": [
+    {
+     "mot": "Dans la fuite, les voleurs",
+     "type": "photo",
+     "img": "images/traitees/couronne-eugenie.jpg",
+     "c2": true,
+     "legende": "Couronne d'Eugénie",
+     "date": "retrouvée au pied du musée"
+    },
+    {
+     "mot": "Deuxième chose",
+     "type": "D3",
+     "icone": "camion",
+     "legende": "le camion ne brûle pas"
+    },
+    {
+     "mot": "Troisième chose",
+     "type": "D4",
+     "titre": "Abandonné sur place",
+     "objets": [
+      {
+       "icone": "disqueuse",
+       "nom": "Deux disqueuses"
+      },
+      {
+       "icone": "chalumeau",
+       "nom": "Un chalumeau"
+      },
+      {
+       "icone": "bidon",
+       "nom": "De l'essence"
+      },
+      {
+       "icone": "talkie",
+       "nom": "Un talkie-walkie"
+      },
+      {
+       "icone": "casque",
+       "nom": "Un casque"
+      }
+     ]
+    },
+    {
+     "mot": "Et puis, il y a la caméra",
+     "type": "D3",
+     "icone": "camera"
+    },
+    {
+     "mot": "Quelques jours après le vol",
+     "type": "D2",
+     "titre": "Une caméra, deux versions",
+     "blocs": [
+      {
+       "t": "Au Sénat",
+       "s": "tournée vers l'ouest",
+       "i": "camera"
+      },
+      {
+       "t": "L'inspection",
+       "s": "elle a filmé la scène",
+       "i": "camera"
+      }
+     ]
+    },
+    {
+     "mot": "Selon ses auteurs, une caméra",
+     "type": "photo",
+     "img": "images/traitees/jardin-infante.jpg",
+     "legende": "Jardin de l'Infante",
+     "date": "Louvre",
+     "mouvement": "gauche"
+    },
+    {
+     "mot": "Seulement voilà",
+     "type": "heure",
+     "heure": "9 h 38",
+     "date": "19.10.2025",
+     "lieu": "les images s'affichent enfin"
+    },
+    {
+     "mot": "Devant les députés",
+     "type": "D5",
+     "source": "audition de l'IGAC, Assemblée nationale, 2026",
+     "citation": "On dit qu'à trente secondes près, les agents de Securitas ou les policiers auraient pu empêcher la fuite des voleurs.",
+     "surligne": "à trente secondes près"
+    },
+    {
+     "mot": "Côté police",
+     "type": "D2",
+     "titre": "L'enquête",
+     "blocs": [
+      {
+       "t": "BRB",
+       "s": "répression du banditisme",
+       "i": "loupe"
+      },
+      {
+       "t": "OCBC",
+       "s": "trafic des biens culturels",
+       "i": "tableau"
+      }
+     ]
+    },
+    {
+     "mot": "Une centaine d'enquêteurs",
+     "type": "chiffre",
+     "valeur": 189,
+     "unite": "scellés",
+     "legende": "et 150 prélèvements, selon la procureure"
+    },
+    {
+     "mot": "Et l'ADN parle",
+     "type": "mot",
+     "etiquette": "Selon la procureure",
+     "texte": "ADN",
+     "note": "scooter, vitrine",
+     "rouge": true
+    },
+    {
+     "mot": "Samedi 25 octobre",
+     "type": "heure",
+     "heure": "≈ 20 h",
+     "date": "Samedi 25 octobre 2025",
+     "lieu": "aéroport de Roissy-Charles-de-Gaulle"
+    },
+    {
+     "mot": "Il s'apprêtait à partir",
+     "type": "photo",
+     "img": "images/traitees/roissy.jpg",
+     "legende": "Aéroport de Roissy-Charles-de-Gaulle",
+     "mouvement": "droite"
+    },
+    {
+     "mot": "Quarante minutes plus tard",
+     "type": "D6",
+     "titre": "25 octobre 2025",
+     "centre": [
+      2.46,
+      48.962
+     ],
+     "zoom": 70000,
+     "points": [
+      {
+       "lon": 2.5479,
+       "lat": 49.0097,
+       "l": "Roissy"
+      },
+      {
+       "lon": 2.3821,
+       "lat": 48.9146,
+       "l": "Aubervilliers",
+       "rouge": true,
+       "g": true
+      }
+     ]
+    },
+    {
+     "mot": "Le 29 octobre",
+     "type": "C1",
+     "nombre": 2,
+     "etiquette": "Suspects n° 1 et 2",
+     "statut": "mis en examen — présumés innocents"
+    },
+    {
+     "mot": "Le soir même",
+     "type": "C1",
+     "nombre": 2,
+     "etiquette": "Suspects n° 3 et 4",
+     "statut": "un homme et une femme mis en examen ; ils contestent"
+    },
+    {
+     "mot": "Le 25 novembre",
+     "type": "D6",
+     "titre": "25 novembre 2025",
+     "centre": [
+      1.0,
+      48.5
+     ],
+     "zoom": 5200,
+     "pays": [
+      "France"
+     ],
+     "points": [
+      {
+       "lon": 2.3522,
+       "lat": 48.8566,
+       "l": "Paris"
+      },
+      {
+       "lon": -0.7734,
+       "lat": 48.0706,
+       "l": "Laval",
+       "rouge": true,
+       "g": true
+      }
+     ]
+    },
+    {
+     "mot": "Bilan : cinq personnes",
+     "type": "D2",
+     "titre": "Bilan",
+     "blocs": [
+      {
+       "t": "5",
+       "s": "mises en examen",
+       "i": "balance"
+      },
+      {
+       "t": "4",
+       "s": "en détention provisoire",
+       "i": "grille"
+      },
+      {
+       "t": "1",
+       "s": "sous contrôle judiciaire",
+       "i": "document"
+      }
+     ]
+    },
+    {
+     "mot": "Aucun n'a été jugé",
+     "type": "C3",
+     "phrase": "Présumés innocents."
+    },
+    {
+     "mot": "L'affaire est résolue",
+     "type": "D3",
+     "icone": "loupe"
+    }
+   ]
+  },
+  {
+   "titre": "Le butin",
+   "note": "0 retrouvé",
+   "humeur": "chute",
+   "plans": [
+    {
+     "mot": "Moins d'une heure après",
+     "type": "photo",
+     "img": "images/traitees/aubervilliers.jpg",
+     "legende": "Aubervilliers",
+     "date": "Seine-Saint-Denis",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "C'est la dernière trace",
+     "type": "D3",
+     "icone": "sac",
+     "legende": "la dernière trace connue"
+    },
+    {
+     "mot": "En juin 2026, devant",
+     "type": "D2",
+     "titre": "Deux récits",
+     "blocs": [
+      {
+       "t": "Les deux premiers",
+       "s": "accusent un donneur d'ordre",
+       "i": "personne"
+      },
+      {
+       "t": "Les autres",
+       "s": "contestent toute implication",
+       "i": "personne"
+      }
+     ]
+    },
+    {
+     "mot": "Les enquêteurs, eux",
+     "type": "mot",
+     "etiquette": "Selon la BRB, juin 2026",
+     "texte": "Commanditaire ?",
+     "note": "aucune trace"
+    },
+    {
+     "mot": "Le 4 février 2026",
+     "type": "frise",
+     "titre": "2026",
+     "evts": [
+      {
+       "t": "4 févr.",
+       "l": "la couronne, presque intacte"
+      },
+      {
+       "t": "24 févr.",
+       "l": "démission de la présidente"
+      },
+      {
+       "t": "22 juil.",
+       "l": "la galerie rouvre"
+      }
+     ]
+    },
+    {
+     "mot": "Il manque un seul",
+     "type": "chiffre",
+     "valeur": 56,
+     "unite": "émeraudes",
+     "legende": "toutes présentes ; un aigle d'or manque"
+    },
+    {
+     "mot": "Le 24 février 2026",
+     "type": "mot",
+     "etiquette": "24 février 2026",
+     "texte": "Démission",
+     "note": "Laurence des Cars"
+    },
+    {
+     "mot": "Le 22 juillet 2026",
+     "type": "D3",
+     "icone": "porte",
+     "legende": "réouverture, sans bijoux"
+    },
+    {
+     "mot": "Un an après le vol",
+     "type": "chiffre",
+     "de": 8,
+     "valeur": 0,
+     "unite": "bijou retrouvé",
+     "legende": "selon les informations publiques d'octobre 2026"
+    },
+    {
+     "mot": "L'enquête continue",
+     "type": "C3",
+     "phrase": "Dossier toujours ouvert."
+    }
+   ]
+  },
+  {
+   "titre": "La facture",
+   "note": "?",
+   "humeur": "lecon",
+   "plans": [
+    {
+     "mot": "Un diadème de l'impératrice",
+     "type": "photo",
+     "img": "images/traitees/diademe-eugenie.jpg",
+     "mise": "tirage",
+     "legende": "Diadème de l'impératrice Eugénie",
+     "date": "connu du monde entier"
+    },
+    {
+     "mot": "Plusieurs experts l'ont dit",
+     "type": "mot",
+     "etiquette": "Tels quels, selon des experts",
+     "texte": "Invendables"
+    },
+    {
+     "mot": "La crainte, c'est",
+     "type": "D2",
+     "titre": "La crainte",
+     "blocs": [
+      {
+       "t": "Démontés",
+       "i": "diamant"
+      },
+      {
+       "t": "Retaillés",
+       "i": "diamant"
+      },
+      {
+       "t": "Vendus séparément",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "Ce casse dit quelque chose",
+     "type": "D4",
+     "titre": "Le rapport de force",
+     "objets": [
+      {
+       "icone": "couronne",
+       "nom": "Bijoux de la Couronne",
+       "date": "deux siècles"
+      },
+      {
+       "icone": "camion",
+       "nom": "Camion-nacelle",
+       "date": "pris sous la menace"
+      },
+      {
+       "icone": "disqueuse",
+       "nom": "Disqueuse",
+       "date": "un dimanche matin"
+      }
+     ]
+    },
+    {
+     "mot": "Mais il dit aussi autre chose",
+     "type": "D2",
+     "titre": "Ce qu'ils ont raté",
+     "blocs": [
+      {
+       "t": "Couronne",
+       "s": "laissée sur le trottoir",
+       "i": "couronne"
+      },
+      {
+       "t": "Camion",
+       "s": "n'a pas brûlé",
+       "i": "camion"
+      },
+      {
+       "t": "ADN",
+       "s": "laissé sur place",
+       "i": "loupe"
+      },
+      {
+       "t": "Départ",
+       "s": "interrompu à Roissy",
+       "i": "avion"
+      }
+     ]
+    },
+    {
+     "mot": "Et au Louvre, l'une des premières",
+     "type": "photo",
+     "img": "images/traitees/balcon-apollon.jpg",
+     "legende": "Le balcon",
+     "date": "une grille, de nouveau",
+     "c4": {
+      "x": 50,
+      "y": 45
+     },
+     "mouvement": "arriere"
+    },
+    {
+     "mot": "Ce n'est pas la première fois",
+     "type": "photo",
+     "img": "images/traitees/joconde.jpg",
+     "mise": "tirage",
+     "legende": "La Joconde",
+     "date": "volée en août 1911"
+    },
+    {
+     "mot": "Si tu veux savoir",
+     "type": "mot",
+     "etiquette": "Minutes 13 — dossier n° 01",
+     "texte": "À suivre"
+    }
+   ]
+  }
+ ],
+ "short": {
+  "humeur": "tension",
+  "plans": [
+   {
+    "mot": "Huit bijoux de la Couronne",
+    "type": "photo",
+    "img": "images/traitees/diademe-eugenie.jpg",
+    "legende": "Bijoux de la Couronne",
+    "date": "Louvre, 19.10.2025",
+    "mouvement": "avant"
+   },
+   {
+    "mot": "Volés en huit minutes",
+    "type": "chiffre",
+    "valeur": 8,
+    "unite": "minutes",
+    "legende": "en plein jour"
+   },
+   {
+    "mot": "Dimanche 19 octobre 2025",
+    "type": "heure",
+    "heure": "9 h 30",
+    "date": "Dimanche 19 octobre 2025",
+    "lieu": "musée du Louvre"
+   },
+   {
+    "mot": "Dehors, côté Seine",
+    "type": "photo",
+    "img": "images/traitees/louvre-facade-seine.jpg",
+    "legende": "Le Louvre, côté Seine",
+    "mouvement": "droite"
+   },
+   {
+    "mot": "Deux hommes en gilets",
+    "type": "C1",
+    "pose": "debout",
+    "nombre": 2,
+    "etiquette": "Deux hommes",
+    "statut": "gilets de chantier"
+   },
+   {
+    "mot": "Ils forcent la porte-fenêtre",
+    "type": "D3",
+    "icone": "cadenas"
+   },
+   {
+    "mot": "avec des joyaux estimés",
+    "type": "chiffre",
+    "valeur": 88,
+    "unite": "M€",
+    "legende": "estimation du musée"
+   },
+   {
+    "mot": "Le casse parfait",
+    "type": "mot",
+    "etiquette": "Le casse",
+    "texte": "Parfait ?",
+    "rouge": true
+   },
+   {
+    "mot": "Dans la fuite, ils laissent",
+    "type": "photo",
+    "img": "images/traitees/couronne-eugenie.jpg",
+    "c2": true,
+    "legende": "Couronne d'Eugénie",
+    "date": "tombée dans la fuite"
+   },
+   {
+    "mot": "Ils abandonnent leur matériel",
+    "type": "D4",
+    "objets": [
+     {
+      "icone": "disqueuse",
+      "nom": "Disqueuses"
+     },
+     {
+      "icone": "casque",
+      "nom": "Casque"
+     },
+     {
+      "icone": "talkie",
+      "nom": "Talkie-walkie"
+     }
+    ]
+   },
+   {
+    "mot": "Et selon l'enquête administrative",
+    "type": "D3",
+    "icone": "camera",
+    "legende": "images non regardées en direct"
+   },
+   {
+    "mot": "Six jours plus tard",
+    "type": "heure",
+    "heure": "≈ 20 h",
+    "date": "25 octobre 2025",
+    "lieu": "aéroport de Roissy"
+   },
+   {
+    "mot": "Mais les bijoux, eux",
+    "type": "chiffre",
+    "de": 8,
+    "valeur": 0,
+    "unite": "retrouvé",
+    "legende": "octobre 2026"
+   },
+   {
+    "mot": "Leur dernière trace connue",
+    "type": "D6",
+    "titre": "Dernière trace",
+    "centre": [
+     2.36,
+     48.89
+    ],
+    "zoom": 150000,
+    "points": [
+     {
+      "lon": 2.3376,
+      "lat": 48.8606,
+      "l": "Louvre"
+     },
+     {
+      "lon": 2.3821,
+      "lat": 48.9146,
+      "l": "Aubervilliers",
+      "rouge": true
+     }
+    ]
+   }
+  ]
+ }
+}
