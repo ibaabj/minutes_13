@@ -1,22 +1,151 @@
 {
- "02-lustig": {"image": ["Tour Eiffel 1925", "Hôtel de Crillon Paris", "Alcatraz island 1930s", "counterfeit currency 1930s", "Paris 1920s street"],
-               "video": ["Eiffel Tower 1920s", "Paris 1920s", "Alcatraz island", "New York 1930s street"]},
- "03-madoff": {"image": ["Lipstick Building New York", "Wall Street 2008", "Securities and Exchange Commission building", "Butner federal correctional complex"],
-               "video": ["Wall Street New York", "Manhattan skyline", "stock exchange trading floor", "New York financial district"]},
- "04-ghosn": {"image": ["Kansai International Airport", "Tokyo Detention House", "Nissan headquarters Yokohama", "Beirut Achrafieh", "Bombardier Global Express"],
-              "video": ["Kansai airport", "Tokyo night street", "Beirut city", "business jet takeoff"]},
- "05-spaggiari": {"image": ["Nice avenue Jean Médecin", "Nice égout", "Paillon Nice", "Nice Promenade des Anglais 1970s", "coffre-fort banque"],
-                  "video": ["Nice France", "égout tunnel", "Promenade des Anglais", "Nice Paillon"]},
- "06-hushpuppi": {"image": ["Palazzo Versace Dubai", "Burj Khalifa Dubai", "Lagos Nigeria skyline", "federal courthouse Los Angeles"],
-                  "video": ["Dubai skyline", "Lagos Nigeria", "Dubai Marina", "Los Angeles downtown"]},
- "07-cooper": {"image": ["Boeing 727 Northwest Orient", "Portland International Airport 1970s", "Seattle-Tacoma airport", "Columbia River Tena Bar", "FBI D. B. Cooper"],
-               "video": ["Boeing 727", "Columbia River", "Pacific Northwest forest", "airplane rear stairs"]},
- "08-bangladesh": {"image": ["Bangladesh Bank Motijheel", "Federal Reserve Bank of New York", "Manila Makati skyline", "Solaire Resort Manila", "SWIFT headquarters La Hulpe"],
-                   "video": ["Dhaka street", "Manila skyline", "New York Liberty Street", "casino lights"]},
- "09-joconde": {"image": ["Salon carré Louvre 1911", "Mona Lisa 1911 empty wall", "Vincenzo Peruggia", "Uffizi Florence 1913", "Guillaume Apollinaire", "Paris 1911"],
-                "video": ["Paris 1911", "Florence Italy", "Louvre", "Paris 1910s street"]},
- "10-alcatraz": {"image": ["Alcatraz cellhouse", "Alcatraz island 1962", "Alcatraz dummy head", "Angel Island", "San Francisco Bay"],
-                 "video": ["Alcatraz island", "San Francisco Bay fog", "Alcatraz cellhouse", "Golden Gate Bridge"]},
- "11-theranos": {"image": ["Theranos", "Elizabeth Holmes", "Palo Alto Page Mill Road", "Walgreens store", "blood test laboratory", "federal courthouse San Jose"],
-                 "video": ["Silicon Valley", "Palo Alto", "laboratory blood test", "San Jose courthouse"]}
+ "02-lustig": {
+  "image": [
+   "Tour Eiffel 1925",
+   "Hôtel de Crillon Paris",
+   "Alcatraz island 1930s",
+   "counterfeit currency 1930s",
+   "Paris 1920s street"
+  ],
+  "video": [
+   "Eiffel Tower 1920s",
+   "Paris 1920s",
+   "Alcatraz island",
+   "New York 1930s street"
+  ]
+ },
+ "03-madoff": {
+  "image": [
+   "Lipstick Building New York",
+   "Wall Street 2008",
+   "Securities and Exchange Commission building",
+   "Butner federal correctional complex"
+  ],
+  "video": [
+   "Wall Street New York",
+   "Manhattan skyline",
+   "stock exchange trading floor",
+   "New York financial district"
+  ]
+ },
+ "04-ghosn": {
+  "image": [
+   "Kansai International Airport",
+   "Tokyo Detention House",
+   "Nissan headquarters Yokohama",
+   "Beirut Achrafieh",
+   "Bombardier Global Express"
+  ],
+  "video": [
+   "Kansai airport",
+   "Tokyo night street",
+   "Beirut city",
+   "business jet takeoff"
+  ]
+ },
+ "05-spaggiari": {
+  "image": [
+   "Nice avenue Jean Médecin",
+   "Nice égout",
+   "Paillon Nice",
+   "Nice Promenade des Anglais 1970s",
+   "coffre-fort banque"
+  ],
+  "video": [
+   "Nice France",
+   "égout tunnel",
+   "Promenade des Anglais",
+   "Nice Paillon"
+  ]
+ },
+ "06-hushpuppi": {
+  "image": [
+   "Palazzo Versace Dubai",
+   "Burj Khalifa Dubai",
+   "Lagos Nigeria skyline",
+   "federal courthouse Los Angeles"
+  ],
+  "video": [
+   "Dubai skyline",
+   "Lagos Nigeria",
+   "Dubai Marina",
+   "Los Angeles downtown"
+  ]
+ },
+ "07-cooper": {
+  "image": [
+   "Boeing 727 Northwest Orient",
+   "Portland International Airport 1970s",
+   "Seattle-Tacoma airport",
+   "Columbia River Tena Bar",
+   "FBI D. B. Cooper"
+  ],
+  "video": [
+   "Boeing 727",
+   "Columbia River",
+   "Pacific Northwest forest",
+   "airplane rear stairs"
+  ]
+ },
+ "08-bangladesh": {
+  "image": [
+   "Bangladesh Bank Motijheel",
+   "Federal Reserve Bank of New York",
+   "Manila Makati skyline",
+   "Solaire Resort Manila",
+   "SWIFT headquarters La Hulpe"
+  ],
+  "video": [
+   "Dhaka street",
+   "Manila skyline",
+   "New York Liberty Street",
+   "casino lights"
+  ]
+ },
+ "09-joconde": {
+  "image": [
+   "Salon carré Louvre 1911",
+   "Mona Lisa 1911 empty wall",
+   "Vincenzo Peruggia",
+   "Uffizi Florence 1913",
+   "Paris 1911"
+  ],
+  "video": [
+   "Paris 1911",
+   "Florence Italy",
+   "Louvre",
+   "Paris 1910s street"
+  ]
+ },
+ "10-alcatraz": {
+  "image": [
+   "Alcatraz cellhouse",
+   "Alcatraz island 1962",
+   "Alcatraz dummy head",
+   "Angel Island",
+   "San Francisco Bay"
+  ],
+  "video": [
+   "Alcatraz island",
+   "San Francisco Bay fog",
+   "Alcatraz cellhouse",
+   "Golden Gate Bridge"
+  ]
+ },
+ "11-theranos": {
+  "image": [
+   "Theranos",
+   "Elizabeth Holmes",
+   "Palo Alto Page Mill Road",
+   "Walgreens store",
+   "blood test laboratory",
+   "federal courthouse San Jose"
+  ],
+  "video": [
+   "Silicon Valley",
+   "Palo Alto",
+   "laboratory blood test",
+   "San Jose courthouse"
+  ]
+ }
 }
