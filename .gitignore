@@ -16,3 +16,8 @@ motion-studio/scenes/*_img*.jpg
 analyse/documentaire/
 analyse/collage/
 references/*.mp4
+
+# Sons et musiques composés en code : régénérés par outils/sons.py (aperçus non commités)
+sons/*.mp3
+musique/apercu-*
+episodes/*/export/mix*.wav
