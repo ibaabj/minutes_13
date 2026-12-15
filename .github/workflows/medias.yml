@@ -29,6 +29,7 @@ jobs:
         uses: actions/cache@v4
         with: { path: ~/.u2net, key: rembg-u2net }
       - name: Demandes de chaque épisode
+        timeout-minutes: 80   # au-delà, on commite quand même ce qui est fait (étape suivante en always)
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           EUROPEANA_API_KEY: ${{ secrets.EUROPEANA_API_KEY }}
@@ -36,6 +37,7 @@ jobs:
         run: |
           for d in episodes/*/medias/demande.json; do python outils/medias_demande.py "$(dirname "$(dirname "$d")")"; done
       - name: Commit des médias
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

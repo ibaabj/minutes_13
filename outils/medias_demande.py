@@ -15,7 +15,7 @@ Fait ce qui n'a pas encore été fait (suivi dans medias/demande-fait.json) :
     une recherche refusée (limite de débit) n'est pas marquée faite : elle sera retentée au prochain passage ;
   - chaque prise -> original + crédit (collecte.py), puis version traitée (traitement.py).
 """
-import json, re, subprocess, sys, unicodedata, io
+import json, re, subprocess, sys, time, unicodedata, io
 from pathlib import Path
 
 OUTILS = Path(__file__).resolve().parent
@@ -43,9 +43,10 @@ def planche(ep, q, cands):
     for i, c in enumerate(cands):
         x, y = (i % cols) * W, (i // cols) * (H + L)
         url = c.get('url_apercu') or c.get('url_media') or ''
-        url = re.sub(r'/\d+px-', '/400px-', url)
+        url = re.sub(r'/\d+px-', '/330px-', url)   # largeur standard de Wikimedia
         try:
-            im = Image.open(io.BytesIO(collecte.get(url, brut=True, headers={'Accept': 'image/*'}))).convert('RGB')
+            time.sleep(0.5)
+            im = Image.open(io.BytesIO(collecte.get(url, essais=1, brut=True, headers={'Accept': 'image/*'}))).convert('RGB')
             im.thumbnail((W - 8, H - 8)); P.paste(im, (x + (W - im.width) // 2, y + (H - im.height) // 2))
         except Exception as e:
             d.text((x + 10, y + H // 2), f'aperçu indisponible ({type(e).__name__})', fill=(120, 0, 0), font=font)

@@ -55,6 +55,8 @@ def get(url, params=None, essais=3, brut=False, headers=None):
         except urllib.error.HTTPError as e:
             if e.code in (429, 503) and n < essais:
                 attente = int(e.headers.get('Retry-After') or 0) or 6 * 3 ** n
+                if attente > 120:   # attente démesurée (ex. 600 s sur les vignettes) : abandonner ce fichier, pas tout le travail
+                    raise
                 print(f'  … {urllib.parse.urlparse(url).netloc} limite le débit (HTTP {e.code}), attente {attente} s', file=sys.stderr)
                 time.sleep(min(attente, 90)); continue
             raise
@@ -107,7 +109,7 @@ def commons(q, typ, n):
     ext = 'filetype:bitmap|drawing' if typ == 'image' else 'filetype:video'
     d = get('https://commons.wikimedia.org/w/api.php', {
         'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': f'{q} {ext}', 'gsrnamespace': 6,
-        'gsrlimit': n, 'prop': 'imageinfo', 'iiprop': 'url|extmetadata|mime|size', 'iiurlwidth': 2400})
+        'gsrlimit': n, 'prop': 'imageinfo', 'iiprop': 'url|extmetadata|mime|size', 'iiurlwidth': 330})   # 330 px : largeur de vignette standard de Wikimedia (les autres largeurs déclenchent des 429)
     if 'error' in d:   # Commons répond parfois 200 avec une erreur (limite de débit) : ne pas la confondre avec « aucun résultat »
         raise RuntimeError(f"Commons : {d['error'].get('code')} — {d['error'].get('info', '')[:120]}")
     out = []
