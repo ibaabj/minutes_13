@@ -47,10 +47,15 @@ def parties(script):
 def chapitres(ep, parts, decalage):
     f = ep / 'chapitres.json'
     if f.exists():
-        return [(c['debut_s'], c['titre']) for c in json.loads(f.read_text())]
+        d = json.loads(f.read_text())
+        if isinstance(d, dict):   # format d'outils/scenes.mjs : temps du film final, intro comprise
+            return [(s['debut_s'], s['titre']) for s in d['scenes'] if s.get('chapitre')]
+        return [(c['debut_s'], c['titre']) for c in d]
     m = ep / 'voix' / 'voix.morceaux.json'
     if m.exists():
-        mor = json.loads(m.read_text())['morceaux']; vus, out = set(), []
+        M = json.loads(m.read_text()); mor = M['morceaux']; vus, out = set(), []
+        if 'avant_s' in M:
+            decalage = 0.0   # debut_s compte déjà le silence de tête
         for x in mor:
             if x['partie'] not in vus:
                 vus.add(x['partie']); out.append((x['debut_s'] + decalage, x['titre_partie'] or f'Partie {x["partie"]}'))

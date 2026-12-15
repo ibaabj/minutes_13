@@ -2,7 +2,7 @@
 """Minutes 13 — mixage final : voix + musique de fond (−24 dB sous la voix) + effets sonores, sortie à −14 LUFS.
 
 Usage :
-  python outils/mixage.py episodes/01-louvre                     # film long : voix/voix.mp3 -> export/mix-long.wav
+  python outils/mixage.py episodes/01-louvre                     # film long : voix/voix.mp3 -> export/mix.wav
   python outils/mixage.py episodes/01-louvre --short             # Short : voix/voix-short.mp3 -> export/mix-short.wav
 
 Entrées lues dans le dossier de l'épisode :

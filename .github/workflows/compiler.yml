@@ -1,0 +1,187 @@
+# Minutes 13 — compilation complète d'un épisode validé : voix Fish Audio, réécoute, scènes, rendu, mixage, export.
+# Déclenchement : modifier compilation.txt (un dossier d'épisode par ligne) ou lancer à la main (onglet Actions).
+# Seuls les épisodes dont NOTES-avancement.md coche la VALIDATION 1 et la VALIDATION 2 (ou « mode autonome ») sont compilés.
+# Résultat : une pré-version GitHub « epNN-… » avec le film, le Short, la miniature, youtube.md, NOTES.md,
+# la réécoute de la voix et les images de contrôle. Rien n'est publié sur YouTube.
+# Secrets à créer (Settings > Secrets and variables > Actions) : FISH_API_KEY, FISH_VOICE_ID. Variable facultative : FISH_MODEL.
+name: Compiler un épisode
+
+on:
+  push:
+    paths: [compilation.txt]
+  workflow_dispatch:
+    inputs:
+      episodes:
+        description: "Dossiers d'épisodes, séparés par des virgules (vide = compilation.txt)"
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compilation
+  cancel-in-progress: false
+
+jobs:
+  preparer:
+    runs-on: ubuntu-latest
+    outputs:
+      episodes: ${{ steps.liste.outputs.episodes }}
+      rendus: ${{ steps.liste.outputs.rendus }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: liste
+        env:
+          DEMANDE: ${{ github.event.inputs.episodes }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, re
+          from pathlib import Path
+          dem = os.environ.get('DEMANDE', '').strip()
+          noms = [x.strip() for x in (dem.split(',') if dem else Path('compilation.txt').read_text().splitlines()) if x.strip() and not x.strip().startswith('#')]
+          ok, rendus = [], []
+          for n in noms:
+              ep = Path('episodes') / n
+              notes = (ep / 'NOTES-avancement.md').read_text(encoding='utf-8') if (ep / 'NOTES-avancement.md').exists() else ''
+              v1 = re.search(r'\[x\]\s*VALIDATION 1', notes, re.I)
+              v2 = re.search(r'\[x\]\s*VALIDATION 2', notes, re.I) or re.search(r'mode autonome', notes, re.I)
+              if not (v1 and v2 and (ep / 'storyboard.json').exists()):
+                  print(f'::warning::{n} ignoré : validation 1 ou 2 non cochée, ou storyboard.json absent'); continue
+              ok.append(n)
+              ch = json.loads((ep / 'chapitres.json').read_text())
+              rendus += [{'ep': n, 'scene': s['nom']} for s in ch['scenes']] + [{'ep': n, 'scene': 'short'}]
+          print('Épisodes compilés :', ok or 'aucun')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f"episodes={json.dumps(ok)}\nrendus={json.dumps(rendus)}\n")
+          EOF
+
+  voix:
+    needs: preparer
+    if: needs.preparer.outputs.episodes != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 1          # Fish Audio : un épisode à la fois (limite de débit du modèle gratuit)
+      matrix:
+        ep: ${{ fromJson(needs.preparer.outputs.episodes) }}
+    env:
+      EP: episodes/${{ matrix.ep }}
+      FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
+      FISH_VOICE_ID: ${{ secrets.FISH_VOICE_ID }}
+      FISH_MODEL: ${{ vars.FISH_MODEL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q faster-whisper numpy scipy pillow
+      - run: cd motion-studio && npm ci --no-audit --no-fund
+      - name: Cache des morceaux de voix (aucun nouvel appel Fish pour un texte inchangé)
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.EP }}/voix/cache
+          key: fish-${{ matrix.ep }}-${{ hashFiles(format('{0}/script.txt', env.EP), format('{0}/short.txt', env.EP), format('{0}/recherche/prononciation.md', env.EP)) }}
+          restore-keys: fish-${{ matrix.ep }}-
+      - name: Cache du modèle de transcription
+        uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: whisper-small }
+      - name: Voix off (Fish Audio)
+        run: |
+          test -n "$FISH_API_KEY" || { echo "::error::Secret FISH_API_KEY absent"; exit 1; }
+          test -n "$FISH_VOICE_ID" || { echo "::error::Secret FISH_VOICE_ID absent"; exit 1; }
+          python outils/fish_tts.py $EP/script.txt --out $EP/voix/voix.mp3 --avant 3 --apres 3
+          python outils/fish_tts.py $EP/short.txt --out $EP/voix/voix-short.mp3 --apres 1.5
+      - name: Transcription et réécoute
+        run: |
+          cd $EP
+          python ../../motion-studio/transcribe.py voix/voix-short.mp3 && mv mots.json mots-short.json
+          python ../../motion-studio/transcribe.py voix/voix.mp3
+          cd ../..
+          python outils/relecture.py $EP
+          python outils/relecture.py $EP --short
+      - name: Scènes aux temps réels de la voix
+        run: |
+          node outils/scenes.mjs $EP --strict
+          node outils/scenes.mjs $EP --short --strict
+          python outils/metadonnees.py $EP
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prep-${{ matrix.ep }}
+          retention-days: 7
+          path: |
+            ${{ env.EP }}/voix/*.mp3
+            ${{ env.EP }}/voix/*.morceaux.json
+            ${{ env.EP }}/mots*.json
+            ${{ env.EP }}/scenes/*.html
+            ${{ env.EP }}/sons-cues*.json
+            ${{ env.EP }}/chapitres*.json
+            ${{ env.EP }}/storyboard*.md
+            ${{ env.EP }}/export/
+
+  rendu:
+    needs: [preparer, voix]
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJson(needs.preparer.outputs.rendus) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: cd motion-studio && npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with: { name: 'prep-${{ matrix.ep }}', path: 'episodes/${{ matrix.ep }}' }
+      - name: Rendu de ${{ matrix.scene }}
+        run: |
+          cd motion-studio
+          T=""; [ "${{ matrix.scene }}" = "short" ] && T="--taille 1080x1920"
+          node render.mjs ../episodes/${{ matrix.ep }}/scenes/${{ matrix.scene }}.html --mode controle $T
+          mkdir -p ../rendus
+          node render.mjs ../episodes/${{ matrix.ep }}/scenes/${{ matrix.scene }}.html $T --out ../rendus/${{ matrix.scene }}.mp4
+          cp ../episodes/${{ matrix.ep }}/scenes/${{ matrix.scene }}_controle.jpg ../rendus/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rendu-${{ matrix.ep }}-${{ matrix.scene }}
+          retention-days: 7
+          path: rendus/
+
+  assembler:
+    needs: [preparer, rendu]
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        ep: ${{ fromJson(needs.preparer.outputs.episodes) }}
+    env:
+      EP: episodes/${{ matrix.ep }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q numpy scipy pillow
+      - uses: actions/download-artifact@v4
+        with: { name: 'prep-${{ matrix.ep }}', path: '${{ env.EP }}' }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'rendu-${{ matrix.ep }}-*', path: 'rendus/${{ matrix.ep }}', merge-multiple: true }
+      - run: python outils/sons.py sfx
+      - name: Assemblage, mixage, Short, miniature, images de contrôle
+        run: python outils/assembler.py $EP --rendus rendus/${{ matrix.ep }}
+      - name: Pré-version GitHub (téléchargement privé)
+        if: always()
+        run: |
+          N=$(python3 -c "import json;print('%02d'%json.load(open('$EP/storyboard.json'))['episode'])")
+          TAG="ep$N-r${{ github.run_number }}"
+          cd $EP/export
+          zip -q -r controle.zip controle ../../../rendus/${{ matrix.ep }}/*_controle.jpg 2>/dev/null || true
+          F=$(ls minutes13-*.mp4 miniature-base.png youtube.md NOTES.md relecture*.md controle.zip 2>/dev/null)
+          gh release create "$TAG" $F --prerelease --target "${{ github.sha }}" \
+            --title "Épisode $N — compilation ${{ github.run_number }}" \
+            --notes "Compilation automatique de ${{ matrix.ep }}. À vérifier avant toute publication (validation 3)."

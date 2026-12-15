@@ -207,6 +207,11 @@ def nappe(freqs, d, graine):
     fade = np.minimum(1, np.minimum(tt / 1.2, (d - tt) / 1.4)).clip(0)
     return x * resp * fade
 
+def ajouter(out, b, p, g):
+    """Ajoute p à out à partir de l'échantillon b, en coupant ce qui dépasse (une note peut tomber après la fin)."""
+    if 0 <= b < len(out):
+        p = p[:len(out) - b]; out[b:b + len(p)] += p * g
+
 def musique(humeur='enquete', duree=60.0, graine=1):
     ton, gam, bpm, prog, puls, arp, dens = HUMEURS[humeur]
     r = np.random.default_rng(graine)
@@ -219,7 +224,7 @@ def musique(humeur='enquete', duree=60.0, graine=1):
         k = prog[i % len(prog)]
         notes = [deg(k) + 12, deg(k + 2) + 12, deg(k + 4) + 12, deg(k)]
         a = int(t0 * SR); bloc = nappe([mtof(m) for m in notes], acc_d + 1.4, graine * 31 + i)
-        out[a:a + len(bloc)] += bloc[:len(out) - a] * .22
+        ajouter(out, a, bloc, .22)
         # arpège feutré (enquête, leçon)
         if arp:
             pas = mesure / 4
@@ -227,11 +232,11 @@ def musique(humeur='enquete', duree=60.0, graine=1):
                 if r.random() < arp:
                     m = deg(k + [0, 2, 4, 7][j % 4]) + 24
                     b = int((t0 + j * pas) * SR); p = pluck(mtof(m), 1.6, graine * 97 + i * 8 + j, .3)
-                    out[b:b + len(p)] += p[:len(out) - b] * .16
+                    ajouter(out, b, p, .16)
         # notes isolées, rares, aiguës (piano lointain)
         if r.random() < dens:
             m = deg(k + int(r.integers(0, 7))) + 24; b = int((t0 + r.random() * mesure) * SR)
-            p = pluck(mtof(m), 3.0, graine * 13 + i, .2); out[b:b + len(p)] += p[:len(out) - b] * .2
+            p = pluck(mtof(m), 3.0, graine * 13 + i, .2); ajouter(out, b, p, .2)
         # pulsation cardiaque (tension)
         if puls:
             for j in range(int(acc_d * bpm / 60)):
