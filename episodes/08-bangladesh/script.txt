@@ -1,0 +1,173 @@
+# Minutes 13 — Épisode 08 — Le braquage de la Banque du Bangladesh
+# Faits : recherche/faits.md (vérifiés le 15/12/2026). Correspondance phrase par phrase : recherche/correspondance.md.
+# Park Jin Hyok : inculpé aux États-Unis, jamais arrêté ni jugé : « inculpé », « selon l'accusation », présumé innocent ; jamais sa photo (silhouette C1).
+# Maia Santos Deguito : condamnée (2019, confirmé en appel en 2023) : nommée.
+# Atiur Rahman : nommé pour sa démission seulement.
+# Non nommés : l'homme d'affaires des casinos, le président de RCBC, les employés, les intermédiaires, la « fondation » sri-lankaise au-delà de son nom dans l'ordre.
+# Aucune méthode : ni intrusion, ni messagerie bancaire, ni imprimante au-delà de « mise hors service ».
+# Sources uniques non utilisées : F05, F13, F16, F22, F24, F46, F50, F51 ; heures et étage de la BBC seule.
+# Les lignes qui commencent par # ne sont pas lues par la voix.
+
+## Accroche
+
+Jeudi 4 février 2016. Le soir, à Dacca, la capitale du Bangladesh.
+
+Depuis les ordinateurs de la banque centrale du pays, des ordres de virement partent vers New York. Trente-cinq ordres. Pour un total d'environ neuf cent cinquante et un millions de dollars.
+
+Près d'un milliard. Personne, à la banque, ne les a demandés.
+
+Quelques semaines plus tard, la presse du monde entier racontera comment ce casse a échoué. Une faute de frappe. Un mot mal écrit dans un ordre de virement. Et un milliard sauvé par une erreur d'orthographe.
+
+C'est une très belle histoire. Elle n'est vraie qu'en partie.
+
+La faute de frappe a bien existé. Mais elle n'a arrêté qu'un seul virement : vingt millions de dollars. Ce qui a vraiment bloqué l'essentiel de la somme, c'est autre chose. Un mot. Un mot qui venait de l'adresse que les voleurs avaient eux-mêmes choisie.
+
+Ce mot, c'est « Jupiter ».
+
+Ici Minutes 13. Aujourd'hui, on ouvre le dossier du braquage de la Banque du Bangladesh. Un casse sans armes, sans tunnel et sans masques. Et un casse où, pour une fois, la légende est moins étonnante que la réalité.
+
+## Contexte
+
+La Banque du Bangladesh est la banque centrale du pays. Son siège se trouve à Dacca, dans le quartier d'affaires de Motijheel.
+
+Comme beaucoup de banques centrales, elle possède un compte en dollars à la Banque fédérale de réserve de New York. La Fed de New York.
+
+Pour déplacer cet argent, la banque envoie des messages à la Fed par un réseau interbancaire sécurisé. Chaque message est un ordre : payer telle somme, depuis ce compte, vers tel autre compte.
+
+C'est un système que les banques du monde entier utilisent chaque jour. Et c'est exactement ce qui le rend intéressant pour des voleurs : si un ordre a l'air authentique, il est exécuté.
+
+Il y a aussi une question de calendrier.
+
+Au Bangladesh, le week-end tombe le vendredi et le samedi. À New York, c'est le samedi et le dimanche. Quand Dacca part en week-end, le jeudi soir, New York travaille encore le vendredi. Et quand New York s'arrête, le samedi et le dimanche, Dacca vient à peine de revenir.
+
+Et aux Philippines, où une partie de l'argent doit arriver, le lundi 8 février 2016 est un jour chômé. C'est le Nouvel An chinois.
+
+Vendredi, samedi, dimanche, lundi. Selon la BBC et l'agence Reuters, ce calendrier n'a rien d'un hasard. Il permet de retarder la réaction des banques. Quatre jours pendant lesquels, d'un côté ou de l'autre, quelqu'un sera toujours absent.
+
+## Le plan
+
+Ce qui suit vient de l'accusation américaine. C'est sa version des faits. Elle n'a jamais été jugée. Et nous ne dirons rien de la façon de faire : ce n'est pas un tutoriel.
+
+Tout commence plus d'un an avant le casse. Le 29 janvier 2015, des employés de la Banque du Bangladesh reçoivent des e-mails de candidature. Un prétendu candidat propose de télécharger son CV. Selon la plainte, dix messages sont envoyés, à seize adresses de la banque. Le candidat n'existe pas. Et entre fin janvier et fin février 2015, au moins trois ordinateurs de la banque tentent de télécharger le fameux CV.
+
+Selon la plainte du FBI, c'est sans doute ainsi que les pirates entrent dans le réseau de la banque. Et ils y restent. Des mois. Sans être repérés. Selon l'accusation, on retrouve leurs traces dès mars 2015. Puis, fin janvier 2016, quelques jours seulement avant le casse, ils se rapprochent du système qui sert aux virements.
+
+Pendant ce temps, à des milliers de kilomètres de là, un autre morceau du plan se met en place. En mai 2015, des comptes en dollars sont ouverts dans une agence de la banque philippine RCBC. Au nom de personnes qui n'existent pas.
+
+L'agence se trouve dans le quartier d'affaires de Makati, dans l'agglomération de Manille. Sur une rue qui s'appelle Jupiter Street.
+
+Retenez ce nom de rue. Il va coûter très cher aux voleurs.
+
+Il reste un dernier obstacle. Dans une salle sécurisée de la banque, à Dacca, une imprimante sort automatiquement une copie papier des messages de virement envoyés et reçus. C'est un contrôle simple, et redoutable : si un ordre inconnu part, il apparaît sur papier.
+
+Les pirates mettent cette imprimante hors service. Pour cacher leurs ordres.
+
+Le décor est prêt. Il ne manque plus que le bon week-end.
+
+## Bascule
+
+Jeudi 4 février 2016, le soir, heure de Dacca. Le week-end bangladais commence.
+
+Les faux ordres partent vers la Fed de New York. Trente-cinq ordres. Environ neuf cent cinquante et un millions de dollars. Une grande partie vise les comptes ouverts à Manille. Un ordre vise un compte au Sri Lanka.
+
+Et c'est là que le mot « Jupiter » entre en scène.
+
+Car pour les systèmes de contrôle d'une banque américaine, « Jupiter » n'est pas seulement le nom d'une planète, ou d'une rue de Manille. C'est aussi le nom d'un pétrolier et d'une compagnie maritime visés par les sanctions américaines contre l'Iran. Un navire qui n'a strictement rien à voir avec cette affaire.
+
+Mais le mot déclenche les alertes. Selon Reuters et la BBC, la Fed retient trente ordres, pour environ huit cent cinquante millions de dollars, afin de vérifier qu'ils ne violent pas les sanctions. Et c'est en les examinant qu'on se rend compte qu'ils sont peut-être frauduleux.
+
+Résumons. Les voleurs ont choisi une agence bancaire. Cette agence se trouvait sur Jupiter Street. Et ce nom de rue, sans rapport avec eux, a fait bloquer huit cent cinquante millions de dollars.
+
+Cinq ordres passent quand même. Cent un millions de dollars. Quatre-vingt-un millions partent vers quatre comptes aux Philippines. Vingt millions partent vers le Sri Lanka.
+
+Et c'est ici qu'arrive la fameuse faute de frappe.
+
+L'ordre de vingt millions est adressé à une prétendue fondation sri-lankaise, la « Shalika Foundation ». Mais le mot « Foundation » est mal écrit. « Fandation », selon Reuters en 2016. « Fundation », selon la BBC en 2021. Même la faute a deux orthographes.
+
+Le virement est arrêté. Les vingt millions sont récupérés en entier. Qui a remarqué le problème ? Là encore, les versions divergent : la Deutsche Bank, banque de passage, selon Reuters ; la banque destinataire au Sri Lanka, selon la plainte du FBI ; « un employé », selon la BBC.
+
+La faute de frappe a donc sauvé vingt millions. Pas huit cent cinquante. Les premiers articles de mars 2016 ont pourtant titré qu'elle avait aidé à arrêter un casse d'un milliard. La formule était trop belle. Elle est restée.
+
+Mais il reste quatre-vingt-un millions de dollars partis vers Manille. Et à Dacca, c'est le week-end.
+
+## La chute
+
+Vendredi 5 février, au matin. À la Banque du Bangladesh, le personnel de permanence constate que l'imprimante ne fonctionne pas.
+
+Personne ne s'affole. Selon la déposition du responsable de permanence, citée par la BBC, on croit à un problème habituel, « comme n'importe quel autre jour ». Reuters rapporte la même réaction.
+
+Quand l'impression est enfin rétablie, les employés découvrent des messages de la Fed. Des questions sur des virements que personne, à la banque, n'a demandés. Vendredi, selon la BBC. Samedi, selon Reuters. Les deux récits divergent sur le jour. Pas sur le choc.
+
+La banque essaie alors de joindre New York. Mais à New York, c'est maintenant le week-end.
+
+Le lundi 8 février, la Banque du Bangladesh demande à RCBC, aux Philippines, de bloquer les paiements. Mais le 8 février, aux Philippines, c'est le Nouvel An chinois. La demande n'est traitée que le lendemain.
+
+Le lendemain, il est trop tard. L'argent a déjà été retiré ou déplacé.
+
+Le calendrier a fonctionné exactement comme prévu.
+
+Les quatre-vingt-un millions sont dispersés. Plusieurs comptes bancaires. Une société de transfert d'argent. Et des casinos. Une grande partie de la somme passe par deux casinos de la baie de Manille, le Solaire et le Midas. Environ cinquante millions selon la BBC. Environ soixante-trois millions selon le quotidien philippin Inquirer.
+
+Pourquoi des casinos ? Une raison au moins est connue : en 2016, aux Philippines, les casinos ne sont pas soumis à la loi contre le blanchiment d'argent. Il faudra attendre une nouvelle loi, la loi numéro 10927, signée le 14 juillet 2017, pour que ce soit le cas. Plus d'un an après le casse. Le trou dans la loi a été bouché. Mais l'argent était déjà passé à travers.
+
+En mars 2016, l'affaire éclate au grand jour.
+
+Au Bangladesh, le gouverneur de la banque centrale, Atiur Rahman, remet sa démission le 15 mars 2016. Un vice-gouverneur part le même mois. Le même jour, l'affaire est enregistrée au commissariat de Motijheel, à Dacca.
+
+Aux Philippines, le Sénat ouvre des auditions publiques le 15 mars. La directrice de l'agence de Jupiter Street y est entendue. Elle invoque son droit de ne pas s'incriminer.
+
+À la fin du mois, un homme d'affaires du secteur des casinos annonce devant les sénateurs qu'il rendra quatre millions six cent trente mille dollars en liquide. Au total, environ quinze millions de dollars seront rendus.
+
+Le président de RCBC se met en congé, puis démissionne en mai 2016. Il dit « assumer l'entière responsabilité morale », alors que l'enquête interne de sa banque l'avait mis hors de cause.
+
+Et le 5 août 2016, la banque centrale des Philippines approuve une amende d'un milliard de pesos contre RCBC. La plus forte qu'elle ait jamais infligée.
+
+Reste la question principale. Qui a fait ça ?
+
+## Verdict
+
+Aux Philippines, une personne a été condamnée.
+
+Le 10 janvier 2019, un tribunal de Makati condamne Maia Santos Deguito, l'ancienne directrice de l'agence de Jupiter Street, pour blanchiment d'argent. Huit chefs d'accusation. De quatre à sept ans de prison pour chacun. Et une amende d'environ cent neuf millions de dollars.
+
+Le tribunal relève que les comptes ont été ouverts sur la base de faux papiers d'identité. En 2023, la cour d'appel des Philippines rejette son appel et confirme la condamnation. La décision date du 6 février. Elle n'est rendue publique qu'en avril.
+
+Mais elle n'est pas accusée d'avoir organisé le casse. Les organisateurs, selon les États-Unis, sont ailleurs.
+
+Le 6 septembre 2018, le ministère américain de la Justice annonce des poursuites contre un ressortissant nord-coréen, Park Jin Hyok. La plainte a été déposée en juin devant un tribunal fédéral de Californie. Les chefs : complot en vue de commettre des fraudes informatiques, et complot en vue de commettre une fraude électronique. Jusqu'à cinq ans de prison pour le premier. Jusqu'à vingt ans pour le second.
+
+Selon l'accusation, il travaillait pour une société écran de l'État nord-coréen. Et les auteurs font partie d'un groupe que le secteur de la cybersécurité appelle « Lazarus ». Un nom donné par des entreprises spécialisées, pas par les pirates eux-mêmes.
+
+Le même dossier lui reproche aussi l'attaque contre Sony Pictures, en novembre 2014. Et le logiciel de rançon WannaCry, en mai 2017.
+
+Le 8 décembre 2020, un grand jury de Los Angeles inculpe Park Jin Hyok et deux autres Nord-Coréens. L'acte d'accusation reste secret pendant plus de deux mois. Il n'est rendu public que le 17 février 2021. Selon l'acte, ils appartiennent à des unités du renseignement militaire nord-coréen. L'un des chefs d'accusation vise précisément la nuit du 4 février 2016.
+
+Des mandats d'arrêt ont été émis. Les trois hommes sont considérés comme en fuite, et présumés en Corée du Nord. Aucun n'a été arrêté. Aucun n'a été jugé. Ils sont présumés innocents.
+
+Et au Bangladesh ? L'enquête ouverte en mars 2016 n'a toujours pas abouti à un procès. La date de remise du rapport d'enquête a été repoussée de très nombreuses fois. En septembre 2025, un tribunal de Dacca a ordonné la confiscation de quatre-vingt-un millions de dollars auprès de RCBC. L'ordre a été transmis aux autorités philippines. Nous n'avons trouvé aucune trace de son exécution.
+
+En juin 2026, la presse bangladaise a rapporté qu'un projet d'acte d'accusation avait été préparé. La police judiciaire a contesté ces informations le jour même. Au moment où nous vérifions ce dossier, aucun acte n'a été déposé devant un tribunal.
+
+Enfin, à New York, la Banque du Bangladesh poursuit RCBC en justice. Elle attaque fin janvier 2019, devant le tribunal fédéral de Manhattan. Après un premier revers devant la justice fédérale, elle relance l'affaire le 27 mai 2020, devant la justice de l'État de New York, contre une vingtaine de personnes et d'entités. En février 2024, une cour d'appel confirme que l'affaire peut y être jugée. En juin 2024, la plus haute cour de l'État refuse la demande de RCBC de changer de juridiction. En 2026, la procédure est toujours en cours.
+
+Dix ans après, l'essentiel de l'argent n'est pas revenu. Et personne n'a été jugé pour avoir organisé le casse.
+
+## Leçon
+
+Avant de conclure, une précision. Tout ce que l'on sait des auteurs vient de l'accusation américaine. Aucun tribunal ne l'a encore examinée. Ce qui, en revanche, est établi par des jugements, ce sont les comptes ouverts sous de fausses identités, et l'argent blanchi aux Philippines.
+
+Faisons maintenant les comptes. Ils sont étonnants.
+
+Neuf cent cinquante et un millions de dollars demandés. Huit cent cinquante millions bloqués, à cause d'un nom de rue. Cent un millions payés. Vingt millions récupérés, grâce à une faute de frappe. Quatre-vingt-un millions partis aux Philippines. Environ quinze millions rendus.
+
+Et environ soixante-cinq millions de dollars qu'on n'a jamais revus.
+
+Pour la Banque du Bangladesh, c'est une perte énorme. Pour les voleurs, c'est aussi, à sa manière, un échec. Ils visaient près d'un milliard. Au bout du compte, quatre-vingt-un millions sont vraiment sortis. Moins d'un dixième de la somme.
+
+Il y a, dans cette histoire, une ironie presque astronomique. Les voleurs avaient tout calculé. Les fuseaux horaires. Les week-ends. Le Nouvel An chinois. Une imprimante. Des mois de patience. Ils avaient prévu que les banques seraient lentes. Elles l'ont été.
+
+Mais leurs comptes les attendaient dans une rue dont le nom, par hasard, faisait sonner les alarmes des sanctions américaines.
+
+On a raconté au monde qu'une faute d'orthographe avait sauvé une banque. La vérité est plus simple, et plus vexante : les voleurs ont été trahis par une adresse. Celle qu'ils avaient choisie.
+
+Le crime paie… jusqu'au jour où il envoie la facture.
