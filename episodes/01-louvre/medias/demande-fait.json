@@ -15,12 +15,20 @@
   "Delacroix Apollon vainqueur du serpent Python|commons,openverse|image",
   "Jardin de l'Infante Louvre|commons,openverse|image",
   "Aéroport Paris-Charles-de-Gaulle terminal|commons,openverse|image",
-  "Aubervilliers|commons,openverse|image"
+  "Aubervilliers|commons,openverse|image",
+  "Joconde Léonard de Vinci|commons,openverse|image",
+  "Louvre Paris|commons,archive|video",
+  "Seine Paris quai|commons,archive|video",
+  "Paris nuit circulation|commons,archive|video",
+  "Pont des Arts|commons,archive|video",
+  "Paris périphérique|commons,archive|video"
  ],
  "prendre": [
   "emeraudes-collier",
   "saphirs-collier",
-  "vitrine-joyaux-couronne"
+  "vitrine-joyaux-couronne",
+  "joconde",
+  "regent-objet"
  ],
  "planches_version": 2
 }
