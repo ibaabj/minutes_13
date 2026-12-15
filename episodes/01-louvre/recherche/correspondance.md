@@ -50,7 +50,7 @@ Chaque phrase factuelle du script et du Short renvoie à une ligne de `faits.md`
 | En 2024, 39 % des salles avec caméra ; dans l'aile Denon, plus d'une salle sur trois sans caméra. | F34 |
 | Plan de sûreté : 29 M€ → 83 M€ ; 3 M€ investis de 2018 à 2024 ; fin des travaux en 2032. | F35 |
 | La Cour : le musée a privilégié les opérations visibles et attractives. | F36 |
-| Une grille… retirée en 2003 ou 2004 (selon la présidente du Louvre)… pas remise en 2025. | F40 |
+| Une grille… retirée au début des années 2000 ; en 2018, on décide de ne pas la remettre (IGAC). | F40 |
 | Gilets de chantier, simulent une opération de maintenance (selon la présidente du Louvre). | F13 |
 | Le commando compte quatre hommes, selon les médias. Deux montent, deux en scooter. | F14 |
 | Un dimanche, juste après l'ouverture… plein de visiteurs et d'agents. | F16, F19 |
@@ -79,7 +79,7 @@ Chaque phrase factuelle du script et du Short renvoie à une ligne de `faits.md`
 | Matériel abandonné (liste) ; gilet jaune un peu plus loin. | F29 |
 | Au Sénat, la présidente : seule caméra vers l'ouest, ne couvre pas le balcon. | F41 |
 | Enquête administrative : caméra du jardin de l'Infante, a filmé la nacelle et les hommes sur le balcon ; écrans insuffisants ; images affichées à 9 h 38. | F42 |
-| Devant les députés : fuite empêchable « à trente secondes près ». | F43 |
+| Devant les députés, un auteur de l'enquête reprend une formule qui circule : « à trente secondes près ». | F43 |
 | BRB et OCBC, une centaine d'enquêteurs, 150 prélèvements, 189 scellés. | F46 |
 | ADN : un suspect sur un scooter, un autre sur une vitrine et des objets abandonnés (procureure). | F47 |
 | 25 octobre, vers 20 h, Roissy, Algérie, sans billet retour ; 40 minutes plus tard, Aubervilliers ; trentenaires. | F48 |
