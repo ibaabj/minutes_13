@@ -1,0 +1,159 @@
+# Minutes 13 — Épisode 11 — Elizabeth Holmes et Theranos
+# Faits : recherche/faits.md (vérifiés le 15/12/2026). Correspondance phrase par phrase : recherche/correspondance.md.
+# Elizabeth Holmes et Ramesh « Sunny » Balwani : condamnés définitivement (appels rejetés) : nommés.
+# Témoins publics du procès nommés : Erika Cheung, Adam Rosendorff, James Mattis. Journaliste : John Carreyrou. Membres du conseil et investisseurs : publics.
+# Le jeune employé lanceur d'alerte (n'a pas témoigné au procès) n'est pas nommé.
+# Les accusations de violences de Holmes contre Balwani (non jugées, contestées) ne sont pas racontées.
+# Aucune méthode : on dit que les analyses passaient sur des machines du commerce, jamais comment on trompe un contrôle.
+# Sources uniques non utilisées : F05, F12, F16, F30, F45 (mois), F58, F60, F65, F74 ; citation du procureur Leach ; nom « Amendement 821 ».
+# Les lignes qui commencent par # ne sont pas lues par la voix.
+
+## Accroche
+
+San José, Californie. Le 3 janvier 2022.
+
+Après sept jours de délibération, un jury rend son verdict dans l'affaire Elizabeth Holmes.
+
+Sur les quatre chefs d'accusation qui concernent des patients, des gens qui ont confié leur sang à sa société et reçu des résultats d'analyse, le jury dit : non coupable.
+
+Sur quatre chefs qui concernent des investisseurs, le jury dit : coupable.
+
+Retenez ce détail, parce qu'il résume toute l'affaire. Elizabeth Holmes ne sera pas condamnée pour avoir trompé des malades. Elle sera condamnée pour avoir trompé des investisseurs. Des gens qui lui ont confié des centaines de millions de dollars pour une machine qui devait changer la médecine.
+
+Cette machine s'appelait l'Edison. Theranos en a vanté les mérites pendant des années. Sa société a mis au point trois cents tests sur petits échantillons de sang.
+
+L'Edison n'en a jamais fait tourner que douze.
+
+À une époque, des investisseurs ont acheté des actions de Theranos à un prix qui valorisait la société à neuf milliards de dollars. Pas neuf milliards versés. Neuf milliards sur le papier. Et sur le papier, Elizabeth Holmes était milliardaire.
+
+Ici Minutes 13. Voici le dossier Theranos : une goutte de sang valorisée neuf milliards de dollars.
+
+## Contexte
+
+Elizabeth Holmes est née en février 1984. En 2002, elle entre à Stanford, l'une des universités les plus prestigieuses des États-Unis, pour étudier le génie chimique.
+
+À l'automne 2003, elle a dix-neuf ans. Elle est en deuxième année. Et elle fonde sa société : Theranos. Quelques mois plus tard, elle quitte Stanford. Elle dirigera Theranos jusqu'en 2018.
+
+L'idée tient en une phrase, et c'est précisément sa force. Aujourd'hui, pour une analyse de sang, on vous pique au bras et on remplit des tubes. Theranos promet de faire mieux : quelques gouttes prélevées au bout du doigt, des résultats rapides, fiables, bon marché.
+
+Le slogan de la société : « One tiny drop changes everything. » Une toute petite goutte change tout.
+
+Le sang est recueilli dans de petits tubes maison, les « nanotainers ». Et il doit être analysé par un appareil maison : l'Edison.
+
+Pour porter ce projet, Elizabeth Holmes a un style. Elle s'habille en noir, col roulé compris, comme Steve Jobs. En 2014, le magazine Fortune la décrit vêtue de noir quatre jours de suite. En octobre 2015, le magazine Inc. titre un article sur elle : « The Next Steve Jobs ». Le prochain Steve Jobs.
+
+En 2009, un homme rejoint la société : Ramesh Balwani, surnommé Sunny. Il en devient le président et le directeur des opérations. Il supervise le laboratoire et les relations avec les partenaires. Il a aussi une relation amoureuse avec Elizabeth Holmes, de 2004 à 2016.
+
+Et autour d'eux, la Silicon Valley fait ce qu'elle sait faire : elle mise sur un récit. Une jeune fondatrice, une goutte de sang, une machine qui va remplacer les laboratoires. Il ne manque qu'une chose : que la machine fasse ce qu'on dit qu'elle fait.
+
+## Le plan
+
+Le plan de Theranos repose sur trois piliers. Des investisseurs prestigieux. Un conseil d'administration impressionnant. Et un grand partenaire commercial.
+
+D'abord, l'argent. À la mi-2014, Theranos a déjà levé plus de quatre cents millions de dollars. Au total, la société lèvera environ sept cents millions selon la SEC, le gendarme de la Bourse américaine, et près d'un milliard selon la presse.
+
+Parmi les investisseurs, des noms connus : Rupert Murdoch, Larry Ellison, les familles Walton et DeVos. La famille DeVos, à elle seule, investit cent millions de dollars. Et chaque grand nom qui entre au capital rend le suivant plus facile à convaincre.
+
+En 2014, des investisseurs achètent des actions à un prix qui valorise la société à environ neuf milliards de dollars. Holmes en possède environ la moitié. Le magazine Forbes estime sa fortune à quatre milliards et demi, et la présente comme la plus riche des femmes qui ont fait fortune seules.
+
+Ensuite, le conseil d'administration. On y trouve deux anciens secrétaires d'État, George Shultz et Henry Kissinger. Un ancien secrétaire à la Défense, William Perry. Deux anciens sénateurs, Sam Nunn et Bill Frist. Et le général James Mattis. Des diplomates, des militaires, des hommes politiques. Des noms qui ouvrent toutes les portes.
+
+Enfin, le partenaire. Theranos s'associe dès 2010 à Walgreens, une grande chaîne de pharmacies américaine. À l'automne 2013, le service ouvre dans une pharmacie Walgreens de Palo Alto, puis dans la région de Phoenix, en Arizona. En juin 2014, il existe vingt et un centres. Theranos a aussi un accord avec les supermarchés Safeway.
+
+Sur le papier, tout y est. Des milliardaires qui investissent. Des anciens ministres qui siègent. Une chaîne de pharmacies qui ouvre ses portes. Chaque nom rassure le suivant.
+
+Et Holmes et Balwani racontent aux investisseurs une histoire précise. Selon l'accusation, ils annoncent plus de cent millions de dollars de chiffre d'affaires pour 2014, et environ un milliard pour 2015. Ils affirment que les analyses passent sur les appareils de Theranos. Holmes laisse aussi croire que l'armée américaine utilise ses appareils, sur le terrain, jusque dans des hélicoptères d'évacuation.
+
+## Bascule
+
+Voici maintenant ce qui se passait réellement. Et pour ça, on a mieux que des rumeurs : on a les jugements.
+
+En 2014, Theranos n'annonce pas cent millions de dollars de chiffre d'affaires. Elle en fait un peu plus de cent mille. Mille fois moins.
+
+L'armée américaine ? Elle n'a jamais utilisé l'appareil. C'est le général Mattis lui-même, ancien membre du conseil et investisseur, qui le dira au procès, en septembre 2021.
+
+Les analyses ? Sur les trois cents tests mis au point, l'Edison n'en a fait tourner que douze. Fin 2014, selon le Wall Street Journal, quinze sur plus de deux cent quarante proposés. Les autres passaient sur des machines du commerce, fabriquées par d'autres sociétés, parfois modifiées par Theranos. Et l'Edison restera le seul appareil maison jamais utilisé sur des patients : le « miniLab », la nouvelle génération présentée ensuite comme la suite de l'histoire, n'a jamais servi à personne.
+
+Et selon les employés qui ont témoigné, l'Edison échouait régulièrement à ses contrôles qualité. Leurs inquiétudes remontaient jusqu'à Holmes et Balwani. Elles étaient écartées.
+
+Pour l'accusation, Theranos savait ne pas pouvoir produire de façon fiable certains tests, dont le potassium, le sodium ou le VIH. Au procès, des patients sont venus témoigner de résultats erronés.
+
+Il y a aussi les rapports. Pour convaincre Walgreens, Theranos envoie des rapports favorables à sa technologie, portant les logos des laboratoires Pfizer et Schering-Plough. Au procès, en novembre 2021, Holmes reconnaît avoir ajouté elle-même ces logos. Ces laboratoires n'avaient jamais validé la technologie.
+
+Et la FDA, l'autorité américaine du médicament ? Elle a bien autorisé un test de Theranos, en juillet 2015. Un seul. Un test d'anticorps de l'herpès.
+
+La cour d'appel résumera plus tard : l'appareil n'a pas donné de résultats plus rapides ni plus précis que les techniques classiques, et les réussites vantées étaient « des demi-vérités et de purs mensonges ».
+
+Pendant ce temps, à l'intérieur de la société, des employés commencent à douter.
+
+Erika Cheung a été embauchée à la sortie de l'université. Elle est assistante de laboratoire chez Theranos pendant six mois, en 2013 et 2014. Mal à l'aise de traiter des échantillons de patients, elle démissionne.
+
+Un autre jeune employé, petit-fils de George Shultz, le membre du conseil, renseigne un journaliste. Theranos l'accuse de violer ses engagements de confidentialité. Sa famille dépensera plus de quatre cent mille dollars en frais d'avocats.
+
+L'ancien directeur du laboratoire, Adam Rosendorff, parle lui aussi au journaliste.
+
+Le journaliste s'appelle John Carreyrou. Il travaille au Wall Street Journal. Et Theranos, représentée par l'avocat David Boies, tente d'intimider ses sources par des menaces de poursuites.
+
+## La chute
+
+Le 15 octobre 2015, le Wall Street Journal publie l'enquête de John Carreyrou. Elle révèle que la plupart des tests ne passent pas par l'Edison. Theranos répond que l'article est faux, « sur le plan factuel et scientifique ».
+
+C'est la première fissure. L'effondrement, lui, va prendre trois ans.
+
+Neuf jours après l'article, le 24 octobre 2015, Walgreens suspend l'ouverture de nouveaux centres Theranos. Le partenariat, que Holmes et Balwani présentaient aux investisseurs comme en pleine expansion, se réduisait en réalité depuis un moment.
+
+En 2015, Erika Cheung écrit à la CMS, l'agence fédérale qui contrôle les laboratoires. Sa lettre déclenche une inspection surprise. Fin 2015, les inspecteurs concluent que les pratiques du laboratoire présentent un « danger immédiat » pour la santé des patients.
+
+Le 7 juillet 2016, la CMS sanctionne : le certificat du laboratoire de Newark, en Californie, est révoqué, et Elizabeth Holmes a l'interdiction de posséder ou de diriger un laboratoire pendant deux ans.
+
+En 2016, Theranos annule tous les résultats de l'Edison de 2014 et 2015. Des dizaines de milliers de comptes rendus corrigés sont envoyés. Pour la justice, cette annulation n'avait rien de volontaire.
+
+Walgreens met fin au partenariat cette année-là et ferme les centres Theranos.
+
+En Arizona, Theranos a vendu environ un million et demi de tests à plus de cent soixante-quinze mille personnes. Plus d'un sur dix a été annulé ou corrigé. En avril 2017, la société accepte de tous les rembourser. Le même mois, elle s'engage auprès de la CMS à ne plus faire d'analyses de sang pendant au moins deux ans. Une société d'analyses de sang qui promet de ne plus en faire.
+
+Et les neuf milliards ? Les investisseurs détiennent des actions prioritaires, remboursées avant celles de la fondatrice. En juin 2016, Forbes ramène la valeur de Theranos à environ huit cents millions de dollars. Et la fortune d'Elizabeth Holmes à : rien.
+
+Le 14 mars 2018, la SEC accuse Theranos, Holmes et Balwani d'une « fraude massive ». Sans reconnaître les faits, Holmes accepte de payer cinq cent mille dollars, rend près de dix-neuf millions d'actions, et a l'interdiction de diriger une société cotée pendant dix ans. Balwani refuse de transiger.
+
+Le 14 juin 2018, un grand jury fédéral inculpe Holmes et Balwani pour complot et fraude électronique. Holmes quitte la direction de Theranos.
+
+En septembre 2018, Theranos annonce sa dissolution. L'argent restant ira aux créanciers. Les actionnaires ne recevront rien.
+
+Une toute petite goutte devait tout changer. La société aura duré quinze ans.
+
+## Verdict
+
+Les deux procès sont séparés. Holmes est jugée fin 2021, à San José. Pendant sept jours, elle témoigne. Le col roulé noir a disparu. Elle se présente en visionnaire, une fondatrice qui a cru à son projet. Le procès devient celui d'une époque : en Silicon Valley, on aime l'adage « Fake it till you make it ». Fais semblant jusqu'à ce que ça marche. Ce procès va tester sa limite.
+
+Le 3 janvier 2022, le verdict tombe. C'est celui de l'ouverture de ce dossier. Coupable de complot et de trois fraudes envers des investisseurs, pour des virements de plus de cent quarante millions de dollars. Acquittée des quatre chefs concernant les patients. Sur trois autres chefs, le jury ne s'accorde pas ; l'accusation renonce ensuite à les rejuger.
+
+Le 7 juillet 2022, un autre jury juge Sunny Balwani. Lui est reconnu coupable des douze chefs. Investisseurs et patients compris.
+
+Le 18 novembre 2022, le juge Edward Davila condamne Elizabeth Holmes à cent trente-cinq mois de prison. Onze ans et trois mois, suivis de trois ans de liberté surveillée. L'accusation demandait quinze ans. La défense, dix-huit mois au plus. Chaque chef était passible de vingt ans de prison au maximum. Le juge retient une perte d'environ cent vingt millions de dollars et plus de dix victimes. Il choisit le bas de la fourchette prévue par les lignes directrices fédérales.
+
+Le 7 décembre 2022, Sunny Balwani est condamné à cent cinquante-cinq mois. Douze ans et onze mois.
+
+En mai 2023, le juge fixe la restitution : quatre cent cinquante-deux millions de dollars, à payer ensemble par Holmes et Balwani. Dont cent vingt-cinq millions pour Rupert Murdoch, quarante millions pour Walgreens, quatorze millions et demi pour Safeway.
+
+Le 30 mai 2023, Elizabeth Holmes entre au camp pénitentiaire fédéral de Bryan, au Texas. Balwani était entré en prison le mois précédent, en Californie.
+
+Le 24 février 2025, la cour d'appel confirme tout : les condamnations, les peines, la restitution. En octobre 2026, la Cour suprême refuse d'examiner le recours de Balwani.
+
+Le 26 mars 2026, le juge Davila réduit la peine de Holmes à cent vingt-trois mois, en appliquant une règle rétroactive plus favorable aux condamnés sans antécédents. Il souligne que cette réduction ne diminue pas l'énormité de ses crimes.
+
+Au 15 décembre 2026, le Bureau des prisons prévoit sa sortie le 22 février 2030, après un transfert dans un centre de réinsertion au Texas prévu en août 2027. Ce sont des projections : elles peuvent encore changer. Elle vivra ensuite à Austin, sous le contrôle du service de probation. Elle a demandé au président Donald Trump de commuer sa peine. À cette date, aucune décision n'a été annoncée. Et même accordée, une commutation n'effacerait pas la restitution. Elle continue de clamer son innocence.
+
+Pour Balwani, la sortie est prévue en avril 2033.
+
+## Leçon
+
+Theranos n'a pas échoué parce que l'idée était absurde. Elle a échoué parce que la machine ne faisait pas ce qu'on disait, et qu'on a continué à le dire.
+
+Douze tests sur trois cents. Cent mille dollars au lieu de cent millions. Une armée qui n'a jamais utilisé l'appareil. Des logos ajoutés à la main sur des rapports.
+
+Le plus étonnant, c'est le conseil d'administration. Deux anciens secrétaires d'État, un ancien secrétaire à la Défense, un général, deux anciens sénateurs. Des noms qui rassuraient tout le monde. Et pourtant, c'est une assistante de laboratoire, embauchée à la sortie de l'université, qui a écrit la lettre qui a tout déclenché.
+
+Et c'est là toute l'ironie du verdict. Pour Elizabeth Holmes, la justice n'a pas retenu la fraude envers les patients, ceux qui ont reçu de faux résultats. Elle a retenu la fraude envers les investisseurs. Son associé, lui, a été condamné pour les deux. En Silicon Valley, on peut promettre beaucoup de choses. Mais quand on ment à ceux qui signent les chèques, on finit par devoir rendre des comptes. Quatre cent cinquante-deux millions de dollars de comptes.
+
+Le crime paie… jusqu'au jour où il envoie la facture.
