@@ -6,7 +6,7 @@
 - [x] VALIDATION 1 accordée le 15/12/2026 (« validé 02 à 10 ») ; titre retenu : celui proposé dans validation/validation1-lot-02-07.md
 - [ ] D. Voix
 - [ ] E. Storyboard
-- [ ] VALIDATION 2
+- [ ] VALIDATION 2 — mode autonome accordé le 15/12/2026 (« mode autonome pour 04 à 10 ») : validation 2 sautée
 - [ ] F. Médias libres
 - [ ] G. Reconstitutions
 - [ ] H. Animation

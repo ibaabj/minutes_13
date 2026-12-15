@@ -1,0 +1,12 @@
+# Épisodes dont la voix off est à générer (un dossier par ligne). Modifier ce fichier et pousser lance .github/workflows/voix.yml.
+# Seuls les épisodes dont NOTES-avancement.md coche la VALIDATION 1 sont traités.
+01-louvre
+02-lustig
+03-madoff
+04-ghosn
+05-spaggiari
+06-hushpuppi
+07-cooper
+08-bangladesh
+09-joconde
+10-alcatraz
