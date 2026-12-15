@@ -1,0 +1,46 @@
+# Minutes 13 — collecte des médias libres (Commons, Openverse, Library of Congress, Internet Archive) sur GitHub Actions.
+# Déclenchement : pousser un episodes/NN-slug/medias/demande.json (voir outils/medias_demande.py), ou lancer à la main.
+# Le résultat (candidats.json, planches d'aperçus, originaux, versions traitées, credits.csv) est commité sur la branche.
+name: Collecter les médias
+
+on:
+  push:
+    paths: ['episodes/*/medias/demande.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: medias
+  cancel-in-progress: false
+
+jobs:
+  collecter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q numpy scipy pillow rembg onnxruntime
+      - name: Cache du modèle de détourage
+        uses: actions/cache@v4
+        with: { path: ~/.u2net, key: rembg-u2net }
+      - name: Demandes de chaque épisode
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          EUROPEANA_API_KEY: ${{ secrets.EUROPEANA_API_KEY }}
+          NARA_API_KEY: ${{ secrets.NARA_API_KEY }}
+        run: |
+          for d in episodes/*/medias/demande.json; do python outils/medias_demande.py "$(dirname "$(dirname "$d")")"; done
+      - name: Commit des médias
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add episodes/*/medias
+          git diff --cached --quiet && { echo "Rien de nouveau"; exit 0; }
+          git commit -q -m "Médias collectés (workflow ${{ github.run_number }})"
+          for i in 1 2 3; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep 10; done
+          exit 1

@@ -108,6 +108,8 @@ def commons(q, typ, n):
     d = get('https://commons.wikimedia.org/w/api.php', {
         'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': f'{q} {ext}', 'gsrnamespace': 6,
         'gsrlimit': n, 'prop': 'imageinfo', 'iiprop': 'url|extmetadata|mime|size', 'iiurlwidth': 2400})
+    if 'error' in d:   # Commons répond parfois 200 avec une erreur (limite de débit) : ne pas la confondre avec « aucun résultat »
+        raise RuntimeError(f"Commons : {d['error'].get('code')} — {d['error'].get('info', '')[:120]}")
     out = []
     for p in (d.get('query', {}).get('pages', {}) or {}).values():
         ii = (p.get('imageinfo') or [{}])[0]; md = ii.get('extmetadata', {})
@@ -266,12 +268,14 @@ SOURCES = {'commons': commons, 'openverse': openverse, 'loc': loc, 'archive': ar
 
 
 def chercher(ep, q, sources, typ, n):
-    tous = []
+    tous, echecs = [], []
     for s in sources:
         try:
             r = SOURCES[s](q, typ, n)
         except Exception as e:
-            print(f'  ⚠ {s} : {e}', file=sys.stderr); continue
+            print(f'  ⚠ {s} : ÉCHEC, résultats inconnus ({e})', file=sys.stderr); echecs.append(s); continue
+        if not r:
+            print(f'  · {s} : aucun résultat', file=sys.stderr)
         for c in r:
             if AGENCES.search(f"{c['auteur']} {c['credit']}"):
                 c['accepte'] = False; c['licence'] += ' — REFUSÉ : agence de presse'
@@ -284,6 +288,7 @@ def chercher(ep, q, sources, typ, n):
     for c in tous:
         print(f"{'✓' if c['accepte'] else '✗'} {c['id']:<28} {c['licence'][:26]:<26} {c['taille']:<11} {c['titre'][:60]}  — {c['auteur'][:40]}")
     print(f"{sum(c['accepte'] for c in tous)} acceptés sur {len(tous)} (candidats gardés dans {f})")
+    return tous, echecs
 
 
 def fichier_archive(ident, typ):

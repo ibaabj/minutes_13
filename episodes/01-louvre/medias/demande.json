@@ -1,0 +1,120 @@
+{
+ "_aide": "Voir outils/medias_demande.py. Traité par .github/workflows/medias.yml à chaque poussée.",
+ "chercher": [
+  {
+   "q": "Galerie d'Apollon Louvre",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Couronne impératrice Eugénie Louvre",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Diadème impératrice Eugénie perles",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Grand noeud de corsage impératrice Eugénie",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Parure émeraudes Marie-Louise Louvre",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Parure saphirs reine Marie-Amélie Louvre",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Régent diamant Louvre",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Sancy diamant Louvre",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Broche reliquaire Mazarin Louvre",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Pyramide du Louvre",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Grande Galerie Louvre",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Joconde Léonard de Vinci",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Louvre quai François-Mitterrand façade",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Galerie d'Apollon plafond",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Delacroix Apollon vainqueur du serpent Python",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Hôtel de la Marine place de la Concorde",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Jardin de l'Infante Louvre",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Aéroport Paris-Charles-de-Gaulle terminal",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  },
+  {
+   "q": "Aubervilliers",
+   "sources": "commons,openverse",
+   "type": "image",
+   "n": 12
+  }
+ ],
+ "prendre": []
+}

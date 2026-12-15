@@ -10,7 +10,9 @@ __pycache__/
 *.wav
 episodes/*/voix/cache/
 episodes/*/voix/_assemblage/
-episodes/*/medias/videos/
+episodes/*/medias/videos/originaux/
+episodes/*/medias/videos/traitees/
+!episodes/*/medias/videos/extraits/*.mp4
 episodes/*/scenes/*_img*.jpg
 motion-studio/scenes/*_img*.jpg
 analyse/documentaire/

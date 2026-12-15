@@ -85,6 +85,21 @@ def objet(ep, src):
     print(out)
 
 
+def sequence(extrait, out):
+    """Extrait traité (mp4) -> séquence JPG à 30 img/s, numérotée 0001.jpg…"""
+    out.mkdir(parents=True, exist_ok=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(extrait), '-vf', f'fps={FPS}', '-q:v', '3', str(out / '%04d.jpg')], check=True)
+
+
+def sequences(ep):
+    """Régénère toutes les séquences JPG d'un épisode depuis medias/videos/extraits/ (rendu sur GitHub Actions)."""
+    ep = Path(ep)
+    for ext in sorted((ep / 'medias' / 'videos' / 'extraits').glob('*.mp4')):
+        out = ep / 'medias' / 'videos' / 'traitees' / ext.stem
+        if not (out / '0001.jpg').exists():
+            sequence(ext, out); print(f'{out} : {len(list(out.glob("*.jpg")))} images')
+
+
 def video(ep, src, debut, duree, largeur=1920):
     if not 2 <= duree <= 6:
         sys.exit('Un extrait dure de 2 à 6 s (section 6).')
@@ -95,8 +110,11 @@ def video(ep, src, debut, duree, largeur=1920):
     out.mkdir(parents=True)
     filtre = (f'fps={FPS},scale={largeur}:-2:flags=lanczos,format=gray,eq=contrast=1.25:brightness=-0.02,'
               f'noise=alls={int(GRAIN * 60)}:allf=t,vignette=angle=PI/3.2:mode=forward,format=yuvj420p')
+    # l'extrait traité (léger, commité) sert à régénérer la séquence JPG sur GitHub Actions : traitement.py sequences
+    ext = ep / 'medias' / 'videos' / 'extraits' / (src.stem + '.mp4'); ext.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(debut), '-t', str(duree), '-i', str(src), '-an', '-vf', filtre,
-                    '-q:v', '3', str(out / '%04d.jpg')], check=True)
+                    '-c:v', 'libx264', '-crf', '14', '-preset', 'slow', '-pix_fmt', 'yuv420p', str(ext)], check=True)
+    sequence(ext, out)
     n = len(list(out.glob('*.jpg')))
     (out / 'info.json').write_text(json.dumps({'images': n, 'fps': FPS, 'debut_source_s': debut, 'duree_s': duree}))
     credit(ep, src, out / '0001.jpg', MODIF_VIDEO.format(d=duree), dossier=out)
@@ -128,12 +146,14 @@ def tout(ep):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('mode', choices=['photo', 'objet', 'video', 'tout'])
+    ap.add_argument('mode', choices=['photo', 'objet', 'video', 'tout', 'sequences'])
     ap.add_argument('episode'); ap.add_argument('source', nargs='?')
     ap.add_argument('--debut', type=float, default=0); ap.add_argument('--duree', type=float, default=4)
     a = ap.parse_args()
     if a.mode == 'tout':
         return tout(a.episode)
+    if a.mode == 'sequences':
+        return sequences(a.episode)
     if not a.source:
         ap.error('source manquante')
     {'photo': lambda: photo(a.episode, a.source), 'objet': lambda: objet(a.episode, a.source),
