@@ -24,7 +24,7 @@ import argparse, csv, html, json, os, re, sys, time, urllib.parse, urllib.reques
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
-UA = 'Minutes13-Studio/1.0 (documentary production; media licence checker) python-urllib'
+UA = 'Minutes13-Studio/1.0 (documentary production; media licence checker)'
 COLONNES = ['fichier', 'titre', 'auteur', 'url_source', 'licence', 'url_licence', 'modifications']
 AGENCES = re.compile(r'\b(AFP|Agence France[- ]Presse|Reuters|Getty|AP Photo|Associated Press|EPA|Sipa|Corbis|'
                      r'Alamy|Shutterstock|Bridgeman|Magnum|Gamma|Abaca|Keystone|Rapho|Roger[- ]Viollet)\b', re.I)
@@ -45,7 +45,7 @@ def env(k):
 def get(url, params=None, essais=3, brut=False, headers=None):
     if params:
         url += ('&' if '?' in url else '?') + urllib.parse.urlencode(params)
-    h = {'User-Agent': UA, 'Accept': 'application/json'}
+    h = {'User-Agent': UA, 'Accept': '*/*' if brut else 'application/json'}
     h.update(headers or {})
     for n in range(essais + 1):
         try:

@@ -43,7 +43,7 @@
     {
      "mot": "Sauf que dehors",
      "type": "photo",
-     "img": "images/traitees/louvre-facade-seine.jpg",
+     "img": "images/traitees/facade-louvre-seine.jpg",
      "legende": "Le Louvre, côté Seine",
      "mouvement": "avant"
     },
@@ -82,25 +82,22 @@
      "titre": "Bijoux de la Couronne disparus",
      "objets": [
       {
-       "img": "images/traitees/diademe-eugenie.png",
        "icone": "couronne",
        "nom": "Diadème d'Eugénie",
        "date": "perles"
       },
       {
-       "img": "images/traitees/noeud-corsage.png",
        "icone": "diamant",
        "nom": "Grand nœud",
        "date": "de corsage"
       },
       {
-       "img": "images/traitees/collier-emeraudes.png",
+       "img": "images/traitees/emeraudes-collier.png",
        "icone": "diamant",
        "nom": "Collier",
        "date": "émeraudes"
       },
       {
-       "img": "images/traitees/diademe-saphirs.png",
        "icone": "couronne",
        "nom": "Diadème",
        "date": "saphirs"
@@ -211,7 +208,7 @@
      "titre": "Galerie d'Apollon, 19.10.2025",
      "objets": [
       {
-       "img": "images/traitees/regent.png",
+       "img": "images/traitees/regent-objet.png",
        "icone": "diamant",
        "nom": "Le Régent",
        "date": "≈ 140 carats"
@@ -232,7 +229,7 @@
     {
      "mot": "Il y a la parure d'émeraudes",
      "type": "photo",
-     "img": "images/traitees/parure-emeraudes.jpg",
+     "img": "images/traitees/emeraudes-collier.png",
      "mise": "tirage",
      "legende": "Parure d'émeraudes",
      "date": "Marie-Louise, 1810"
@@ -240,7 +237,7 @@
     {
      "mot": "Il y a la parure de saphirs",
      "type": "photo",
-     "img": "images/traitees/parure-saphirs.jpg",
+     "img": "images/traitees/saphirs-collier.png",
      "mise": "tirage",
      "legende": "Parure de saphirs",
      "date": "achetée en 1985"
@@ -248,10 +245,11 @@
     {
      "mot": "Et il y a les bijoux de l'impératrice",
      "type": "photo",
-     "img": "images/traitees/diademe-eugenie.jpg",
-     "legende": "Diadème de l'impératrice Eugénie",
-     "date": "revenu en 1992",
-     "mouvement": "avant"
+     "img": "images/traitees/eugenie-portrait.jpg",
+     "legende": "L'impératrice Eugénie",
+     "date": "portrait photographique",
+     "mouvement": "avant",
+     "mise": "tirage"
     },
     {
      "mot": "Un diadème de deux cent douze",
@@ -262,11 +260,14 @@
     },
     {
      "mot": "Une immense broche en forme",
-     "type": "photo",
-     "img": "images/traitees/noeud-corsage.jpg",
-     "mise": "tirage",
-     "legende": "Grand nœud de corsage",
-     "date": "vendu en 1887"
+     "type": "D4",
+     "objets": [
+      {
+       "icone": "diamant",
+       "nom": "Grand nœud de corsage",
+       "date": "vendu en 1887"
+      }
+     ]
     },
     {
      "mot": "Le Louvre l'a rachetée en 2008",
@@ -277,11 +278,14 @@
     },
     {
      "mot": "Et enfin, la couronne",
-     "type": "photo",
-     "img": "images/traitees/couronne-eugenie.jpg",
-     "legende": "Couronne de l'impératrice Eugénie",
-     "date": "au Louvre depuis 1988",
-     "mouvement": "avant"
+     "type": "D4",
+     "objets": [
+      {
+       "icone": "couronne",
+       "nom": "Couronne d'Eugénie",
+       "date": "au Louvre depuis 1988"
+      }
+     ]
     },
     {
      "mot": "Cinquante-six émeraudes",
@@ -315,7 +319,7 @@
      "type": "photo",
      "img": "images/traitees/garde-meuble.jpg",
      "legende": "Le Garde-Meuble",
-     "date": "pillé en septembre 1792",
+     "date": "place de la Concorde, pillé en septembre 1792",
      "mouvement": "droite"
     },
     {
@@ -379,13 +383,14 @@
     {
      "mot": "Retiens bien ce balcon",
      "type": "photo",
-     "img": "images/traitees/balcon-apollon.jpg",
-     "legende": "Le balcon, côté Seine",
+     "img": "images/traitees/quai-francois-mitterrand.jpg",
+     "legende": "Le Louvre, côté Seine",
      "c4": {
       "x": 50,
       "y": 45
      },
-     "mouvement": "avant"
+     "mouvement": "avant",
+     "date": "quai François-Mitterrand"
     }
    ]
   },
@@ -453,11 +458,9 @@
     },
     {
      "mot": "Pourquoi une nacelle",
-     "type": "photo",
-     "img": "images/traitees/balcon-apollon.jpg",
-     "mise": "tirage",
-     "legende": "La porte-fenêtre du balcon",
-     "date": "galerie d'Apollon"
+     "type": "D3",
+     "icone": "porte",
+     "legende": "la porte-fenêtre du balcon"
     },
     {
      "mot": "Et ce balcon, justement",
@@ -618,7 +621,7 @@
     {
      "mot": "Le camion est en place",
      "type": "photo",
-     "img": "images/traitees/louvre-facade-seine.jpg",
+     "img": "images/traitees/facade-louvre-seine.jpg",
      "legende": "Le quai",
      "date": "au pied de la galerie d'Apollon",
      "mouvement": "droite"
@@ -720,13 +723,12 @@
      "titre": "Parure de saphirs",
      "objets": [
       {
-       "img": "images/traitees/diademe-saphirs.png",
        "icone": "couronne",
        "nom": "Diadème",
        "date": "saphirs"
       },
       {
-       "img": "images/traitees/collier-saphirs.png",
+       "img": "images/traitees/saphirs-collier.png",
        "icone": "diamant",
        "nom": "Collier",
        "date": "saphirs"
@@ -744,7 +746,7 @@
      "titre": "Parure d'émeraudes",
      "objets": [
       {
-       "img": "images/traitees/collier-emeraudes.png",
+       "img": "images/traitees/emeraudes-collier.png",
        "icone": "diamant",
        "nom": "Collier",
        "date": "émeraudes"
@@ -758,23 +760,25 @@
     },
     {
      "mot": "La broche dite reliquaire",
-     "type": "photo",
-     "img": "images/traitees/broche-reliquaire.jpg",
-     "mise": "tirage",
-     "legende": "Broche reliquaire",
-     "date": "diamants légués par Mazarin"
+     "type": "D4",
+     "objets": [
+      {
+       "icone": "diamant",
+       "nom": "Broche reliquaire",
+       "date": "diamants légués par Mazarin"
+      }
+     ]
     },
     {
      "mot": "Le diadème de perles",
-     "type": "photo",
-     "img": "images/traitees/diademe-eugenie.jpg",
-     "cadrage": {
-      "x": 40,
-      "y": 50
-     },
-     "legende": "Diadème de perles",
-     "date": "impératrice Eugénie",
-     "mouvement": "droite"
+     "type": "D4",
+     "objets": [
+      {
+       "icone": "couronne",
+       "nom": "Diadème de perles",
+       "date": "impératrice Eugénie"
+      }
+     ]
     },
     {
      "mot": "Et son grand nœud",
@@ -852,11 +856,14 @@
    "plans": [
     {
      "mot": "Dans la fuite, les voleurs",
-     "type": "photo",
-     "img": "images/traitees/couronne-eugenie.jpg",
-     "c2": true,
-     "legende": "Couronne d'Eugénie",
-     "date": "retrouvée au pied du musée"
+     "type": "D4",
+     "objets": [
+      {
+       "icone": "couronne",
+       "nom": "Couronne d'Eugénie",
+       "date": "retrouvée au pied du musée"
+      }
+     ]
     },
     {
      "mot": "Deuxième chose",
@@ -1185,10 +1192,10 @@
     {
      "mot": "Un diadème de l'impératrice",
      "type": "photo",
-     "img": "images/traitees/diademe-eugenie.jpg",
+     "img": "images/traitees/vitrine-joyaux-couronne.jpg",
      "mise": "tirage",
-     "legende": "Diadème de l'impératrice Eugénie",
-     "date": "connu du monde entier"
+     "legende": "Bijoux de la Couronne",
+     "date": "Louvre"
     },
     {
      "mot": "Plusieurs experts l'ont dit",
@@ -1267,9 +1274,9 @@
     {
      "mot": "Et au Louvre, l'une des premières",
      "type": "photo",
-     "img": "images/traitees/balcon-apollon.jpg",
-     "legende": "Le balcon",
-     "date": "une grille, de nouveau",
+     "img": "images/traitees/quai-francois-mitterrand.jpg",
+     "legende": "Le Louvre, côté Seine",
+     "date": "quai François-Mitterrand",
      "c4": {
       "x": 50,
       "y": 45
@@ -1299,9 +1306,9 @@
    {
     "mot": "Huit bijoux de la Couronne",
     "type": "photo",
-    "img": "images/traitees/diademe-eugenie.jpg",
+    "img": "images/traitees/vitrine-joyaux-couronne.jpg",
     "legende": "Bijoux de la Couronne",
-    "date": "Louvre, 19.10.2025",
+    "date": "Louvre",
     "mouvement": "avant"
    },
    {
@@ -1321,7 +1328,7 @@
    {
     "mot": "Dehors, côté Seine",
     "type": "photo",
-    "img": "images/traitees/louvre-facade-seine.jpg",
+    "img": "images/traitees/facade-louvre-seine.jpg",
     "legende": "Le Louvre, côté Seine",
     "mouvement": "droite"
    },
@@ -1354,11 +1361,14 @@
    },
    {
     "mot": "Dans la fuite, ils laissent",
-    "type": "photo",
-    "img": "images/traitees/couronne-eugenie.jpg",
-    "c2": true,
-    "legende": "Couronne d'Eugénie",
-    "date": "tombée dans la fuite"
+    "type": "D4",
+    "objets": [
+     {
+      "icone": "couronne",
+      "nom": "Couronne d'Eugénie",
+      "date": "tombée dans la fuite"
+     }
+    ]
    },
    {
     "mot": "Ils abandonnent leur matériel",

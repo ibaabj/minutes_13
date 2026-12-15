@@ -211,6 +211,71 @@
    "id": "commons:6958119",
    "nom": "vitrine-joyaux-couronne",
    "traitement": "photo"
+  },
+  {
+   "id": "commons:10213567",
+   "nom": "louvre-pyramide",
+   "traitement": "photo"
+  },
+  {
+   "id": "commons:90173451",
+   "nom": "louvre-grande-galerie",
+   "traitement": "photo"
+  },
+  {
+   "id": "openverse:44fb2cf7-9ecc-48fc-a4e3-2d7a31fb3bc2",
+   "nom": "joconde",
+   "traitement": "photo"
+  },
+  {
+   "id": "commons:122017592",
+   "nom": "galerie-apollon",
+   "traitement": "photo"
+  },
+  {
+   "id": "commons:101240494",
+   "nom": "apollon-plafond",
+   "traitement": "photo"
+  },
+  {
+   "id": "commons:102687316",
+   "nom": "delacroix-apollon",
+   "traitement": "photo"
+  },
+  {
+   "id": "commons:49150531",
+   "nom": "regent",
+   "traitement": "photo"
+  },
+  {
+   "id": "commons:125599716",
+   "nom": "regent-objet",
+   "traitement": "objet"
+  },
+  {
+   "id": "commons:49150465",
+   "nom": "sancy",
+   "traitement": "objet"
+  },
+  {
+   "id": "commons:46888234",
+   "nom": "jardin-infante",
+   "traitement": "photo"
+  },
+  {
+   "id": "commons:118306696",
+   "nom": "aubervilliers",
+   "traitement": "photo"
+  },
+  {
+   "id": "commons:129616480",
+   "nom": "roissy",
+   "traitement": "photo"
+  },
+  {
+   "id": "openverse:4d5ef6cb-337c-4348-b0fd-98dc66395e36",
+   "nom": "garde-meuble",
+   "traitement": "photo"
   }
  ],
  "planches_version": 2
