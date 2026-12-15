@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../node_modules/@fontsource/unbounded/latin-800.css"><link rel="stylesheet" href="../node_modules/@fontsource/unbounded/latin-500.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/cormorant-garamond/latin-500.css">
+<style>*{margin:0;box-sizing:border-box}body{width:1920px;height:1080px;overflow:hidden;background:#000;font-family:Unbounded;color:#fff}
+.shot{position:absolute;inset:0;overflow:hidden;display:none}.c{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.lab{position:absolute;font-weight:800;font-size:46px;letter-spacing:-1.5px;color:#0c0c0c}.lab i{position:absolute;font-style:normal;font-size:210px;left:-110px;top:-120px;opacity:.09}
+.lab span{display:block;font-size:23px;font-weight:500;letter-spacing:0;background:#0c0c0c;color:#fff;padding:5px 12px;margin-top:8px;width:max-content}
+#B{background:#060606;background-image:radial-gradient(#2a2a2a 1.6px,transparent 2px);background-size:60px 60px}
+#C{background:radial-gradient(800px 600px at 70% 40%,#3a0d02,#120401 70%)}
+.lv{font-family:'Cormorant Garamond';font-size:44px;fill:#ffb69a;opacity:.55}
+</style></head><body>
+<div class="shot" id="A"><div class="c" id="camA">
+ <svg class="c" style="transform:scale(1.25)"><rect width="1920" height="1080" fill="#ece7df"/><path d="M-200 -200H2200V-100L960 560Z" fill="#0f5c3e"/><path d="M960 560L2200 -100V1300H960Z" fill="#ff5a1f"/></svg>
+ <svg class="c" fill="none"><circle id="ring" cx="960" cy="560" r="250" stroke="#101010" stroke-width="5" transform="rotate(-90 960 560)"/><circle id="ring2" cx="960" cy="560" r="266" stroke="#fff" stroke-opacity=".7" stroke-width="2" transform="rotate(120 960 560)"/>
+  <path id="tri" d="M960 440L1064 620H856Z" fill="#fff" fill-opacity=".92"/></svg>
+ <div class="lab" id="l1" style="left:310px;top:640px"><i>1</i>Habitude<span>Chaque jour</span></div>
+ <div class="lab" id="l2" style="left:800px;top:120px;color:#fff"><i>2</i>Répétition<span style="background:#fff;color:#0f5c3e">Sans exception</span></div>
+ <div class="lab" id="l3" style="left:1280px;top:640px;color:#fff"><i>3</i>Résultat<span style="background:#fff;color:#ff5a1f">Composé</span></div>
+</div></div>
+<div class="shot" id="B"><div class="c" id="camB"><div class="c" id="world" style="width:3000px;height:1700px">
+ <svg class="c" style="width:3000px;height:1700px" fill="none"><defs><filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter></defs>
+  <path id="cvg" stroke="#ff7a3d" stroke-width="16" stroke-linecap="round" filter="url(#gl)" opacity=".8"/><path id="cv" stroke="#ffe3d2" stroke-width="6" stroke-linecap="round"/>
+  <circle id="hd2" r="46" fill="#ff7a3d" filter="url(#gl)" opacity=".8"/><circle id="hd" r="13" fill="#fff"/></svg>
+ <div id="j1" style="position:absolute;left:250px;top:1540px;font-size:30px;font-weight:800">Jour 1<div style="font-size:24px;font-weight:500;color:#9a9a9a;margin-top:6px">+1 % par jour</div></div>
+ <div id="j2" style="position:absolute;left:1830px;top:300px;font-size:30px;font-weight:800;text-align:right;width:420px">Jour 365<div style="font-size:120px;letter-spacing:-5px;color:#ff7a3d;line-height:1.1">×<span id="mx">1,0</span></div></div>
+</div></div></div>
+<div class="shot" id="C"><div class="c" id="camC"><svg class="c" fill="none" id="pyr"><defs><filter id="ng" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter></defs>
+ <g id="lvs"></g><path d="M960 150L1500 1010H420Z" stroke="#ff5a1f" stroke-width="12" filter="url(#ng)"/><path id="edge" d="M960 150L1500 1010H420Z" stroke="#ff7a4a" stroke-width="5"/>
+ <path id="climb" d="M1190 980C1100 950 1120 900 1040 870S900 830 930 760S1040 700 1000 620S900 560 950 470S990 360 960 292" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><circle id="cd" r="10" stroke="#fff" stroke-width="3.5" fill="#3a0d02"/>
+ <path id="dash" d="M560 700H1360" stroke="#fff" stroke-width="5" stroke-dasharray="26 18"/><path id="cap" d="M960 150L1053 298H867Z" fill="#fff"/><path id="tl" d="M690 300H860" stroke="#ff5a1f" stroke-width="3"/></svg>
+ <div id="top" style="position:absolute;left:330px;top:238px;font-family:'Cormorant Garamond';font-size:104px;letter-spacing:-2px;white-space:nowrap">Top 1 %</div></div></div>
+<script src="../engine.js"></script><script>
+const TOTAL=300;splitWords($('#top'));
+// courbe exponentielle 1,01^jour
+let d='',pts=[];for(let i=0;i<=365;i+=5){const x=260+i*6.3,y=1500-(Math.pow(1.01,i)-1)/36.78*1180;pts.push([x,y]);d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}$('#cv').setAttribute('d',d);$('#cvg').setAttribute('d',d);
+$('#lvs').innerHTML=[0,1,2,3,4].map(i=>{const y0=1010-i*172,y1=y0-172,w0=540*(y0-150)/860,w1=540*(y1-150)/860;return `<path d="M${960-w0} ${y0}H${960+w0}L${960+w1} ${y1}H${960-w1}Z" fill="#ff5a1f" fill-opacity="${.34-i*.045}"/><text class="lv" x="960" y="${y0-62}" text-anchor="middle">niveau ${i+1}</text>`}).join('');
+const SHOTS=[['#A',0,96],['#B',96,196],['#C',196,300]];
+window.render=f=>{const s=shots(f,SHOTS);
+ if(s[0]=='#A'){cam($('#camA'),f,0,96,{drift:.022,out:1,oy:560});const L=2*Math.PI*250;$('#ring').style.strokeDasharray=`${L*E.io(P(f,2,30))} ${L}`;const L2=2*Math.PI*266;$('#ring2').style.strokeDasharray=`${L2*.3*E.out(P(f,10,30))} ${L2}`;$('#ring2').style.transform=`rotate(${f*1.2}deg)`;$('#ring2').style.transformOrigin='960px 560px';
+  const k=E.back(P(f,6,14));$('#tri').style.transform=`rotate(${-90+90*E.expo(P(f,6,40))+f*.35}deg) scale(${k})`;$('#tri').style.transformOrigin='960px 560px';
+  [['#l1',22,-60,0],['#l2',37,0,-50],['#l3',52,60,0]].forEach(([q,t,dx,dy])=>{enter($(q),f,t,{dx,dy,tau:3.4});$(q+' span').style.clipPath=`inset(0 ${100-100*E.expo(P(f,t+4,12))}% 0 0)`})}
+ if(s[0]=='#B'){const p=E.io(P(f,98,74)),path=$('#cv');draw(path,p);draw($('#cvg'),p);const pt=path.getPointAtLength(path.getTotalLength()*p);['#hd','#hd2'].forEach(q=>{$(q).setAttribute('cx',pt.x);$(q).setAttribute('cy',pt.y)});
+  // la caméra suit la tête lumineuse puis s'arrête
+  const cx=cl(pt.x-960,0,3000-1920)*.92,cy=cl(pt.y-600,0,1700-1080);$('#world').style.transform=`translate(${-cx}px,${-cy}px)`;cam($('#camB'),f,96,196,{inn:1,out:-1,drift:-.01});
+  $('#mx').textContent=(Math.pow(1.01,365*p)).toFixed(1).replace('.',',');enter($('#j1'),f,100,{dy:20});enter($('#j2'),f,150,{dx:40,s:.9})}
+ if(s[0]=='#C'){const d=f-196;cam($('#camC'),f,196,300,{inn:-1,drift:.012,oy:560});$('#camC').style.transform+=` translateY(${250*E.io(P(f,262,22))}px) scale(${1+.22*E.io(P(f,262,22))})`;
+  [...$('#lvs').children].forEach((e,i)=>{const k=P(f,198+Math.floor(i/2)*4,5);e.style.opacity=k});draw($('#edge'),E.out(P(f,196,20)));
+  const c=$('#climb'),p=E.io(P(f,214,48));draw(c,p);const pt=c.getPointAtLength(c.getTotalLength()*p);$('#cd').setAttribute('cx',pt.x);$('#cd').setAttribute('cy',pt.y);$('#cd').style.opacity=p>0?1:0;
+  $('#dash').style.clipPath=`inset(0 ${100-100*E.out(P(f,224,14))}% 0 0)`;$('#cap').style.opacity=P(f,260,4);draw($('#tl'),1-E.out(P(f,270,12))>0?E.out(P(f,270,12)):1);words($('#top'),f,272,4)}
+};</script></body></html>

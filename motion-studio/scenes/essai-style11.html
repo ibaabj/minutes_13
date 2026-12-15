@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Plan d'essai du style 11 « Dossier Minutes 13 » : ouverture de chapitre D1, 3 s.
+     Contenu : date réelle du vol du Louvre (dimanche 19 octobre 2025), sans autre fait. -->
+<link rel="stylesheet" href="../dossier.css">
+<style>
+#hd{position:absolute;left:300px;top:292px;font-size:27px;letter-spacing:3px;white-space:nowrap}
+#bar{position:absolute;left:300px;top:340px;height:40px;background:#111;color:#e6e6e3;font-size:22px;letter-spacing:3px;padding:7px 16px;white-space:nowrap;transform-origin:0 50%}
+#ch{position:absolute;left:288px;top:384px;font-size:172px;font-weight:700;letter-spacing:-6px;line-height:1;white-space:nowrap}
+#ti{position:absolute;left:296px;top:584px;font-size:124px;font-weight:300;letter-spacing:-4px;line-height:1;white-space:nowrap}
+#note{left:0;top:0;font-size:84px;white-space:nowrap}
+</style></head><body>
+<div class="shot papier fibre" id="A"><div class="c" id="camA">
+ <div class="mono" id="hd">MINUTES 13 — DOSSIER N° 13 — PIÈCE À CONVICTION</div>
+ <div class="mono" id="bar">ÉPISODE 01 &nbsp;│&nbsp; BRAQUAGES ET VOLS</div>
+ <div id="ch">Chapitre <span id="dg">1</span></div>
+ <div id="ti">Un dimanche matin</div>
+ <svg class="c" id="sv" width="1920" height="1080" fill="none"></svg>
+ <div class="hand" id="note">19.10.2025</div>
+</div></div>
+<div id="vig"></div>
+<script src="../engine.js"></script><script src="../dossier.js"></script><script>
+const TOTAL = 90, SHOTS = [['#A', 0, 90]];
+// géométrie mesurée au premier affichage (offset* ignore les transformations : résultat identique à chaque image)
+let CX, CY; const R = 52;
+function geo() {
+  if (CX) return;
+  const ch = $('#ch'), dg = $('#dg');
+  const X0 = ch.offsetLeft + dg.offsetLeft + dg.offsetWidth + 8, Y0 = ch.offsetTop + 40;   // haut droit du chiffre
+  CX = X0 + 270; CY = Y0 - 10;
+  $('#sv').innerHTML = `<path id="ln" d="M${X0} ${Y0}C${X0 + 60} ${Y0 - 6} ${CX - R - 70} ${CY} ${CX - R - 8} ${CY}" stroke="#111" stroke-width="2"/>`
+    + stopwatchSVG('sw', CX, CY, R)
+    + `<path id="ar" d="M${CX + 74} ${CY + 196}q-6 -54 -44 -100" stroke="#1d1d1d" stroke-width="3" stroke-linecap="round"/>`
+    + `<path id="ah" d="M${CX + 14} ${CY + 112}l15 -18l9 22" stroke="#1d1d1d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
+  $('#note').style.left = (CX + 20) + 'px'; $('#note').style.top = (CY + 200) + 'px';
+}
+grain(.22);
+window.render = f => {
+  shots(f, SHOTS); geo(); grainStep(f);
+  applyFocusCut($('#camA'), f, 0, 90);
+  push($('#camA'), f, 0, 90, { amt: .07, ox: 820, oy: 520 });
+  typeCursor($('#hd'), f, 0);                                         // 48 caractères à 1,6/img : images 0 à 30
+  $('#bar').style.transform = `scaleX(${E.expo(P(f, 3, 10))})`;       // bandeau noir qui s'étire
+  enter($('#ch'), f, 12, { dy: 26 });                                 // « Chapitre 1 » d'un bloc
+  $('#ti').style.clipPath = `inset(-10% ${100 - 100 * E.out(P(f, 27, 8))}% -10% 0)`;   // titre 0,5 s après
+  draw($('#ln'), E.io(P(f, 30, 9)));                                  // trait tiré depuis le chiffre
+  stopwatch('sw', f, 37, CX, CY);                                     // cadran tracé, aiguille qui tourne
+  draw($('#ar'), E.out(P(f, 54, 7))); draw($('#ah'), P(f, 60, 3));    // flèche manuscrite
+  writeHand($('#note'), f, 60, 2.4);                                  // date écrite chiffre par chiffre
+};
+</script></body></html>

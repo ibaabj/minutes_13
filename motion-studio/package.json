@@ -1,0 +1,15 @@
+{
+  "name": "motion-studio-moteur",
+  "private": true,
+  "type": "module",
+  "scripts": { "rendu": "node render.mjs", "controle": "node render.mjs --mode controle", "veille": "node veille.mjs" },
+  "dependencies": {
+    "puppeteer-core": "^24.0.0",
+    "@fontsource/archivo": "*", "@fontsource/bebas-neue": "*", "@fontsource/bodoni-moda": "*", "@fontsource/caveat": "*",
+    "@fontsource/cormorant-garamond": "*", "@fontsource/courier-prime": "*", "@fontsource/inter": "*", "@fontsource/manrope": "*",
+    "@fontsource/permanent-marker": "*", "@fontsource/pixelify-sans": "*", "@fontsource/playfair-display": "*",
+    "@fontsource/press-start-2p": "*", "@fontsource/reenie-beanie": "*", "@fontsource/special-elite": "*", "@fontsource/unbounded": "*"
+  },
+  "optionalDependencies": { "ffmpeg-static": "^5.2.0" },
+  "devDependencies": { "d3-geo": "^3.1.1", "topojson-client": "^3.1.0", "world-atlas": "^2.0.2" }
+}

@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../node_modules/@fontsource/press-start-2p/latin-400.css"><link rel="stylesheet" href="../node_modules/@fontsource/pixelify-sans/latin-600.css">
+<style>*{margin:0;box-sizing:border-box}body{width:1920px;height:1080px;overflow:hidden;background:#000;font-family:'Pixelify Sans';font-weight:600;color:#fff}
+#cam{position:absolute;left:0;top:0;width:1920px;height:1080px}canvas{position:absolute;left:0;top:0;width:1920px;height:1080px;image-rendering:pixelated}
+.ui{position:absolute;inset:0;display:none}.ps{font-family:'Press Start 2P';font-weight:400}
+.sh{text-shadow:6px 6px 0 #0009}.btn{position:absolute;background:#c9c9c9;color:#222;font-size:60px;padding:26px 54px;box-shadow:inset -8px -8px 0 #8d8d8d,inset 8px 8px 0 #efefef,0 8px 0 #0007}
+.hp{position:absolute;height:34px;width:420px;border:6px solid #111;background:#111}.hp i,.hp u{position:absolute;left:0;top:0;bottom:0}.hp u{background:#fff}
+</style></head><body><div id="cam"><canvas id="cv" width="320" height="180"></canvas>
+<div class="ui" id="uA"><div class="sh" style="position:absolute;left:44px;top:34px;font-size:40px">◆ La plaine des débutants</div><div id="q" class="ps sh" style="position:absolute;font-size:84px">?</div></div>
+<div class="ui" id="uB"><div id="ti" class="ps sh" style="position:absolute;left:0;right:0;top:110px;text-align:center;font-size:92px">FREELANCE QUEST</div><div id="st" style="position:absolute;left:1180px;top:236px;font-size:36px;color:#ffe45c;transform:rotate(-4deg)">le jeu de l'année !</div>
+ <div class="btn" id="b1" style="left:520px;top:470px">Jouer !</div><div class="btn" id="b2" style="left:1040px;top:470px">Profil</div><div id="cur" style="position:absolute;left:440px;top:496px;font-size:60px;color:#ffe45c">▶</div>
+ <div id="ld" style="position:absolute;left:0;right:0;top:700px;text-align:center;font-size:40px"><span id="ldt">Chargement...</span><div style="margin:16px auto 0;width:400px;height:36px;border:6px solid #fff;display:flex;gap:4px;padding:4px" id="seg"></div></div></div>
+<div class="ui" id="uC"><div id="bn" class="sh" style="position:absolute;left:50px;top:40px"><div style="font-size:26px;color:#ffe45c">Nouvelle quête</div><div style="font-size:46px">Encaisser la facture</div></div>
+ <div style="position:absolute;left:150px;top:900px;font-size:34px" class="sh">Freelance</div><div class="hp" style="left:150px;top:950px"><i id="h1" style="background:#5fe36a;width:100%"></i></div>
+ <div style="position:absolute;left:1150px;top:900px;font-size:34px;width:620px;text-align:right" class="sh">Client qui paie en retard</div><div class="hp" style="left:1350px;top:950px"><u id="g2"></u><i id="h2"></i></div>
+ <div id="dmg" class="ps sh" style="position:absolute;font-size:54px;color:#ffe45c"></div></div></div>
+<script src="../engine.js"></script><script>
+const TOTAL=330,x=$('#cv').getContext('2d');$('#seg').innerHTML='<b style="flex:1;background:#ffe45c"></b>'.repeat(10);
+const R=(c,X,Y,w,h)=>{x.fillStyle=c;x.fillRect(Math.round(X),Math.round(Y),w,h)};
+function disc(c,cx,cy,r){x.fillStyle=c;for(let y=-r;y<=r;y++){const w=Math.floor(Math.sqrt(r*r-y*y));x.fillRect(Math.round(cx-w),Math.round(cy+y),2*w,1)}}
+function bands(cols,y0,h){cols.forEach((c,i)=>R(c,0,y0+i*h,320,h+1))}
+function ridge(c,base,amp,per,off,step=2){x.fillStyle=c;for(let X=0;X<320;X+=step){const t=((X+off)%per+per)%per/per,h=amp*(1-Math.abs(2*t-1))+amp*.35*Math.sin((X+off)*.11);x.fillRect(X,Math.round(base-h),step,180)}}
+function cloud(X,Y,s=1){[[0,4,26,6],[4,0,14,6],[14,2,10,4]].forEach(b=>R('#fff',X+b[0]*s,Y+b[1]*s,b[2]*s,b[3]*s));R('#d7e6fb',X+2*s,Y+8*s,22*s,2*s)}
+function tree(X,Y){R('#5a3a22',X-3,Y-26,6,28);[['#1f6b35',0,-40,15],['#1f6b35',-12,-32,11],['#1f6b35',12,-33,11],['#2f8f45',-3,-44,10],['#46b35a',-6,-47,5]].forEach(d=>disc(d[0],X+d[1],Y+d[2],d[3]))}
+const SPR={base:["...HHHHHH...","..HHHHHHHH..","..HHHHHHHHH.","..HSSSSESH..","..HSSSSESS..","...SSSSSS...","...KKKKKK...","..KKKKKKKK..","..KSKKKKSK..","..KSKKKKSK..","...KKKKKK...","...KKKKKK..."],
+ legs:[["...KK..KK...","...KK..KK...","...BB..BB...","...BB..BBB.."],["..KKK..KKK..",".KK......KK.",".BB......BB.","BBB......BBB"],["....KKKK....","....KKKK....","....BBBB....","....BBBBB..."],["...KKK.KK...","..KK...KK...","..BB....BB..",".BBB....BBB."]]};
+const PAL={H:'#6b4a3a',S:'#f0b58a',E:'#1b1b2a',K:'#2a2438',B:'#4a2c1c',A:'#b8c2d6',W:'#fff'};
+function hero(X,Y,pose,s=2,armor=false){const rows=SPR.base.concat(SPR.legs[pose]),bob=pose==2?-1:0;rows.forEach((r,j)=>[...r].forEach((ch,i)=>{if(ch!='.'){let c=PAL[ch];if(armor&&ch=='K')c=j<10?'#8f9bb5':'#5a6480';R(c,X+i*s,Y+(j+bob)*s,s,s)}}));if(armor){R('#dfe6f2',X+12*s,Y+4*s,s,9*s);R('#8a6a2a',X+11*s,Y+12*s,3*s,s)}}
+function boss(X,Y,t,hit){const b=Math.round(Math.sin(t*.25)*1.5),c=hit?'#fff':'#c4202b',d=hit?'#fff':'#8e1420';
+ x.fillStyle=d;x.beginPath();x.moveTo(X+20,Y+10+b);x.lineTo(X+72,Y-34+b);x.lineTo(X+62,Y+30+b);x.fill();x.beginPath();x.moveTo(X-6,Y+14+b);x.lineTo(X+22,Y-30+b);x.lineTo(X+26,Y+26+b);x.fill();
+ disc(c,X+10,Y+30+b,30);disc(c,X-24,Y+6+b,17);R(c,X-44,Y+4+b,22,14);disc(hit?'#fff':'#e8b24a',X+6,Y+38+b,17);R(d,X-30,Y-18+b,4,10);R(d,X-18,Y-20+b,4,10);
+ R('#fff',X-32,Y+b,6,6);R('#111',X-32,Y+2+b,3,3);[0,6,12].forEach(i=>R('#fff',X-42+i,Y+18+b,3,4));R(c,X-14,Y+54+b,12,10);R(c,X+16,Y+54+b,12,10);
+ x.fillStyle=c;x.beginPath();x.moveTo(X+34,Y+40+b);x.lineTo(X+80,Y+58);x.lineTo(X+36,Y+56+b);x.fill()}
+function plain(f,zx){bands(['#3b6fd8','#4f86e6','#6aa0f0','#8dbcf7','#b5d6fb'],0,22);cloud(40-f*.05,18);cloud(190-f*.08,34,1);cloud(260-f*.04,10,1);
+ ridge('#6f8fd0',104,34,150,f*.05);ridge('#3f8f6a',112,16,90,40+f*.1);R('#4fb04a',0,112,320,68);R('#63c456',0,112,320,3);
+ const r=rng(11);for(let i=0;i<90;i++){const X=r()*320,Y=118+r()*60;R(r()>.5?'#3d9440':'#7bd466',X,Y,2,1)}
+ x.fillStyle='#c79a5b';x.beginPath();x.moveTo(0,150);x.quadraticCurveTo(160,132,320,146);x.lineTo(320,162);x.quadraticCurveTo(160,148,0,168);x.fill();
+ for(let i=0;i<5;i++){R('#7a5230',14+i*18,118,3,12)}R('#7a5230',10,121,84,2);R('#7a5230',10,126,84,2);tree(28-f*.12,118);tree(292-f*.12,116)}
+function night(f){bands(['#1a1147','#241a5e','#31237a','#43309a','#5a3fb5'],0,24);R('#20154f',0,120,320,60);const r=rng(5);for(let i=0;i<60;i++){const X=r()*320,Y=r()*100;if((i+Math.floor(f/8))%7)R('#fff',X,Y,1,1)}
+ disc('#e9e4ff',52,34,16);disc('#1a1147',59,30,14);ridge('#20154f',128,30,120,10);R('#20154f',150,84,14,40);R('#20154f',146,78,22,8);R('#20154f',172,96,10,30);R('#20154f',132,98,10,30);ridge('#120b33',150,14,70,f*.06);R('#120b33',0,150,320,30)}
+function lava(f,sh){bands(['#2a0a12','#4a0f18','#6e1420','#8f1a22'],0,26);ridge('#3a0c14',96,40,110,20);R('#ff5a1f',0,100,320,6);R('#ffb347',0,100+Math.round(Math.sin(f*.3)),320,2);R('#2a2433',0,106,320,74);
+ const r=rng(3);for(let i=0;i<40;i++){const X=Math.floor(r()*20)*16+(Math.floor(r()*2)*8),Y=110+Math.floor(r()*9)*8;R('#3a3346',X,Y,14,6)}}
+const SHOTS=[['plaine',0,62],['plaine-gros-plan',62,110],['menu',110,210],['combat',210,330]];
+window.render=f=>{x.imageSmoothingEnabled=false;['#uA','#uB','#uC'].forEach(q=>$(q).style.display='none');const C=$('#cam');
+ // chaque plan démarre zoomé de ~20 % puis recule en freinant (geste mesuré sur le style pixel)
+ const punch=(a,b,ox,oy,z=1)=>{const t=f-a;C.style.transformOrigin=`${ox}px ${oy}px`;return `scale(${z*(1+.2*Math.exp(-t/7)+.035*(1-t/(b-a)))})`};
+ if(f<110){$('#uA').style.display='block';const hx=70+f*.62,pose=f<62?Math.floor(f/5)%4:0,close=f>=62;plain(f);hero(hx,116,pose);
+  C.style.transform=close?punch(62,110,(hx+12)*6,130*6,1.55):punch(0,62,960,700);const q=$('#q');q.style.display=close?'block':'none';const k=E.back(P(f,66,6));q.style.left=(hx+6)*6+'px';q.style.top=(94-Math.sin(f*.2)*2)*6-40*k+'px';q.style.transform=`scale(${k})`}
+ else if(f<210){$('#uB').style.display='block';night(f);C.style.transform=punch(110,210,960,400);
+  $('#ti').style.transform=`translateY(${-300*(1-E.back(P(f,112,10)))}px)`;enter($('#st'),f,126,{keep:'rotate(-4deg)',s:.5});enter($('#b1'),f,130,{s:.6});enter($('#b2'),f,135,{s:.6});
+  $('#cur').style.opacity=f>=142&&Math.floor(f/7)%2?1:0;const press=f>=158&&f<164;$('#b1').style.transform+=press?' translateY(8px)':'';$('#b1').style.outline=f>=142?'8px solid #ffe45c':'none';
+  $('#ld').style.opacity=f>=166?1:0;[...$('#seg').children].forEach((s,i)=>s.style.opacity=f>=168+i*3.6?1:0);$('#ldt').textContent='Chargement'+'.'.repeat(1+Math.floor(f/8)%3)}
+ else{$('#uC').style.display='block';const t=f-210,hits=[30,54,78,102],n=hits.filter(h=>t>=h).length,last=n?t-hits[n-1]:99,HP=[100,74,48,22,0],sh=last<4?(last%2?5:-5):0;
+  lava(f);const lunge=last<8?Math.sin(last/8*Math.PI)*46:0;hero(60+lunge,58,last<8?1:(Math.floor(f/8)%2?0:2),3,true);boss(232,66,f,last<3);
+  C.style.transform=punch(210,330,960,540)+` translate(${sh}px,${-sh}px)`;enter($('#bn'),f,216,{dx:-80});
+  $('#h2').style.width=HP[n]+'%';$('#h2').style.background=HP[n]>50?'#5fe36a':HP[n]>25?'#ffd23f':'#ff4d4d';const prev=HP[Math.max(0,n-1)];$('#g2').style.width=(last<8?prev:lerp(prev,HP[n],P(last,8,10)))+'%';
+  const d=$('#dmg');d.textContent=n?'-26':'';d.style.left='1380px';d.style.top=(330-last*5)+'px';d.style.opacity=n&&last<16?1:0}
+};</script></body></html>

@@ -1,0 +1,18 @@
+.env
+node_modules/
+motion-studio/node_modules/
+__pycache__/
+*.pyc
+# rendus et médias lourds (gardés localement, pas dans git)
+*.mp4
+*.mov
+*.webm
+*.wav
+episodes/*/voix/cache/
+episodes/*/voix/_assemblage/
+episodes/*/medias/videos/
+episodes/*/scenes/*_img*.jpg
+motion-studio/scenes/*_img*.jpg
+analyse/documentaire/
+analyse/collage/
+references/*.mp4

@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../node_modules/@fontsource/archivo/latin-400.css"><link rel="stylesheet" href="../node_modules/@fontsource/archivo/latin-700.css"><link rel="stylesheet" href="../node_modules/@fontsource/courier-prime/latin-700.css"><link rel="stylesheet" href="../node_modules/@fontsource/reenie-beanie/latin-400.css">
+<style>*{margin:0;box-sizing:border-box}body{width:1920px;height:1080px;overflow:hidden;background:#000;font-family:Archivo;color:#111}
+.shot{position:absolute;inset:0;overflow:hidden;display:none}.c{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.paper{background:#e6e6e3}.gridp{background-image:linear-gradient(#cfcfcc 1px,transparent 1px),linear-gradient(90deg,#cfcfcc 1px,transparent 1px);background-size:54px 54px}
+#vig{position:absolute;inset:0;z-index:90;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 42%,#0000008c 100%)}
+.mono{font-family:'Courier Prime';font-weight:700}.hand{font-family:'Reenie Beanie';position:absolute;font-size:64px;color:#222}
+#B{background:#121212;color:#e8e8e6;background-image:linear-gradient(#262626 1px,transparent 1px),linear-gradient(90deg,#262626 1px,transparent 1px);background-size:240px 240px}
+.sq{position:absolute;width:150px;height:150px;background:#d9d9d6;top:470px}.sq i{position:absolute;left:0;top:162px;font-style:normal;font-size:22px;color:#aaa}.sq b{position:absolute;left:12px;top:10px;font-size:40px;color:#121212}
+#doc{position:absolute;left:460px;top:120px;width:1000px;font-size:27px;line-height:1.5;color:#1a1a1a;transform-origin:500px 398px}
+#doc h1{font-size:54px;text-align:center;line-height:1.15;margin-bottom:44px}#doc h2{font-size:36px;margin:34px 0 12px}
+#hl{position:relative;display:inline-block;white-space:nowrap}#hl u{position:absolute;left:-4px;top:2px;bottom:2px;background:#111;z-index:0}#hl span{position:relative;z-index:1}
+</style></head><body>
+<div class="shot paper" id="A"><div class="c" id="camA">
+ <div class="mono" id="hd" style="position:absolute;left:500px;top:330px;font-size:24px;letter-spacing:2px">DOSSIER N° 01 — AFRIQUE DE L'OUEST</div>
+ <div id="bar" style="position:absolute;left:500px;top:366px;width:560px;height:34px;background:#111;color:#e6e6e3;font-size:21px;letter-spacing:2px;padding:5px 14px;transform-origin:0 50%">UNION MONÉTAIRE &nbsp;│&nbsp; XOF</div>
+ <div id="ch" style="position:absolute;left:492px;top:400px;font-size:164px;font-weight:700;letter-spacing:-6px">Chapitre 1</div>
+ <div id="sb" style="position:absolute;left:498px;top:584px;font-size:118px;letter-spacing:-4px;white-space:nowrap">Huit pays, une monnaie</div>
+ <svg class="c" fill="none"><path id="a1" d="M1290 486h70M1340 466l24 20-24 20M1364 462v48" stroke="#222" stroke-width="3"/><path id="a2" d="M560 790q-40-10-56-52M494 760l8-24 22 12" stroke="#222" stroke-width="3" stroke-linecap="round"/></svg>
+ <div class="hand" id="h1" style="left:1380px;top:440px">1994</div><div class="hand" id="h2" style="left:574px;top:760px">Dakar</div></div></div>
+<div class="shot" id="B"><div class="c" id="camB"><div id="rp" style="position:absolute;left:330px;top:270px;font-size:104px;font-weight:700;letter-spacing:-3px">Repère 1 — les membres</div><div id="sqs"></div><svg class="c" fill="none"><path id="lk" d="M330 545H1590" stroke="#8a8a88" stroke-width="3"/></svg></div></div>
+<div class="shot paper gridp" id="C"><div class="c" id="camC"><svg class="c" id="map"></svg>
+ <div id="mt" style="position:absolute;left:1210px;top:770px;font-size:150px;font-weight:700;letter-spacing:-6px">UEMOA</div><div class="mono" id="ms" style="position:absolute;left:1220px;top:940px;font-size:26px;letter-spacing:2px">8 ÉTATS MEMBRES</div>
+ <div class="hand" id="g97" style="left:210px;top:690px;font-size:58px">+ Guinée-Bissau, 1997</div><svg class="c" fill="none"><path id="ga" d="M420 690q20-40 44-58" stroke="#222" stroke-width="3" stroke-linecap="round"/></svg></div></div>
+<div class="shot paper" id="D"><div class="c" id="camD"><div id="doc"><h1>Union économique et monétaire<br>ouest-africaine</h1>
+ <p>Créée en 1994, l'Union rassemble des États d'Afrique de l'Ouest autour d'un marché commun et de règles budgétaires partagées.</p><h2>Une monnaie commune</h2>
+ <p>Les huit États membres utilisent <span id="hl"><u></u><span>le franc CFA (XOF)</span></span>, émis par une banque centrale commune, la BCEAO, dont le siège est à Dakar.</p><h2>Les membres</h2>
+ <p>Bénin, Burkina Faso, Côte d'Ivoire, Guinée-Bissau, Mali, Niger, Sénégal et Togo.</p></div></div></div>
+<div id="vig"></div>
+<script src="../cartes/afrique-ouest.js"></script><script src="../engine.js"></script><script>
+const TOTAL=350,CODES=['BJ','BF','CI','GW','ML','NE','SN','TG'];
+$('#sqs').innerHTML=CODES.map((c,i)=>`<div class="sq" style="left:${330+i*158}px"><b>${c}</b><i>0${i+1}</i></div>`).join('');
+// ordre de remplissage : 7 fondateurs (1994) d'ouest en est, puis la Guinée-Bissau (1997)
+const order=GEO.filter(g=>g.u>=0&&g.n!='Guinea-Bissau').sort((a,b)=>a.c[0]-b.c[0]).map(g=>g.n);
+$('#map').innerHTML=GEO.map(g=>`<path d="${g.d}" fill="#111" fill-opacity="0" stroke="#7d7d7a" stroke-width="1.6" data-n="${g.n}" data-u="${g.u}"/>`).join('');
+grain(.22);
+const SHOTS=[['#A',0,95],['#B',95,165],['#C',165,260],['#D',260,350]];
+window.render=f=>{const s=shots(f,SHOTS);grainStep(f);const dz=(a,b,dir)=>({inn:dir*.28,drift:dir*-.012});
+ if(s[0]=='#A'){cam($('#camA'),f,0,95,{inn:-.3,drift:-.012,ox:900,oy:520});$('#bar').style.transform=`scaleX(${E.expo(P(f,2,10))})`;typer($('#hd'),f,8,1.7);
+  $('#ch').style.opacity=f>=16?1:0;$('#ch').style.transform=`translateY(${f<18?10:0}px)`;$('#sb').style.clipPath=`inset(0 ${100-100*E.out(P(f,24,7))}% 0 0)`;
+  draw($('#a1'),P(f,40,8));$('#h1').style.clipPath=`inset(0 ${100-100*P(f,48,8)}% 0 0)`;draw($('#a2'),P(f,60,8));$('#h2').style.clipPath=`inset(0 ${100-100*P(f,66,8)}% 0 0)`}
+ if(s[0]=='#B'){cam($('#camB'),f,95,165,{inn:-.3,drift:-.012});const k=P(f,95,8);$('#rp').style.opacity=k;$('#rp').style.filter=`blur(${(1-k)*22}px)`;
+  $$('.sq').forEach((q,i)=>{const t=110+i*3.6;q.style.opacity=f>=t?1:0;q.style.transform=`scale(${f>=t?.6+.4*E.back(P(f,t,7)):0})`});draw($('#lk'),E.out(P(f,112,34)))}
+ if(s[0]=='#C'){cam($('#camC'),f,165,260,{inn:.3,drift:.014,ox:760,oy:600});$$('#map path').forEach(p=>{const n=p.dataset.n;if(+p.dataset.u<0)return;const t=n=='Guinea-Bissau'?222:176+order.indexOf(n)*3.6;const k=P(f,t,7);p.setAttribute('fill-opacity',k<1?k*.55:1);p.setAttribute('stroke',k>0?'#e6e6e3':'#7d7d7a')});
+  const k=P(f,204,6);$('#mt').style.opacity=k;$('#mt').style.filter=`blur(${(1-k)*18}px)`;typer($('#ms'),f,212,1.4);$('#g97').style.clipPath=`inset(0 ${100-100*P(f,226,14)}% 0 0)`;draw($('#ga'),P(f,220,6))}
+ if(s[0]=='#D'){const close=f>=304;cam($('#camD'),f,close?304:260,close?350:304,{inn:-.3,drift:-.012});const k=P(f,260,9);$('#doc').style.filter=close?`blur(${(1-P(f,304,5))*8}px)`:`blur(${(1-k)*16}px)`;$('#doc').style.transform=close?'scale(2.9)':'none';
+  $('#hl u').style.width=`calc(${100*E.io(P(f,312,16))}% + 8px)`;$('#hl u').style.opacity=f>=312?1:0;$('#hl span').style.color=P(f,312,16)>.5?'#e6e6e3':'#1a1a1a'}
+};</script></body></html>
