@@ -1,0 +1,95 @@
+{
+ "chercher": [
+  {
+   "q": "Boeing 727 Northwest Orient",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Portland International Airport 1970s",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Seattle-Tacoma airport",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Columbia River Tena Bar",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "FBI D. B. Cooper",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Boeing 727",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Columbia River",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Pacific Northwest forest",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "airplane rear stairs",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  }
+ ],
+ "prendre": [
+  {
+   "id": "fichier:File:D.B._Cooper_FBI_Composite_A.jpg",
+   "nom": "d-b-cooper-fbi-composite-a",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:D.B._Cooper_Composite_Sketch_B.jpg",
+   "nom": "d-b-cooper-composite-sketch-b",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:DB_Cooper_Wanted_Poster.jpg",
+   "nom": "db-cooper-wanted-poster",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:July_2016_D.B._Cooper_Plane_Ticket_(28379315406).jpg",
+   "nom": "july-2016-d-b-cooper-plane-ticket-28379315406",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Money_stolen_by_D._B._Cooper.jpg",
+   "nom": "money-stolen-by-d-b-cooper",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Northwest_Boeing_727_airstair_(1975).jpg",
+   "nom": "northwest-boeing-727-airstair-1975",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Db_Cooper_Vane.JPG",
+   "nom": "db-cooper-vane",
+   "traitement": "photo"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "chercher": [
+  {
+   "q": "Alcatraz cellhouse",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Alcatraz island 1962",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Alcatraz dummy head",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Angel Island",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "San Francisco Bay",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Alcatraz island",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "San Francisco Bay fog",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Alcatraz cellhouse",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Golden Gate Bridge",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  }
+ ],
+ "prendre": [
+  {
+   "id": "fichier:File:Frank_Morris.jpg",
+   "nom": "frank-morris",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:WantedJohnAnglin.jpg",
+   "nom": "wantedjohnanglin",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Clarence_Anglin.jpg",
+   "nom": "clarence-anglin",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Dummy_head_made_by_Frank_Morris_to_facilitate_his_escape_from_Alcatraz_in_1962.jpg",
+   "nom": "dummy-head-made-by-frank-morris-to-facilitate-his-",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Alcatraz_cell_vent.JPG",
+   "nom": "alcatraz-cell-vent",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Alcatraz_escape_utility_corridor.JPG",
+   "nom": "alcatraz-escape-utility-corridor",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Alcatraz_Island_March_1962.jpg",
+   "nom": "alcatraz-island-march-1962",
+   "traitement": "photo"
+  }
+ ]
+}

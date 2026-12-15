@@ -1,0 +1,70 @@
+{
+ "chercher": [
+  {
+   "q": "Bangladesh Bank Motijheel",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Federal Reserve Bank of New York",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Manila Makati skyline",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Solaire Resort Manila",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "SWIFT headquarters La Hulpe",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Dhaka street",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Manila skyline",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "New York Liberty Street",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "casino lights",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  }
+ ],
+ "prendre": [
+  {
+   "id": "fichier:File:Bangladesh_Bank_in_2022.01.jpg",
+   "nom": "bangladesh-bank-in-2022-01",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:2015_Federal_Reserve_Bank_of_New_York_from_west.jpg",
+   "nom": "2015-federal-reserve-bank-of-new-york-from-west",
+   "traitement": "photo"
+  }
+ ]
+}

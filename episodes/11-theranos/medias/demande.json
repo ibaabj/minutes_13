@@ -1,0 +1,111 @@
+{
+ "chercher": [
+  {
+   "q": "Theranos",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Elizabeth Holmes",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Palo Alto Page Mill Road",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Walgreens store",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "blood test laboratory",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "federal courthouse San Jose",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Silicon Valley",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Palo Alto",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "laboratory blood test",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "San Jose courthouse",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  }
+ ],
+ "prendre": [
+  {
+   "id": "fichier:File:Elizabeth_Holmes_at_a_Nuclear_nonproliferation_discussion_in_2013_-_130417-D-NI589-107.jpg",
+   "nom": "elizabeth-holmes-at-a-nuclear-nonproliferation-dis",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Ashton_B._Carter,_William_Perry,_and_Elizabeth_Holmes_-_130417-D-NI589-215_(8660144172).jpg",
+   "nom": "ashton-b-carter-william-perry-and-elizabeth-holmes",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Elizabeth_Holmes_of_Theranos_(15186113882).jpg",
+   "nom": "elizabeth-holmes-of-theranos-15186113882",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Elizabeth_Holmes_2014.jpg",
+   "nom": "elizabeth-holmes-2014",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Ramesh_\"Sunny\"_Balwani_(SEC_testimony,_August_10,_2017).jpg",
+   "nom": "ramesh-sunny-balwani-sec-testimony-august-10-2017",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:R_Theranos_Inc_CMS_07-07-2016_Letter.pdf",
+   "nom": "r-theranos-inc-cms-07-07-2016-letter",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:FPC_Bryan.jpg",
+   "nom": "fpc-bryan",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Fed_Prison_Camp_Bryan.jpg",
+   "nom": "fed-prison-camp-bryan",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:John_Carreyrou_9-12-2019_DSC02013_(48724580882)_(cropped).jpg",
+   "nom": "john-carreyrou-9-12-2019-dsc02013-48724580882-crop",
+   "traitement": "photo"
+  }
+ ]
+}

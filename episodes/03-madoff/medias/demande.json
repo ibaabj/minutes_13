@@ -1,0 +1,94 @@
+{
+ "chercher": [
+  {
+   "q": "Lipstick Building New York",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Wall Street 2008",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Securities and Exchange Commission building",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Butner federal correctional complex",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Wall Street New York",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Manhattan skyline",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "stock exchange trading floor",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "New York financial district",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  }
+ ],
+ "prendre": [
+  {
+   "id": "fichier:File:BernardMadoff.jpg",
+   "nom": "bernardmadoff",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Bernard_Madoff_under_house_arrest.jpg",
+   "nom": "bernard-madoff-under-house-arrest",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Lipstick_Building,_by_David_Shankbone.JPG",
+   "nom": "lipstick-building-by-david-shankbone",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Lipstick_Building_August_2024.jpg",
+   "nom": "lipstick-building-august-2024",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Lipstick_Building_New_York_City.jpg",
+   "nom": "lipstick-building-new-york-city",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Daniel_Patrick_Moynihan_U.S._Courthouse,_Manhattan,_New_York_(7237347688).jpg",
+   "nom": "daniel-patrick-moynihan-u-s-courthouse-manhattan-n",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Moynihan_US_courthouse_from_Madison_St_jeh.jpg",
+   "nom": "moynihan-us-courthouse-from-madison-st-jeh",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Butner.FCI.jpg",
+   "nom": "butner-fci",
+   "traitement": "photo"
+  }
+ ]
+}

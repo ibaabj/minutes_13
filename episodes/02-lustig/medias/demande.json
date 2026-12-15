@@ -1,0 +1,91 @@
+{
+ "chercher": [
+  {
+   "q": "Tour Eiffel 1925",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Hôtel de Crillon Paris",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Alcatraz island 1930s",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "counterfeit currency 1930s",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Paris 1920s street",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Eiffel Tower 1920s",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Paris 1920s",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Alcatraz island",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "New York 1930s street",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  }
+ ],
+ "prendre": [
+  {
+   "id": "fichier:File:Victor_Lustig_DOJ_BOI_(FBI)_identification,_1931.jpg",
+   "nom": "victor-lustig-doj-boi-fbi-identification-1931",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Eiffeltoren_bij_nacht_met_het_woord_'Citroën'_in_de_verlichte_letters_Les_Illuminations_de_la_Tour_Eiffel_(titel_op_object),_RP-F-2012-96-166.jpg",
+   "nom": "eiffeltoren-bij-nacht-met-het-woord-citroen-in-de-",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Hôtel_de_Crillon_-_AI120357.webm",
+   "nom": "hotel-de-crillon-ai120357",
+   "traitement": "video",
+   "debut": 2,
+   "duree": 5
+  },
+  {
+   "id": "archive:cabeurfm_000007",
+   "nom": "cabeurfm-000007",
+   "traitement": "auto",
+   "debut": 10,
+   "duree": 5
+  },
+  {
+   "id": "archive:gov.archives.arc.13214",
+   "nom": "gov-archives-arc-13214",
+   "traitement": "auto",
+   "debut": 10,
+   "duree": 5
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "chercher": [
+  {
+   "q": "Palazzo Versace Dubai",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Burj Khalifa Dubai",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Lagos Nigeria skyline",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "federal courthouse Los Angeles",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Dubai skyline",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Lagos Nigeria",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Dubai Marina",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Los Angeles downtown",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  }
+ ],
+ "prendre": [
+  {
+   "id": "fichier:File:Dubai_Police_supercars_(12382810395).jpg",
+   "nom": "dubai-police-supercars-12382810395",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Dubai_Gold_Souq_entrance_and_Dubai_Police_vehicle.jpg",
+   "nom": "dubai-gold-souq-entrance-and-dubai-police-vehicle",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Los_Angeles_Federal_Courthouse_127_S_Broadway_dllu.jpg",
+   "nom": "los-angeles-federal-courthouse-127-s-broadway-dllu",
+   "traitement": "photo"
+  }
+ ]
+}

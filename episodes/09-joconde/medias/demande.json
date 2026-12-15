@@ -1,0 +1,83 @@
+{
+ "chercher": [
+  {
+   "q": "Salon carré Louvre 1911",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Mona Lisa 1911 empty wall",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Vincenzo Peruggia",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Uffizi Florence 1913",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Guillaume Apollinaire",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Paris 1911",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Paris 1911",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Florence Italy",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Louvre",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Paris 1910s street",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  }
+ ],
+ "prendre": [
+  {
+   "id": "archive:clevelandart-1941.143-mona-lisa",
+   "nom": "clevelandart-1941-143-mona-lisa",
+   "traitement": "auto",
+   "debut": 10,
+   "duree": 5
+  },
+  {
+   "id": "fichier:File:Âne_à_la_tiare_et_au_cadre_vide_de_la_Joconde_au_Carnaval_de_Nice_1912.jpg",
+   "nom": "ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Excelsior_-_Vincenzo_Peruggia_-_Vol_de_La_Joconde_-_Mona_Lisa.jpg",
+   "nom": "excelsior-vincenzo-peruggia-vol-de-la-joconde-mona",
+   "traitement": "photo"
+  }
+ ]
+}

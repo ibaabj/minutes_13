@@ -116,6 +116,9 @@ def main():
         try:
             collecte.prendre(ep, r['id'], r['nom'])
             t = r.get('traitement', 'photo')
+            if t == 'auto':   # item Internet Archive : photo ou vidéo selon ce que l'item contient
+                cands = json.loads((ep / 'medias' / 'candidats.json').read_text(encoding='utf-8'))
+                t = 'video' if cands.get(r['id'], {}).get('type') == 'video' else 'photo'
             typ = 'videos' if t == 'video' else 'images'
             src = next((ep / 'medias' / typ / 'originaux').glob(r['nom'] + '.*'))
             if t in ('photo', 'objet'):

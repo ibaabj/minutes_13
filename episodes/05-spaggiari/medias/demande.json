@@ -1,0 +1,105 @@
+{
+ "chercher": [
+  {
+   "q": "Nice avenue Jean Médecin",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Nice égout",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Paillon Nice",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Nice Promenade des Anglais 1970s",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "coffre-fort banque",
+   "sources": "commons,openverse,loc",
+   "type": "image",
+   "n": 10
+  },
+  {
+   "q": "Nice France",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "égout tunnel",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Promenade des Anglais",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Nice Paillon",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  }
+ ],
+ "prendre": [
+  {
+   "id": "fichier:File:Société_Générale_Nice.jpg",
+   "nom": "societe-generale-nice",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:NIKAIA-medecinN08-200603.jpg",
+   "nom": "nikaia-medecinn08-200603",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Nice.Avenue_de_la_Gare.1910.jpg",
+   "nom": "nice-avenue-de-la-gare-1910",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Monte-Carlo(1891)_p170_NICE_-_AVENUE_DE_LA_GARE.jpg",
+   "nom": "monte-carlo-1891-p170-nice-avenue-de-la-gare",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Paillon_palais_des_expositions_nice.jpg",
+   "nom": "paillon-palais-des-expositions-nice",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Un_égout_en_banlieue_nord-ouest_de_Paris_dans_les_années_1990.jpg",
+   "nom": "un-egout-en-banlieue-nord-ouest-de-paris-dans-les-",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Tresorraum_Deutschland_2.jpg",
+   "nom": "tresorraum-deutschland-2",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:NIKAIA-palaisPE7_Pano.jpg",
+   "nom": "nikaia-palaispe7-pano",
+   "traitement": "photo"
+  },
+  {
+   "id": "fichier:File:Palais_de_Justice_Nice_facade_2026.JPG",
+   "nom": "palais-de-justice-nice-facade-2026",
+   "traitement": "photo"
+  }
+ ]
+}

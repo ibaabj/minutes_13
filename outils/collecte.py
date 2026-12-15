@@ -306,9 +306,62 @@ def fichier_archive(ident, typ):
     return f"https://archive.org/download/{ident}/{urllib.parse.quote(ok[0]['name'])}"
 
 
+def resoudre(ident):
+    """Fiche candidat pour un fichier repéré à la main : « fichier:File:Nom.jpg » (Commons) ou « archive:identifiant ».
+    La licence est relue à la source et passe par normaliser_licence, comme pour une recherche."""
+    if ident.startswith('fichier:'):
+        titre = ident.split(':', 1)[1]
+        titre = titre if titre.startswith('File:') else 'File:' + titre
+        d = get('https://commons.wikimedia.org/w/api.php', {'action': 'query', 'format': 'json', 'titles': titre,
+                'prop': 'imageinfo', 'iiprop': 'url|extmetadata|mime|size', 'iiurlwidth': 330})
+        if 'error' in d:
+            raise RuntimeError(f"Commons : {d['error'].get('code')}")
+        p = next(iter((d.get('query', {}).get('pages', {}) or {}).values()), {})
+        if 'missing' in p or not p.get('imageinfo'):
+            raise SystemExit(f'{titre} introuvable sur Commons.')
+        ii = p['imageinfo'][0]; md = ii.get('extmetadata', {})
+        v = lambda k: nettoyer(md.get(k, {}).get('value', ''))
+        lic, ok = normaliser_licence(v('LicenseShortName') or v('License'), v('LicenseUrl'))
+        if v('Copyrighted').lower() == 'false' and not ok:
+            lic, ok = 'Domaine public', True
+        mime = ii.get('mime', '')
+        url_media = ii.get('url', '')
+        if mime == 'application/pdf' or url_media.lower().endswith(('.pdf', '.djvu', '.tif', '.tiff')):
+            # page 1 en JPG, largeur standard de Wikimedia (les autres largeurs déclenchent des 429)
+            m = re.match(r'(https://upload\.wikimedia\.org/wikipedia/commons)/([0-9a-f]/[0-9a-f]{2})/([^/]+)$', url_media)
+            if m:
+                base, dd, n = m.groups()
+                pre = 'page1-' if n.lower().endswith(('.pdf', '.djvu')) else ''
+                url_media = f'{base}/thumb/{dd}/{n}/{pre}1920px-{n}.jpg'
+        return {'id': ident, 'source': 'Wikimedia Commons', 'titre': v('ObjectName') or p['title'][5:],
+                'auteur': v('Artist') or v('Credit') or 'Inconnu', 'credit': v('Credit'), 'url_source': ii.get('descriptionurl', ''),
+                'url_media': url_media, 'url_apercu': ii.get('thumburl', ''), 'licence': lic,
+                'url_licence': url_licence(lic, v('LicenseUrl')), 'accepte': ok, 'mime': mime,
+                'type': 'video' if mime.startswith('video') or mime.endswith('ogg') else 'image',
+                'taille': f"{ii.get('width')}x{ii.get('height')}", 'date': v('DateTimeOriginal'), 'requete': '(repéré à la main)'}
+    if ident.startswith('archive:'):
+        meta = get(f"https://archive.org/metadata/{ident.split(':', 1)[1]}").get('metadata', {})
+        lu = meta.get('licenseurl', '') or ''
+        lic, ok = normaliser_licence(meta.get('rights', '') if not lu else '', lu)
+        typ = 'video' if meta.get('mediatype') == 'movies' else 'image'
+        return {'id': ident, 'source': 'Internet Archive', 'titre': meta.get('title', ''), 'auteur': meta.get('creator', '') or 'Inconnu',
+                'credit': '', 'url_source': f"https://archive.org/details/{ident.split(':', 1)[1]}", 'url_media': '', 'url_apercu': '',
+                'licence': lic, 'url_licence': url_licence(lic, lu), 'accepte': ok, 'mime': f'{typ}/*', 'type': typ,
+                'taille': '', 'date': meta.get('date', ''), 'requete': '(repéré à la main)'}
+    return None
+
+
 def prendre(ep, ident, nom):
-    ep = Path(ep); cand = json.loads((ep / 'medias' / 'candidats.json').read_text())
+    ep = Path(ep); cf = ep / 'medias' / 'candidats.json'
+    cand = json.loads(cf.read_text()) if cf.exists() else {}
+    if ident not in cand:
+        c = resoudre(ident)
+        if c:
+            cand[ident] = c; cf.parent.mkdir(parents=True, exist_ok=True)
+            cf.write_text(json.dumps(cand, ensure_ascii=False, indent=1))
     c = cand.get(ident) or sys.exit(f'{ident} absent de candidats.json : lance d\'abord « chercher ».')
+    if AGENCES.search(f"{c.get('auteur', '')} {c.get('credit', '')}"):
+        sys.exit('Refusé : agence de presse (section 6).')
     if not c['accepte']:
         sys.exit(f"Refusé : licence « {c['licence']} » non acceptée (section 6).")
     typ = c.get('type', 'image')
