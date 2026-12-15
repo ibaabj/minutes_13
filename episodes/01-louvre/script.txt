@@ -1,0 +1,183 @@
+# Minutes 13 — Épisode 01 — Le casse des bijoux de la Couronne au Louvre
+# Faits : recherche/faits.md (vérifiés le 15/12/2026). Correspondance phrase par phrase : recherche/correspondance.md.
+# Les lignes qui commencent par # ne sont pas lues par la voix.
+
+## Accroche
+
+Dimanche 19 octobre 2025. Neuf heures du matin. Le musée le plus visité du monde ouvre ses portes.
+
+Disons que tu es agent de surveillance au Louvre ce matin-là. Les premiers visiteurs entrent. Certains filent vers la Joconde. D'autres prennent leur temps. Une journée comme les autres.
+
+Sauf que dehors, côté Seine, un camion vient de se mettre en place au pied de la façade. Un camion avec une nacelle, une plateforme qui monte le long des murs. À bord, deux hommes en gilets de chantier. À Paris, des ouvriers devant un monument, c'est presque du mobilier urbain.
+
+Vers neuf heures trente, la nacelle monte. Vers neuf heures trente-huit, tout est fini. Huit bijoux de la Couronne de France ont disparu. Estimation du musée : quatre-vingt-huit millions d'euros.
+
+Et la question qui va occuper la France pendant plus d'un an, ce n'est pas seulement : qui a fait ça ? C'est : où sont passés les bijoux ?
+
+Ici Minutes 13. Aujourd'hui, on ouvre le dossier du casse du Louvre.
+
+## Contexte
+
+Pour comprendre ce qui s'est passé, il faut d'abord comprendre où ça s'est passé.
+
+Au premier étage du Louvre, dans l'aile Denon, il y a une salle qui ressemble à l'intérieur d'un écrin. La galerie d'Apollon. Après un incendie, en 1661, Louis XIV la fait reconstruire. L'architecte Le Vau et le peintre Le Brun imaginent un décor à la gloire du Soleil. Puis le chantier traîne. Pendant près de deux siècles. Il faut attendre le milieu du dix-neuvième siècle pour que Delacroix peigne enfin le centre du plafond.
+
+Depuis 1887, cette galerie abrite les diamants de la Couronne. Enfin, ce qu'il en reste. Cette année-là, la Troisième République vend aux enchères presque toute la collection. Elle garde quelques pièces, dont la plus célèbre : le Régent, un diamant d'environ cent quarante carats. Depuis, le Louvre rachète les bijoux quand ils réapparaissent. Un par un. Parfois un siècle plus tard.
+
+Le 19 octobre 2025, il y a donc là le Régent. Le Sancy, un diamant d'environ cinquante-cinq carats. Et les parures des reines et des impératrices du dix-neuvième siècle.
+
+Il y a la parure d'émeraudes que Napoléon offre à sa deuxième épouse, Marie-Louise, pour leur mariage, en 1810. Le Louvre en a racheté le collier et les boucles d'oreilles en 2004. Le diadème, lui, est aux États-Unis.
+
+Il y a la parure de saphirs des reines Hortense et Marie-Amélie. Elle est restée dans la famille d'Orléans jusqu'en 1985, quand le Louvre l'a achetée.
+
+Et il y a les bijoux de l'impératrice Eugénie, la femme de Napoléon III. Un diadème de deux cent douze perles et de près de deux mille diamants, revenu au Louvre en 1992. Une immense broche en forme de nœud, couverte de milliers de diamants. Vendue en 1887, elle est partie jusqu'à New York. Le Louvre l'a rachetée en 2008, pour six millions sept cent vingt mille euros. Et enfin, la couronne de l'impératrice. Cinquante-six émeraudes, huit aigles d'or, et plus de mille trois cents diamants. Elle est entrée au Louvre en 1988, grâce à un mécène.
+
+Ces bijoux ont traversé des révolutions, des guerres et des ventes aux enchères. Ils ont même déjà été volés. En septembre 1792, des pillards vident pendant plusieurs nuits le Garde-Meuble, où sont gardés les diamants de la Couronne. Le Régent est retrouvé l'année suivante. Caché dans une charpente.
+
+Et en 1976, dans cette même galerie d'Apollon, des voleurs emportent l'épée du sacre de Charles X. Elle n'a jamais été retrouvée.
+
+Autrement dit, ce n'est pas la première fois que cette galerie attire des visiteurs qui n'ont pas l'intention de payer leur billet.
+
+Et il y a un détail que presque personne ne connaissait avant le vol. En 2018, la maison de joaillerie Van Cleef et Arpels réalise un audit de sécurité de la galerie. Selon Le Monde, ce rapport désigne le balcon côté Seine comme l'un des plus grands points faibles. Et il évoque un risque très précis : une intrusion avec une nacelle.
+
+Après cet audit, le musée change ses vitrines. Mais selon l'inspection du ministère de la Culture, la porte-fenêtre du balcon, elle, n'est guère renforcée. Et la direction arrivée en 2021 assure n'avoir découvert ce rapport… qu'après le vol.
+
+Retiens bien ce balcon. Il va compter.
+
+## Le plan
+
+L'histoire commence en réalité neuf jours plus tôt. Le 10 octobre 2025, dans le Val-d'Oise, au nord de Paris. Dans une commune qui s'appelle… Louvres. Avec un s. Ça ne s'invente pas.
+
+Là-bas, le propriétaire d'un camion-nacelle rencontre de prétendus clients. Deux hommes le menacent, sans violence, et repartent avec le camion. Le prétexte du rendez-vous ? Les versions divergent. Une fausse location pour un déménagement, selon la procureure de Paris. Une vente par petite annonce, selon franceinfo. Dans les deux cas, le client est reparti avec la marchandise. Sans payer.
+
+Pourquoi une nacelle ? Parce que la galerie d'Apollon a une porte-fenêtre qui donne sur un balcon, côté Seine. Le balcon que l'audit de 2018 désignait comme un point faible.
+
+Et ce balcon, justement, qui le surveille ?
+
+Pour répondre, il y a un document. Un rapport de la Cour des comptes sur le Louvre, écrit avant le vol, et publié moins de trois semaines après. Il dresse un état des lieux peu flatteur. En 2024, seules trente-neuf pour cent des salles du musée ont au moins une caméra. Dans l'aile Denon, celle de la galerie d'Apollon, plus d'une salle sur trois n'en a aucune.
+
+Le grand plan de sûreté du musée, estimé à vingt-neuf millions d'euros en 2019, a grimpé jusqu'à quatre-vingt-trois millions. Entre 2018 et 2024, le Louvre n'y a investi que trois millions. Et les travaux ne doivent pas s'achever avant 2032. Pour la Cour, le musée a privilégié les opérations visibles et attractives.
+
+Il y a autre chose. Autrefois, une grille protégeait la porte-fenêtre du balcon. Selon la présidente du Louvre, elle a été retirée en 2003 ou 2004, pendant des travaux de restauration. Et en 2025, elle n'a toujours pas été remise.
+
+Reste la mise en scène. Selon la présidente du Louvre, les voleurs portent des gilets de chantier et simulent une opération de maintenance. Un camion, une nacelle, des gilets fluo, devant un bâtiment historique. À Paris, c'est le décor.
+
+Le commando compte quatre hommes, selon les médias. Deux vont monter. Deux attendront en bas, sur deux scooters.
+
+Le jour ? Un dimanche. L'heure ? Juste après l'ouverture. Le musée est déjà plein de visiteurs. Et d'agents.
+
+Voilà le plan. Un camion pris à Louvres, des gilets fluo, deux scooters. Simple. Presque trop simple.
+
+Mais dans ce genre d'affaire, ce sont souvent les plans les plus simples qui laissent le plus de traces.
+
+## Bascule
+
+Dimanche 19 octobre, neuf heures trente. Le camion est en place sur le quai, au pied de la galerie d'Apollon. La nacelle monte jusqu'au balcon du premier étage. Dans le panier, deux hommes, le visage masqué.
+
+Ils attaquent la porte-fenêtre à la disqueuse. Neuf heures trente-quatre : ils sont dans la galerie. Selon la présidente du Louvre, l'alarme de la porte-fenêtre se déclenche à ce moment-là.
+
+À l'intérieur, il y a des visiteurs. Et des agents. Cinq sont dans la salle et les espaces voisins, selon le ministère de la Culture. Leur priorité, ce sont les personnes. Ils alertent les forces de l'ordre et font évacuer la galerie.
+
+Neuf heures trente-cinq : appel au commissariat. Neuf heures trente-six : le bouton d'alerte relié à la préfecture de police. Neuf heures trente-sept : ordre de fermer les portes du musée.
+
+Pendant ce temps, les deux hommes vont droit vers deux vitrines. Des vitrines de haute sécurité, selon le ministère. Ils les fracturent. Selon la présidente du Louvre, le verre a d'ailleurs résisté : il n'a été que fendu. Ce qui n'a pas suffi.
+
+Voici ce qu'ils emportent, d'après la liste officielle.
+
+De la parure de saphirs des reines Marie-Amélie et Hortense : le diadème, le collier, et une seule boucle d'oreille.
+
+De la parure d'émeraudes de Marie-Louise : le collier, et des boucles d'oreilles. La paire, selon le ministère. Une seule des deux, selon l'inventaire du Louvre.
+
+La broche dite reliquaire, qui porte deux diamants légués à la Couronne par le cardinal Mazarin.
+
+Le diadème de perles de l'impératrice Eugénie.
+
+Et son grand nœud de corsage, couvert de plus de deux mille quatre cents diamants.
+
+Huit objets. Et une neuvième pièce : la couronne de l'impératrice Eugénie.
+
+Neuf heures trente-huit. Les deux hommes ressortent par le balcon, redescendent avec la nacelle, et rejoignent leurs complices. Deux scooters. Et ils filent.
+
+Combien de temps a duré le vol ? Ça dépend de qui le raconte. Environ quatre minutes, pour la ministre de la Culture. Sept minutes, pour le ministre de l'Intérieur. Moins de quatre minutes après la première alarme, pour la présidente du Louvre. Et entre l'arrivée de la nacelle et la fuite, à peu près huit minutes.
+
+Pendant ce temps, la Joconde n'a pas bougé. Et le Régent, le plus célèbre diamant de la galerie, est toujours dans sa vitrine.
+
+Le casse du siècle vient d'avoir lieu en plein jour, au cœur de Paris. Le musée ferme pour le reste de la journée.
+
+Mais en bas, au pied de la façade, les choses commencent déjà à se gâter.
+
+## La chute
+
+Première chose. Dans la fuite, les voleurs laissent tomber la couronne de l'impératrice Eugénie. Elle est retrouvée dehors, au pied du musée. Écrasée, tordue… mais presque complète.
+
+Deuxième chose. Un des voleurs tente de mettre le feu au camion-nacelle. Un agent du musée intervient. Le camion ne brûle pas.
+
+Troisième chose. Sur place, ils abandonnent une bonne partie de leur matériel. Deux disqueuses, un chalumeau, de l'essence, une couverture, des gants, un talkie-walkie, un casque. Un gilet jaune est retrouvé un peu plus loin.
+
+Pour des gens pressés de disparaître, c'est un inventaire généreux.
+
+Et puis, il y a la caméra. Quelques jours après le vol, devant le Sénat, la présidente du Louvre explique que la seule caméra de ce côté est tournée vers l'ouest, et qu'elle ne couvre pas le balcon.
+
+Mais l'enquête administrative du ministère de la Culture raconte autre chose. Selon ses auteurs, une caméra extérieure, dans le jardin de l'Infante, a bel et bien filmé la scène. La nacelle qui monte. Les deux hommes qui arrivent sur le balcon. Seulement voilà : faute d'écrans en nombre suffisant au poste central de sécurité, ses images ne s'affichaient pas en direct. Elles n'apparaissent qu'à neuf heures trente-huit. Au moment où les voleurs repartent.
+
+Devant les députés, les auteurs de cette enquête iront jusqu'à dire que la fuite aurait pu être empêchée… à trente secondes près.
+
+Côté police, l'enquête est confiée à la Brigade de répression du banditisme et à l'Office central de lutte contre le trafic des biens culturels. Une centaine d'enquêteurs. Selon la procureure de Paris, cent cinquante prélèvements et cent quatre-vingt-neuf scellés.
+
+Et l'ADN parle. Selon la procureure, l'un des suspects a laissé le sien sur un scooter. Un autre, sur une vitrine de la galerie, et sur des objets abandonnés dans la fuite.
+
+Samedi 25 octobre, six jours après le vol. Vers vingt heures, un premier homme est interpellé à l'aéroport de Roissy-Charles-de-Gaulle. Il s'apprêtait à partir pour l'Algérie. Sans billet retour, précise la procureure. Quarante minutes plus tard, un deuxième homme est arrêté près de chez lui, à Aubervilliers, en Seine-Saint-Denis. Tous les deux sont trentenaires.
+
+Le 29 octobre, ils sont mis en examen pour vol en bande organisée et association de malfaiteurs, et placés en détention provisoire. Selon la procureure, ils ont partiellement reconnu les faits.
+
+Le soir même, cinq nouvelles personnes sont interpellées. Deux sont mises en examen : un homme, que l'ADN relie à la nacelle selon la presse, et une femme, poursuivie pour complicité. Tous deux contestent. Les trois autres sont relâchées.
+
+Le 25 novembre, un quatrième homme est arrêté sur un chantier, à Laval, en Mayenne. Les enquêteurs le soupçonnent d'être le quatrième membre du commando. Il est mis en examen à son tour.
+
+Bilan : cinq personnes mises en examen. Quatre hommes en détention provisoire. Une femme sous contrôle judiciaire. Aucun n'a été jugé. Tous sont présumés innocents.
+
+L'affaire est résolue ? Pas du tout. Parce qu'il manque l'essentiel.
+
+## Verdict
+
+Les bijoux.
+
+Moins d'une heure après le vol, des caméras filment des membres présumés du commando dans un parking souterrain d'Aubervilliers. Avec une partie du butin. C'est la dernière trace connue des bijoux. Après ça, plus rien.
+
+Les mois passent. Et les versions des suspects ne se ressemblent pas.
+
+En juin 2026, devant les juges, les deux premiers arrêtés reconnaissent leur participation, en détail. Ils affirment que les deux autres hommes n'ont rien à voir avec le vol. Et ils accusent un donneur d'ordre, qui aurait été présent ce matin-là, et qui aurait récupéré le butin. Un homme qu'ils refusent de nommer. Les deux autres hommes, eux, contestent toute implication. La femme aussi.
+
+Les enquêteurs, eux, ne sont pas convaincus. Début juin 2026, sur France 2, le chef de la Brigade de répression du banditisme l'explique : rien dans le dossier ne montre l'existence d'un commanditaire. Un journaliste du Parisien fait le même constat : aucune trace d'un donneur d'ordre.
+
+Pendant ce temps, au Louvre, on compte les dégâts.
+
+Le 4 février 2026, le musée annonce que la couronne d'Eugénie a gardé sa quasi-intégrité. Il manque un seul de ses huit aigles d'or, et une dizaine de petits diamants. Les cinquante-six émeraudes sont là. Elle sera entièrement restaurée.
+
+Le 24 février 2026, la présidente du Louvre, Laurence des Cars, démissionne. Christophe Leribault lui succède.
+
+Le 22 juillet 2026, la galerie d'Apollon rouvre au public. Sans vitrines. Sans bijoux.
+
+Un an après le vol, les quatre hommes sont toujours en détention provisoire. Aucune date de procès n'est fixée. Et selon les dernières informations publiques, en octobre 2026, aucun des huit bijoux n'a été retrouvé.
+
+L'enquête continue. Les suspects n'ont pas été jugés. Ils sont présumés innocents.
+
+## Leçon
+
+Reste une question. À quoi bon voler des bijoux que le monde entier connaît ?
+
+Un diadème de l'impératrice Eugénie, tu ne peux pas le proposer à un collectionneur honnête. Sa photo a fait le tour de la planète. Plusieurs experts l'ont dit : tels quels, ces bijoux sont invendables. La crainte, c'est qu'ils soient démontés, et que leurs pierres soient retaillées et vendues séparément, comme des pierres ordinaires. Deux siècles d'histoire, transformés en cailloux sans nom.
+
+Ce casse dit quelque chose de vertigineux. Des bijoux qui ont survécu à des révolutions ont été emportés avec un camion pris sous la menace et une disqueuse, un dimanche matin, en quelques minutes.
+
+Mais il dit aussi autre chose. Les voleurs ont réussi le casse. Ils ont raté presque tout le reste. Une couronne laissée sur le trottoir. Un camion qui n'a pas brûlé. Du matériel abandonné. De l'ADN. Et un départ pour l'étranger, sans billet retour, interrompu à l'aéroport.
+
+Et au Louvre, l'une des premières mesures après le vol a été… de reposer une grille sur ce balcon.
+
+Ce n'est pas la première fois que le Louvre perd un trésor. En août 1911, c'est la Joconde qui disparaît. Il faudra plus de deux ans pour la retrouver. Mais ça, c'est un autre dossier.
+
+Si tu veux savoir comment finira l'affaire du Louvre, abonne-toi. On mettra ce dossier à jour.
+
+Et souviens-toi.
+
+Le crime paie… [pause] jusqu'au jour où il envoie la facture.
