@@ -114,6 +114,66 @@
    "sources": "commons,openverse",
    "type": "image",
    "n": 12
+  },
+  {
+   "q": "Louvre Paris",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Musée du Louvre intérieur",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Pyramide du Louvre",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Seine Paris quai",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Paris nuit circulation",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Pont des Arts",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Galerie musée visiteurs",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Paris périphérique",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Aéroport Charles de Gaulle",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
+  },
+  {
+   "q": "Paris pluie rue",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 8
   }
  ],
  "prendre": [
