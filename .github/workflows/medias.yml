@@ -1,5 +1,7 @@
 # Minutes 13 — collecte des médias libres (Commons, Openverse, Library of Congress, Internet Archive) sur GitHub Actions.
 # Déclenchement : pousser un episodes/NN-slug/medias/demande.json (voir outils/medias_demande.py), ou lancer à la main.
+# Un job par épisode qui a encore du travail (chaque machine a sa propre adresse IP, donc ses propres limites de débit).
+# Dans chaque épisode : d'abord les médias choisis (« prendre »), puis les nouvelles recherches (« chercher »).
 # Le résultat (candidats.json, planches d'aperçus, originaux, versions traitées, credits.csv) est commité sur la branche.
 name: Collecter les médias
 
@@ -16,9 +18,43 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  preparer:
+    runs-on: ubuntu-latest
+    outputs:
+      episodes: ${{ steps.liste.outputs.episodes }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: liste
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          from pathlib import Path
+          ok = []
+          for d in sorted(Path('episodes').glob('*/medias/demande.json')):
+              ep = d.parent.parent; dem = json.loads(d.read_text(encoding='utf-8'))
+              f = ep / 'medias' / 'demande-fait.json'
+              fait = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
+              faits = set(fait.get('prendre', [])) | set(fait.get('refuses', []))
+              reste = [p for p in dem.get('prendre', []) if p['nom'] not in faits]
+              cles = {f"{r['q']}|{r.get('sources', 'commons,openverse,loc')}|{r.get('type', 'image')}" for r in dem.get('chercher', [])}
+              reste += list(cles - set(fait.get('chercher', [])))
+              if reste or dem.get('planches_version', 0) > fait.get('planches_version', 0):
+                  ok.append(ep.name)
+          print('Épisodes à traiter :', ok)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f"episodes={json.dumps(ok)}\n")
+          EOF
+
   collecter:
+    needs: preparer
+    if: needs.preparer.outputs.episodes != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        ep: ${{ fromJson(needs.preparer.outputs.episodes) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,21 +64,20 @@ jobs:
       - name: Cache du modèle de détourage
         uses: actions/cache@v4
         with: { path: ~/.u2net, key: rembg-u2net }
-      - name: Demandes de chaque épisode
-        timeout-minutes: 80   # au-delà, on commite quand même ce qui est fait (étape suivante en always)
+      - name: Demande de l'épisode
+        timeout-minutes: 90   # au-delà, on commite quand même ce qui est fait (étape suivante en always)
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           EUROPEANA_API_KEY: ${{ secrets.EUROPEANA_API_KEY }}
           NARA_API_KEY: ${{ secrets.NARA_API_KEY }}
-        run: |
-          for d in episodes/*/medias/demande.json; do python outils/medias_demande.py "$(dirname "$(dirname "$d")")"; done
+        run: python outils/medias_demande.py episodes/${{ matrix.ep }}
       - name: Commit des médias
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add episodes/*/medias
+          git add episodes/${{ matrix.ep }}/medias
           git diff --cached --quiet && { echo "Rien de nouveau"; exit 0; }
-          git commit -q -m "Médias collectés (workflow ${{ github.run_number }})"
-          for i in 1 2 3; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep 10; done
+          git commit -q -m "Médias collectés : ${{ matrix.ep }} (workflow ${{ github.run_number }})"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((RANDOM % 20 + 10)); done
           exit 1

@@ -95,22 +95,8 @@ def main():
                 print(f"planche refaite : {planche(ep, r['q'], liste)}")
         fait['planches_version'] = dem['planches_version']
         fait_f.write_text(json.dumps(fait, ensure_ascii=False, indent=1))
-    for r in dem.get('chercher', []):
-        cle = f"{r['q']}|{r.get('sources', 'commons,openverse,loc')}|{r.get('type', 'image')}"
-        if cle in fait['chercher']:
-            continue
-        print(f"\n=== {r['q']}")
-        tous, echecs = collecte.chercher(ep, r['q'], r.get('sources', 'commons,openverse,loc').split(','), r.get('type', 'image'), r.get('n', 12))
-        p = planche(ep, r['q'], tous)
-        if p:
-            print(f'planche : {p}')
-        if echecs:
-            echecs_total += 1
-        else:
-            fait['chercher'].append(cle)
-        fait_f.write_text(json.dumps(fait, ensure_ascii=False, indent=1))
     for r in dem.get('prendre', []):
-        if r['nom'] in fait['prendre']:
+        if r['nom'] in fait['prendre'] or r['nom'] in fait.get('refuses', []):
             continue
         print(f"\n=== prendre {r['id']} -> {r['nom']} ({r.get('traitement', 'photo')})")
         try:
@@ -128,7 +114,24 @@ def main():
                                 '--debut', str(r.get('debut', 0)), '--duree', str(r.get('duree', 4))], check=True)
             fait['prendre'].append(r['nom'])
         except (Exception, SystemExit) as e:
-            echecs_total += 1; print(f'  ⚠ échec : {e}')
+            if str(e).startswith(('Refusé', 'Aucun fichier', 'Pas d')) or 'introuvable sur Commons' in str(e):
+                fait.setdefault('refuses', []).append(r['nom']); print(f'  ✗ écarté définitivement : {e}')
+            else:
+                echecs_total += 1; print(f'  ⚠ échec : {e}')
+        fait_f.write_text(json.dumps(fait, ensure_ascii=False, indent=1))
+    for r in dem.get('chercher', []):
+        cle = f"{r['q']}|{r.get('sources', 'commons,openverse,loc')}|{r.get('type', 'image')}"
+        if cle in fait['chercher']:
+            continue
+        print(f"\n=== {r['q']}")
+        tous, echecs = collecte.chercher(ep, r['q'], r.get('sources', 'commons,openverse,loc').split(','), r.get('type', 'image'), r.get('n', 12))
+        p = planche(ep, r['q'], tous)
+        if p:
+            print(f'planche : {p}')
+        if echecs:
+            echecs_total += 1
+        else:
+            fait['chercher'].append(cle)
         fait_f.write_text(json.dumps(fait, ensure_ascii=False, indent=1))
     print(f'\n{ep} : {len(fait["chercher"])} recherches faites, {len(fait["prendre"])} médias pris, {echecs_total} échecs à retenter')
 

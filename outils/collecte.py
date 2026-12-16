@@ -351,6 +351,22 @@ def resoudre(ident):
     return None
 
 
+def vignette_standard(url, taille, typ):
+    """Wikimedia limite le téléchargement des originaux depuis les serveurs (HTTP 429 « use thumbnail images in sizes
+    listed on https://w.wiki/GHai ») : pour une image plus large que 1920 px, on prend sa vignette standard de 1920 px,
+    largement suffisante pour un film 1920x1080."""
+    m = re.match(r'(https://upload\.wikimedia\.org/wikipedia/commons)/([0-9a-f]/[0-9a-f]{2})/([^/]+)$', url)
+    try:
+        w = int(str(taille).split('x')[0])
+    except ValueError:
+        w = 0
+    if typ == 'image' and m and w > 1920 and url.lower().endswith(('.jpg', '.jpeg', '.png', '.tif', '.tiff')):
+        base, dd, n = m.groups()
+        suf = '.jpg' if n.lower().endswith(('.tif', '.tiff')) else ''
+        return f'{base}/thumb/{dd}/{n}/1920px-{n}{suf}', 'aucune (vignette Wikimedia de 1920 px de large)'
+    return url, 'aucune (original)'
+
+
 def prendre(ep, ident, nom):
     ep = Path(ep); cf = ep / 'medias' / 'candidats.json'
     cand = json.loads(cf.read_text()) if cf.exists() else {}
@@ -368,6 +384,7 @@ def prendre(ep, ident, nom):
     url = c['url_media'] or (fichier_archive(ident.split(':', 1)[1], typ) if ident.startswith('archive:') else '')
     if not url:
         sys.exit('Pas d\'URL de média.')
+    url, modif = vignette_standard(url, c.get('taille', ''), typ)
     ext = Path(urllib.parse.urlparse(url).path).suffix.lower() or ('.mp4' if typ == 'video' else '.jpg')
     if ext in ('.highres', '.thumbnail'):
         ext = '.jpg'
@@ -376,7 +393,7 @@ def prendre(ep, ident, nom):
     dest.write_bytes(get(url, brut=True, headers={'Accept': '*/*'}))
     rel = dest.relative_to(ep / 'medias').as_posix()
     ecrire_credit(ep, {'fichier': rel, 'titre': c['titre'], 'auteur': c['auteur'], 'url_source': c['url_source'],
-                       'licence': c['licence'], 'url_licence': c['url_licence'], 'modifications': 'aucune (original)'})
+                       'licence': c['licence'], 'url_licence': c['url_licence'], 'modifications': modif})
     print(f'{dest} ({dest.stat().st_size // 1024} Ko) — {c["licence"]} — crédit ajouté')
 
 
