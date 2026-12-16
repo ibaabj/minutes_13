@@ -1,5 +1,9 @@
 # « <id du run Compiler un épisode> <dossier d'épisode> [short] » : une ligne par épisode ; pousser ce fichier refait l'assemblage (assembler.yml).
 # « short » : rendre à nouveau le Short avec le code actuel avant d'assembler.
-49798552797 01-louvre short
-49798552797 02-lustig short
-49798552797 03-madoff short
+49797066419 04-ghosn short
+49797066419 05-spaggiari short
+49797066419 06-hushpuppi short
+49797066419 07-cooper short
+49797066419 08-bangladesh short
+49797066419 09-joconde short
+49797066419 10-alcatraz short
