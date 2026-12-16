@@ -5,6 +5,9 @@ Usage :
   python outils/fish_tts.py episodes/01-louvre/script.txt --out episodes/01-louvre/voix/voix.mp3
   python outils/fish_tts.py episodes/01-louvre/short.txt  --out episodes/01-louvre/voix/voix-short.mp3
   python outils/fish_tts.py SCRIPT --out X.mp3 --regenerer 4,7     # régénère seulement les morceaux 4 et 7
+  python outils/fish_tts.py SCRIPT --out X.mp3 --reprendre-de ANCIENNE.mp3 --regenerer 41
+      # sans cache local : les autres morceaux sont découpés dans la voix déjà assemblée (temps de X.morceaux.json),
+      # le morceau 41 est régénéré puis ramené au volume de l'ancien. Un seul appel Fish.
   python outils/fish_tts.py --test-balises "Et là, personne ne remarque rien." --out-dir episodes/01-louvre/voix/test
   python outils/fish_tts.py SCRIPT --decoupe                         # montre le découpage, sans appel réseau
 
@@ -172,6 +175,34 @@ def synthese(texte, env, modele, dest, essais=2):
     raise ArretFish('échec')
 
 
+def sonie(f):
+    """Sonie intégrée (LUFS) d'un fichier audio."""
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', str(f), '-af', 'loudnorm=print_format=json', '-f', 'null', '-'],
+                       capture_output=True, text=True)
+    return float(json.loads(r.stderr[r.stderr.rfind('{'):r.stderr.rfind('}') + 1])['input_i'])
+
+
+def ajuster_volume(f, gain_db):
+    tmp = f.with_name(f.stem + '_vol' + f.suffix)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(f), '-af', f'volume={gain_db:.2f}dB', '-ar', '44100',
+                    '-c:a', 'libmp3lame', '-b:a', '192k', str(tmp)], check=True)
+    tmp.replace(f)
+
+
+def amorcer_cache(ancienne, morceaux_json, cache):
+    """Découpe chaque morceau de la voix déjà assemblée vers cache/<empreinte>.wav (si absent du cache)."""
+    M = json.loads(Path(morceaux_json).read_text(encoding='utf-8'))
+    n = 0
+    for m in M['morceaux']:
+        h = Path(m['cache']).stem
+        if (cache / f'{h}.mp3').exists() or (cache / f'{h}.wav').exists():
+            continue
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(ancienne), '-ss', f"{m['debut_s']:.3f}", '-t', f"{m['duree_s']:.3f}",
+                        '-ar', '44100', '-ac', '1', str(cache / f'{h}.wav')], check=True)
+        n += 1
+    print(f'Cache amorcé depuis {ancienne} : {n} morceaux découpés')
+
+
 def duree(f):
     r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(f)],
                        capture_output=True, text=True)
@@ -220,6 +251,7 @@ def main():
     ap.add_argument('--out')
     ap.add_argument('--prononciation')
     ap.add_argument('--regenerer', default='', help='ids de morceaux à régénérer malgré le cache, ex. 4,7')
+    ap.add_argument('--reprendre-de', help='voix déjà assemblée dont on découpe les morceaux (avec son .morceaux.json)')
     ap.add_argument('--decoupe', action='store_true', help='affiche le découpage sans appel réseau')
     ap.add_argument('--test-balises', help='phrase de test : génère 3 variantes avec balises')
     ap.add_argument('--balises', default='[softly],[whispering],[serious]')
@@ -258,13 +290,21 @@ def main():
     sortie.parent.mkdir(parents=True, exist_ok=True)
     cache = sortie.parent / 'cache'; cache.mkdir(exist_ok=True)
     forcer = {int(x) for x in a.regenerer.split(',') if x.strip()}
+    if a.reprendre_de:
+        anc = Path(a.reprendre_de)
+        mj = anc.with_suffix('.morceaux.json')
+        if not mj.exists():
+            mj = sortie.with_suffix('.morceaux.json')
+        amorcer_cache(anc, mj, cache)
     fichiers, nouveaux = [], 0
     for m in morceaux:
         h = empreinte(m['texte_envoye'], voix, modele)
         f = cache / f'{h}.mp3'
+        ancien = next((x for x in (f, cache / f'{h}.wav') if x.exists()), None)
         m['cache'] = f.name
-        if f.exists() and m['id'] not in forcer:
-            fichiers.append(f); continue
+        if ancien and m['id'] not in forcer:
+            fichiers.append(ancien); continue
+        ref = sonie(ancien) if ancien else None
         print(f"  morceau {m['id']}/{len(morceaux)} ({len(m['texte_envoye'])} car.)…", flush=True)
         try:
             utilise = synthese(m['texte_envoye'], env, modele, f)
@@ -273,6 +313,14 @@ def main():
             sys.exit(f"Arrêt Fish Audio au morceau {m['id']} : {e}\nLes morceaux déjà générés restent en cache.")
         if utilise != modele:
             modele = utilise
+        if ref is not None:
+            # même volume que la version remplacée, pour que la retouche ne s'entende pas
+            g = ref - sonie(f)
+            if abs(g) > 0.3:
+                ajuster_volume(f, g)
+            print(f'  morceau {m["id"]} régénéré, volume ajusté de {g:+.1f} dB')
+            if ancien.suffix == '.wav':
+                ancien.unlink()
         nouveaux += 1; fichiers.append(f)
         time.sleep(1.0)
     total = assembler(morceaux, fichiers, sortie, a.avant, a.apres)

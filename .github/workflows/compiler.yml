@@ -79,7 +79,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q faster-whisper numpy scipy pillow
+      - run: pip install -q faster-whisper numpy scipy pillow && pip install -q --no-deps num2words
       - run: cd motion-studio && npm ci --no-audit --no-fund
       - name: Cache des morceaux de voix (aucun nouvel appel Fish pour un texte inchangé)
         uses: actions/cache@v4
@@ -92,9 +92,13 @@ jobs:
         with: { path: ~/.cache/huggingface, key: whisper-small }
       - name: Voix déjà publiée ? (texte inchangé = aucun appel Fish ; transcription réutilisée si commitée)
         id: reprise
-        run: python outils/voix_publiee.py $EP && echo "ok=1" >> "$GITHUB_OUTPUT" || true
+        run: |
+          c=0; python outils/voix_publiee.py $EP || c=$?
+          [ $c = 0 ] && echo "ok=1" >> "$GITHUB_OUTPUT"
+          if [ $c = 2 ]; then echo "::error::$EP : morceaux de voix à retoucher (voix/retouches.json) : lancer d'abord le workflow Voix off"; exit 1; fi
+          true
       - name: Voix off (Fish Audio)
-        if: steps.reprise.outputs.ok != '1'
+        if: steps.reprise.outputs.ok != '1' && steps.reprise.outputs.retouche != '1'
         run: |
           test -n "$FISH_API_KEY" || { echo "::error::Secret FISH_API_KEY absent"; exit 1; }
           test -n "$FISH_VOICE_ID" || { echo "::error::Secret FISH_VOICE_ID absent"; exit 1; }

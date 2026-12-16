@@ -1,13 +1,8 @@
 # Épisodes dont la voix off est à générer (un dossier par ligne). Modifier ce fichier et pousser lance .github/workflows/voix.yml.
 # Seuls les épisodes dont NOTES-avancement.md coche la VALIDATION 1 sont traités.
-01-louvre
+# 2026-12-16 : retouche des morceaux sautés (voix/retouches.json), un appel Fish par morceau
 02-lustig
 03-madoff
-04-ghosn
-05-spaggiari
 06-hushpuppi
-07-cooper
-08-bangladesh
 09-joconde
 10-alcatraz
-# relance 2026-12-16 : transcription des voix publiées dans voix-r1

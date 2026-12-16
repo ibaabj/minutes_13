@@ -72,10 +72,14 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q faster-whisper numpy scipy pillow
+      - run: pip install -q faster-whisper numpy scipy pillow && pip install -q --no-deps num2words
       - name: Voix déjà publiée ? (texte inchangé = aucun appel Fish)
         id: reprise
-        run: python outils/voix_publiee.py $EP && echo "ok=1" >> "$GITHUB_OUTPUT" || true
+        run: |
+          c=0; python outils/voix_publiee.py $EP || c=$?
+          [ $c = 0 ] && echo "ok=1" >> "$GITHUB_OUTPUT"
+          [ $c = 2 ] && echo "retouche=1" >> "$GITHUB_OUTPUT"
+          true
       - name: Cache des morceaux de voix (même clé que compiler.yml)
         uses: actions/cache@v4
         with:
@@ -92,12 +96,17 @@ jobs:
           test -n "$FISH_API_KEY" || { echo "::error::Secret FISH_API_KEY absent"; exit 1; }
           python outils/fish_tts.py --test-balises "Et là, personne ne remarque rien." --out-dir $EP/voix/test
       - name: Voix off (Fish Audio)
-        if: steps.reprise.outputs.ok != '1'
+        if: steps.reprise.outputs.ok != '1' && steps.reprise.outputs.retouche != '1'
         run: |
           test -n "$FISH_API_KEY" || { echo "::error::Secret FISH_API_KEY absent"; exit 1; }
           python outils/fish_tts.py $EP/script.txt --out $EP/voix/voix.mp3 --avant 3 --apres 3
           python outils/fish_tts.py $EP/short.txt --out $EP/voix/voix-short.mp3 --apres 1.5
           python outils/voix_publiee.py $EP --marquer voix-r${{ github.run_number }}
+      - name: Retouche de la voix (seulement les morceaux de voix/retouches.json, un appel Fish chacun)
+        if: steps.reprise.outputs.retouche == '1'
+        run: |
+          test -n "$FISH_API_KEY" || { echo "::error::Secret FISH_API_KEY absent"; exit 1; }
+          python outils/voix_publiee.py $EP --retoucher voix-r${{ github.run_number }}
       - name: Transcription et réécoute
         run: |
           cd $EP
