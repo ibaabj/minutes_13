@@ -17,3 +17,13 @@
 ## Extraits vidéo — 16/12/2026
 - Ajoutés au storyboard à la demande « compiler avec videos » : golden-gate-1936 (« Il porte un pantalon semblable »), golden-gate-2017 (« Épuisé. En hypothermie. »)
 - Images récentes légendées « images récentes » quand elles illustrent un moment passé ; aucune source TV, YouTube ou IA.
+
+## VALIDATION 3 — contrôle des livrables finaux (16/12/2026)
+- Livrables : artefact GitHub Actions `livrables-10-alcatraz` (gardé 90 jours).
+- Film long : 1920x1080, 985.34 s pour une voix de 985.39 s ; -14.3 LUFS ; aucun noir ni image figée détecté.
+- Short : 1080x1920, 59.6 s ; -14.9 LUFS.
+- Planches regardées (long : 1 image toutes les 24 s ; Short : 1 toutes les 5 s).
+- À améliorer : portrait de Frank Morris en très gros plan (cadré bouche-nez) ; Short accéléré de 1,3 %.
+- youtube.md : 3 titres, description sous 5 000 caractères, suite des sources en commentaire épinglé.
+- Notion : Statut = Production, Titre YouTube, section « Sources vérifiées » (16/12/2026).
+- [ ] VALIDATION 3 accordée

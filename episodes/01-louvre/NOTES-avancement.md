@@ -33,3 +33,13 @@ Ces mesures disent si la balise change le rendu, pas si l'intention est réussie
 
 ## Choix du 16/12/2026
 - Plan de 0:22 (« Sauf que dehors… au pied de la façade ») : photo facade-louvre-seine (quai François-Mitterrand) à la place de l'extrait de la Seine au pont des Arts, qui montrait la rive d'en face. Choix validé par l'utilisateur. L'extrait seine-louvre-2022 reste dans medias/ mais n'est plus utilisé.
+
+## VALIDATION 3 — contrôle des livrables finaux (16/12/2026)
+- Livrables : artefact GitHub Actions `livrables-01-louvre` (gardé 90 jours).
+- Film long : 1920x1080, 1025.17 s pour une voix de 1025.20 s ; ? LUFS ; aucun noir ni image figée détecté.
+- Short : 1080x1920, 59.6 s ; -14.5 LUFS.
+- Planches regardées (long : 1 image toutes les 24 s ; Short : 1 toutes les 5 s).
+- À améliorer : compteurs animés : pendant la montée on lit « 1 millions » une fraction de seconde (accord du pluriel).
+- youtube.md : 3 titres, description sous 5 000 caractères, suite des sources en commentaire épinglé.
+- Notion : Statut = Production, Titre YouTube, section « Sources vérifiées » (16/12/2026).
+- [ ] VALIDATION 3 accordée

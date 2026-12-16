@@ -17,3 +17,13 @@
 ## Extraits vidéo — 16/12/2026
 - Ajoutés au storyboard à la demande « compiler avec videos » : nice-port (« Nice. Lundi 19 juillet 1976 »), nice-port-lympia (« le président Valéry Giscard d'Estaing est en visite »)
 - Images récentes légendées « images récentes » quand elles illustrent un moment passé ; aucune source TV, YouTube ou IA.
+
+## VALIDATION 3 — contrôle des livrables finaux (16/12/2026)
+- Livrables : artefact GitHub Actions `livrables-05-spaggiari` (gardé 90 jours).
+- Film long : 1920x1080, 944.80 s pour une voix de 944.82 s ; -14.6 LUFS ; aucun noir ni image figée détecté.
+- Short : 1080x1920, 59.3 s ; -14.6 LUFS.
+- Planches regardées (long : 1 image toutes les 24 s ; Short : 1 toutes les 5 s).
+- À améliorer : aucun défaut notable vu sur les planches.
+- youtube.md : 3 titres, description sous 5 000 caractères, suite des sources en commentaire épinglé.
+- Notion : Statut = Production, Titre YouTube, section « Sources vérifiées » (16/12/2026).
+- [ ] VALIDATION 3 accordée

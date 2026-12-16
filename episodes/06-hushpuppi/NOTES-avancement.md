@@ -20,3 +20,13 @@
 ## Extraits vidéo — 16/12/2026
 - Ajoutés au storyboard à la demande « compiler avec videos » : dubai-skyline-2013 (« Puis vient Dubaï. »), dubai-deira-rues (« une opération qu'elle a baptisée »)
 - Images récentes légendées « images récentes » quand elles illustrent un moment passé ; aucune source TV, YouTube ou IA.
+
+## VALIDATION 3 — contrôle des livrables finaux (16/12/2026)
+- Livrables : artefact GitHub Actions `livrables-06-hushpuppi` (gardé 90 jours).
+- Film long : 1920x1080, 1042.28 s pour une voix de 1042.31 s ; -14.2 LUFS ; aucun noir ni image figée détecté.
+- Short : 1080x1920, 59.6 s ; -14.3 LUFS.
+- Planches regardées (long : 1 image toutes les 24 s ; Short : 1 toutes les 5 s).
+- À améliorer : annotation « ≈ 13 millions d'euros » coupée au bord droit ; légende « Police de Dubaï » rognée à gauche pendant le zoom. Short accéléré de 9,7 % (transcription : aucun mot perdu).
+- youtube.md : 3 titres, description sous 5 000 caractères, suite des sources en commentaire épinglé.
+- Notion : Statut = Production, Titre YouTube, section « Sources vérifiées » (16/12/2026).
+- [ ] VALIDATION 3 accordée
