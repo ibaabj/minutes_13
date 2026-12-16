@@ -1,0 +1,57 @@
+# Minutes 13 — refaire seulement l'assemblage d'une compilation, à partir des rendus d'un run de « Compiler un épisode »
+# (artefacts prep-<ep> et rendu-<ep>-*, gardés 7 jours). Aucun nouveau rendu de scène.
+# Déclenchement : écrire dans assembler.txt une ligne « <id du run> <dossier d'épisode> » et pousser.
+# Livrables : artefact livrables-<ep> (90 jours).
+name: Assembler un épisode
+
+on:
+  push:
+    paths: [assembler.txt]
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  assembler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - id: lire
+        run: |
+          set -- $(grep -v '^#' assembler.txt | grep . | tail -1)
+          echo "run=$1" >> "$GITHUB_OUTPUT"; echo "ep=$2" >> "$GITHUB_OUTPUT"; echo "EP=episodes/$2" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q numpy scipy pillow
+      - uses: actions/download-artifact@v4
+        with:
+          name: prep-${{ steps.lire.outputs.ep }}
+          path: ${{ env.EP }}
+          run-id: ${{ steps.lire.outputs.run }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: rendu-${{ steps.lire.outputs.ep }}-*
+          path: rendus/${{ steps.lire.outputs.ep }}
+          merge-multiple: true
+          run-id: ${{ steps.lire.outputs.run }}
+          github-token: ${{ github.token }}
+      - run: python outils/sons.py sfx
+      - name: Assemblage, mixage, Short, miniature, images de contrôle
+        run: python outils/assembler.py $EP --rendus rendus/${{ steps.lire.outputs.ep }}
+      - name: Livrables en artefact (90 jours)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: livrables-${{ steps.lire.outputs.ep }}
+          retention-days: 90
+          path: |
+            ${{ env.EP }}/export/minutes13-*.mp4
+            ${{ env.EP }}/export/miniature-base.png
+            ${{ env.EP }}/export/youtube.md
+            ${{ env.EP }}/export/NOTES.md
+            ${{ env.EP }}/export/relecture*.md
+            ${{ env.EP }}/export/controle/
