@@ -1,0 +1,75 @@
+{
+ "modele": "s3-pro-free",
+ "sortie": "voix-short.mp3",
+ "avant_s": 0.0,
+ "apres_s": 1.5,
+ "duree_s": 61.738,
+ "morceaux": [
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Huit bijoux de la Couronne de France. Volés en huit minutes. En plein jour.",
+   "texte_envoye": "Huit bijoux de la Couronne de France. Volés en huit minutes. En plein jour.",
+   "silence_apres": 0.35,
+   "id": 1,
+   "cache": "0ec0399992b2f44f8dc0.mp3",
+   "debut_s": 0.0,
+   "duree_s": 5.669
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Dimanche 19 octobre 2025. Le Louvre vient d'ouvrir. Dehors, côté Seine, un camion-nacelle se met en place au pied de la façade. Deux hommes en gilets de chantier montent jusqu'au balcon de la galerie d'Apollon. Ils forcent la porte-fenêtre, fracturent deux vitrines, et repartent en scooter avec des joyaux estimés à quatre-vingt-huit millions d'euros.",
+   "texte_envoye": "Dimanche 19 octobre 2025. Le Louvre vient d'ouvrir. Dehors, côté Seine, un camion-nacelle se met en place au pied de la façade. Deux hommes en gilets de chantier montent jusqu'au balcon de la galerie d'Apollon. Ils forcent la porte-fenêtre, fracturent deux vitrines, et repartent en scooter avec des joyaux estimés à quatre-vingt-huit millions d'euros.",
+   "silence_apres": 0.35,
+   "id": 2,
+   "cache": "33bc65c9fab04a613077.mp3",
+   "debut_s": 6.019,
+   "duree_s": 21.551
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Le casse parfait ? Pas vraiment. Dans la fuite, ils laissent tomber une couronne. Ils abandonnent leur matériel. Et selon l'enquête administrative, une caméra a filmé la nacelle… mais personne ne regardait ses images en direct.",
+   "texte_envoye": "Le casse parfait ? Pas vraiment. Dans la fuite, ils laissent tomber une couronne. Ils abandonnent leur matériel. Et selon l'enquête administrative, une caméra a filmé la nacelle… mais personne ne regardait ses images en direct.",
+   "silence_apres": 0.35,
+   "id": 3,
+   "cache": "c7d2fda9c28440ac9194.mp3",
+   "debut_s": 27.92,
+   "duree_s": 14.811
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Six jours plus tard, un premier suspect est arrêté à l'aéroport. Sans billet retour.",
+   "texte_envoye": "Six jours plus tard, un premier suspect est arrêté à l'aéroport. Sans billet retour.",
+   "silence_apres": 0.35,
+   "id": 4,
+   "cache": "ae575273a8131dee7571.mp3",
+   "debut_s": 43.081,
+   "duree_s": 5.433
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Mais les bijoux, eux, ont disparu. Leur dernière trace connue : un parking souterrain, au nord de Paris. Et depuis… plus rien.",
+   "texte_envoye": "Mais les bijoux, eux, ont disparu. Leur dernière trace connue : un parking souterrain, au nord de Paris. Et depuis… plus rien.",
+   "silence_apres": 0.35,
+   "id": 5,
+   "cache": "914c0bc7fa3d79d97529.mp3",
+   "debut_s": 48.864,
+   "duree_s": 8.856
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Le dossier complet est sur la chaîne.",
+   "texte_envoye": "Le dossier complet est sur la chaîne.",
+   "silence_apres": 0.0,
+   "id": 6,
+   "cache": "9e388f37ed1d6e5fa9dc.mp3",
+   "debut_s": 58.07,
+   "duree_s": 2.168
+  }
+ ]
+}

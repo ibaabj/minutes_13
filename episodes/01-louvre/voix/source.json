@@ -1,0 +1,8 @@
+{
+ "release": "voix-r1",
+ "empreinte": "2a6cef6303551a3d11fce395bbef69a2085121022e31f464fa2427bf8f6f42f4",
+ "fichiers": {
+  "voix.mp3": "01-louvre-voix.mp3",
+  "voix-short.mp3": "01-louvre-voix-short.mp3"
+ }
+}

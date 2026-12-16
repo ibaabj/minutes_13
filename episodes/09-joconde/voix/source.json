@@ -1,0 +1,8 @@
+{
+ "release": "voix-r1",
+ "empreinte": "7ca9090d4c370a3e1a63f0dbff9bd9976b35d08933af61cb6e459596bc6dc1cc",
+ "fichiers": {
+  "voix.mp3": "09-joconde-voix.mp3",
+  "voix-short.mp3": "09-joconde-voix-short.mp3"
+ }
+}

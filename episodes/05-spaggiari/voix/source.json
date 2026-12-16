@@ -1,0 +1,8 @@
+{
+ "release": "voix-r1",
+ "empreinte": "54f8b8aa6dd027c5ec3302ebe8e0eff2ee9ac287d627825b1692ece505c50d11",
+ "fichiers": {
+  "voix.mp3": "05-spaggiari-voix.mp3",
+  "voix-short.mp3": "05-spaggiari-voix-short.mp3"
+ }
+}

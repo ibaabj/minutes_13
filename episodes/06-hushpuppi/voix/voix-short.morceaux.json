@@ -1,0 +1,86 @@
+{
+ "modele": "s3-pro-free",
+ "sortie": "voix-short.mp3",
+ "avant_s": 0.0,
+ "apres_s": 1.5,
+ "duree_s": 66.869,
+ "morceaux": [
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Le FBI a confirmé son identité… grâce à ses gâteaux d'anniversaire.",
+   "texte_envoye": "Le F.B.I. a confirmé son identité… grâce à ses gâteaux d'anniversaire.",
+   "silence_apres": 0.35,
+   "id": 1,
+   "cache": "a5237a7414d9caf8eb80.mp3",
+   "debut_s": 0.0,
+   "duree_s": 5.146
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Sur Instagram, il s'appelle Hushpuppi. Plus de deux millions d'abonnés. Des Rolls-Royce, des montres de luxe, des jets privés. Officiellement, il est promoteur immobilier, à Dubaï. Sur Snapchat, il se fait appeler « The Billionaire Gucci Master ».",
+   "texte_envoye": "Sur Instagram, il s'appelle Heuchpeupi. Plus de deux millions d'abonnés. Des Rolls-Royce, des montres de luxe, des jets privés. Officiellement, il est promoteur immobilier, à Dubaï. Sur Snapchat, il se fait appeler « The Billionaire Goutchi Master ».",
+   "silence_apres": 0.35,
+   "id": 2,
+   "cache": "f0b0f069dcc8cfd9160c.mp3",
+   "debut_s": 5.496,
+   "duree_s": 17.215
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Le 11 octobre 2017, il poste un gâteau : « Happy Birthday Ramon ». Merci Gucci. Un an plus tard, un autre gâteau. Merci Fendi.",
+   "texte_envoye": "Le 11 octobre 2017, il poste un gâteau : « Happy Birthday Ramon ». Merci Goutchi. Un an plus tard, un autre gâteau. Merci Fendi.",
+   "silence_apres": 0.35,
+   "id": 3,
+   "cache": "c6dfc9dfdd82a4eff525.mp3",
+   "debut_s": 23.061,
+   "duree_s": 10.762
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Fin 2019, un agent du FBI se met à consulter son compte. Il compare ses photos à celles de ses passeports. Et la date de naissance inscrite dessus… c'est le 11 octobre.",
+   "texte_envoye": "Fin 2019, un agent du F.B.I. se met à consulter son compte. Il compare ses photos à celles de ses passeports. Et la date de naissance inscrite dessus… c'est le 11 octobre.",
+   "silence_apres": 0.35,
+   "id": 4,
+   "cache": "4c802485b08dd1e5e648.mp3",
+   "debut_s": 34.173,
+   "duree_s": 12.199
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "25 juin 2020. La police de Dubaï annonce une opération baptisée « Fox Hunt 2 ». La chasse au renard. Douze arrestations.",
+   "texte_envoye": "25 juin 2020. La police de Dubaï annonce une opération baptisée « Fox Heunt deux ». La chasse au renard. Douze arrestations.",
+   "silence_apres": 0.35,
+   "id": 5,
+   "cache": "673f3def036c0cc1ab13.mp3",
+   "debut_s": 46.722,
+   "duree_s": 10.214
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Et le même jour, à Los Angeles, le parquet fédéral dépose une plainte. Contre lui.",
+   "texte_envoye": "Et le même jour, à Los Angeles, le parquet fédéral dépose une plainte. Contre lui.",
+   "silence_apres": 0.35,
+   "id": 6,
+   "cache": "e821f26e91c24bb02e33.mp3",
+   "debut_s": 57.286,
+   "duree_s": 5.564
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Le dossier complet est sur la chaîne.",
+   "texte_envoye": "Le dossier complet est sur la chaîne.",
+   "silence_apres": 0.0,
+   "id": 7,
+   "cache": "9e388f37ed1d6e5fa9dc.mp3",
+   "debut_s": 63.2,
+   "duree_s": 2.168
+  }
+ ]
+}

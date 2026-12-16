@@ -1,0 +1,97 @@
+{
+ "modele": "s3-pro-free",
+ "sortie": "voix-short.mp3",
+ "avant_s": 0.0,
+ "apres_s": 1.5,
+ "duree_s": 59.904,
+ "morceaux": [
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Et si la Joconde n'était devenue une star… que parce qu'on l'a volée ?",
+   "texte_envoye": "Et si la Joconde n'était devenue une star… que parce qu'on l'a volée ?",
+   "silence_apres": 0.35,
+   "id": 1,
+   "cache": "0aeafb487634da2a5dba.mp3",
+   "debut_s": 0.0,
+   "duree_s": 4.362
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Lundi 21 août 1911. Le Louvre est fermé au public. C'est le jour des ouvriers.",
+   "texte_envoye": "Lundi 21 août 1911. Le Louvre est fermé au public. C'est le jour des ouvriers.",
+   "silence_apres": 0.35,
+   "id": 2,
+   "cache": "b3ea9387eab3ec8e4b0d.mp3",
+   "debut_s": 4.712,
+   "duree_s": 6.766
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Un homme en blouse blanche décroche la Joconde du mur. Il s'appelle Vincenzo Peruggia. Il a travaillé au Louvre, pour mettre les tableaux sous verre. Dont celui-là.",
+   "texte_envoye": "Un homme en blouse blanche décroche la Joconde du mur. Il s'appelle Vinntchènnzo Péroudja. Il a travaillé au Louvre, pour mettre les tableaux sous verre. Dont celui-là.",
+   "silence_apres": 0.35,
+   "id": 3,
+   "cache": "acb4460dfa2bf3071013.mp3",
+   "debut_s": 11.828,
+   "duree_s": 10.475
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Dans un escalier de service, il laisse le cadre et la vitre. Il glisse le tableau sous sa blouse. En bas, une porte est fermée. Un plombier du musée le prend pour un collègue… et lui ouvre.",
+   "texte_envoye": "Dans un escalier de service, il laisse le cadre et la vitre. Il glisse le tableau sous sa blouse. En bas, une porte est fermée. Un plombier du musée le prend pour un collègue… et lui ouvre.",
+   "silence_apres": 0.35,
+   "id": 4,
+   "cache": "e267b8000ce242b4d372.mp3",
+   "debut_s": 22.653,
+   "duree_s": 12.434
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Personne ne remarque rien avant le lendemain. Et encore : on croit que les photographes l'ont emportée.",
+   "texte_envoye": "Personne ne remarque rien avant le lendemain. Et encore : on croit que les photographes l'ont emportée.",
+   "silence_apres": 0.35,
+   "id": 5,
+   "cache": "abdcb6975260096c263b.mp3",
+   "debut_s": 35.438,
+   "duree_s": 5.93
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "La police va arrêter un grand poète. Interroger Picasso. Et pendant ce temps, des milliers de visiteurs viennent regarder… un mur vide.",
+   "texte_envoye": "La police va arrêter un grand poète. Interroger Picasso. Et pendant ce temps, des milliers de visiteurs viennent regarder… un mur vide.",
+   "silence_apres": 0.35,
+   "id": 6,
+   "cache": "e64556bc7964305a78a2.mp3",
+   "debut_s": 41.717,
+   "duree_s": 9.691
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Le tableau, lui, est dans une malle. Il va y rester deux ans.",
+   "texte_envoye": "Le tableau, lui, est dans une malle. Il va y rester deux ans.",
+   "silence_apres": 0.35,
+   "id": 7,
+   "cache": "d1952dc54ff98ebd8479.mp3",
+   "debut_s": 51.759,
+   "duree_s": 4.075
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Le dossier complet est sur la chaîne.",
+   "texte_envoye": "Le dossier complet est sur la chaîne.",
+   "silence_apres": 0.0,
+   "id": 8,
+   "cache": "9e388f37ed1d6e5fa9dc.mp3",
+   "debut_s": 56.184,
+   "duree_s": 2.22
+  }
+ ]
+}

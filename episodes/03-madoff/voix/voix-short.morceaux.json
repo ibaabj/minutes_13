@@ -1,0 +1,86 @@
+{
+ "modele": "s3-pro-free",
+ "sortie": "voix-short.mp3",
+ "avant_s": 0.0,
+ "apres_s": 1.5,
+ "duree_s": 57.386,
+ "morceaux": [
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Soixante-cinq milliards de dollars. Sans braquer une seule banque. Et la plupart n'ont jamais existé.",
+   "texte_envoye": "Soixante-cinq milliards de dollars. Sans braquer une seule banque. Et la plupart n'ont jamais existé.",
+   "silence_apres": 0.35,
+   "id": 1,
+   "cache": "be4c8b85becd129a4920.mp3",
+   "debut_s": 0.0,
+   "duree_s": 7.523
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "New York. Bernard Madoff est un pilier de Wall Street. Il a même présidé le conseil du Nasdaq. Ses clients ? Des banques, des fondations, des écoles, des particuliers. Ce qu'il leur offre : des gains réguliers. Presque jamais un mois de perte.",
+   "texte_envoye": "New York. Bernard Madoff est un pilier de Wall Street. Il a même présidé le conseil du Nasdaq. Ses clients ? Des banques, des fondations, des écoles, des particuliers. Ce qu'il leur offre : des gains réguliers. Presque jamais un mois de perte.",
+   "silence_apres": 0.35,
+   "id": 2,
+   "cache": "f63cdf0c3b2808269683.mp3",
+   "debut_s": 7.873,
+   "duree_s": 16.248
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Son secret ? Au tribunal, il l'avouera : il n'a jamais investi l'argent. Quand un client retire, il le paie avec l'argent des autres.",
+   "texte_envoye": "Son secret ? Au tribunal, il l'avouera : il n'a jamais investi l'argent. Quand un client retire, il le paie avec l'argent des autres.",
+   "silence_apres": 0.35,
+   "id": 3,
+   "cache": "11c47088730ab875e21d.mp3",
+   "debut_s": 24.471,
+   "duree_s": 9.195
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "En 2000, un analyste de Boston écrit au gendarme de la Bourse : ce fonds est une pyramide. Il recommence en 2001. Puis en 2005.",
+   "texte_envoye": "En 2000, un analyste de Boston écrit au gendarme de la Bourse : ce fonds est une pyramide. Il recommence en 2001. Puis en 2005.",
+   "silence_apres": 0.35,
+   "id": 4,
+   "cache": "24535b43e7587c529afe.mp3",
+   "debut_s": 34.017,
+   "duree_s": 10.449
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Et en 2006, Madoff témoigne lui-même devant les enquêteurs. Il est persuadé que c'est la fin.",
+   "texte_envoye": "Et en 2006, Madoff témoigne lui-même devant les enquêteurs. Il est persuadé que c'est la fin.",
+   "silence_apres": 0.35,
+   "id": 5,
+   "cache": "ac65672fdc8482563261.mp3",
+   "debut_s": 44.816,
+   "duree_s": 6.583
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Ce n'est jamais arrivé.",
+   "texte_envoye": "Ce n'est jamais arrivé.",
+   "silence_apres": 0.35,
+   "id": 6,
+   "cache": "3e694fbc2679003e958c.mp3",
+   "debut_s": 51.748,
+   "duree_s": 1.62
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Le dossier complet est sur la chaîne.",
+   "texte_envoye": "Le dossier complet est sur la chaîne.",
+   "silence_apres": 0.0,
+   "id": 7,
+   "cache": "9e388f37ed1d6e5fa9dc.mp3",
+   "debut_s": 53.718,
+   "duree_s": 2.168
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "modele": "s3-pro-free",
+ "sortie": "voix-short.mp3",
+ "avant_s": 0.0,
+ "apres_s": 1.5,
+ "duree_s": 61.9,
+ "morceaux": [
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Un gardien passe la main à travers les barreaux… et la tête du détenu roule par terre.",
+   "texte_envoye": "Un gardien passe la main à travers les barreaux… et la tête du détenu roule par terre.",
+   "silence_apres": 0.35,
+   "id": 1,
+   "cache": "389523e7bb5ab721647f.mp3",
+   "debut_s": 0.0,
+   "duree_s": 5.433
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Alcatraz, 12 juin 1962, sept heures et quart. Dans trois lits, trois têtes factices. Peintes. Avec de vrais cheveux.",
+   "texte_envoye": "Alcatraz, 12 juin 1962, sept heures et quart. Dans trois lits, trois têtes factices. Peintes. Avec de vrais cheveux.",
+   "silence_apres": 0.35,
+   "id": 2,
+   "cache": "154984bacd1b73efe6df.mp3",
+   "debut_s": 5.783,
+   "duree_s": 10.266
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Frank Morris, John et Clarence Anglin ont disparu.",
+   "texte_envoye": "Frank Morris, John et Clarence Anglinne ont disparu.",
+   "silence_apres": 0.35,
+   "id": 3,
+   "cache": "4b0545b107b92a6db0e8.mp3",
+   "debut_s": 16.4,
+   "duree_s": 3.997
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Pendant des mois, ils ont agrandi les grilles d'aération de leurs cellules. Avec des cuillères aiguisées, volées au réfectoire. Ils ont caché les trous derrière du carton peint. Et avec plus de cinquante imperméables, ils ont fabriqué un radeau.",
+   "texte_envoye": "Pendant des mois, ils ont agrandi les grilles d'aération de leurs cellules. Avec des cuillères aiguisées, volées au réfectoire. Ils ont caché les trous derrière du carton peint. Et avec plus de cinquante imperméables, ils ont fabriqué un radeau.",
+   "silence_apres": 0.35,
+   "id": 4,
+   "cache": "0b3c52914547af706074.mp3",
+   "debut_s": 20.746,
+   "duree_s": 14.707
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Dans la nuit, ils ont rejoint le toit, puis la rive. Le quatrième homme du plan, lui, n'a pas réussi à sortir de sa cellule à temps.",
+   "texte_envoye": "Dans la nuit, ils ont rejoint le toit, puis la rive. Le quatrième homme du plan, lui, n'a pas réussi à sortir de sa cellule à temps.",
+   "silence_apres": 0.35,
+   "id": 5,
+   "cache": "d91155445925bf252064.mp3",
+   "debut_s": 35.803,
+   "duree_s": 8.202
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Devant eux : au moins deux kilomètres d'une eau à dix ou treize degrés.",
+   "texte_envoye": "Devant eux : au moins deux kilomètres d'une eau à dix ou treize degrés.",
+   "silence_apres": 0.35,
+   "id": 6,
+   "cache": "89922fe3c1241959b473.mp3",
+   "debut_s": 44.356,
+   "duree_s": 4.911
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Le FBI pense qu'ils se sont noyés. Mais aucun corps n'a jamais été identifié.",
+   "texte_envoye": "Le FBI pense qu'ils se sont noyés. Mais aucun corps n'a jamais été identifié.",
+   "silence_apres": 0.35,
+   "id": 7,
+   "cache": "4df0b8fabca5b8f7551f.mp3",
+   "debut_s": 49.617,
+   "duree_s": 5.46
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Et leurs mandats d'arrêt sont toujours actifs.",
+   "texte_envoye": "Et leurs mandats d'arrêt sont toujours actifs.",
+   "silence_apres": 0.35,
+   "id": 8,
+   "cache": "b556c061b606b979d019.mp3",
+   "debut_s": 55.426,
+   "duree_s": 2.508
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Le dossier complet est sur la chaîne.",
+   "texte_envoye": "Le dossier complet est sur la chaîne.",
+   "silence_apres": 0.0,
+   "id": 9,
+   "cache": "9e388f37ed1d6e5fa9dc.mp3",
+   "debut_s": 58.284,
+   "duree_s": 2.116
+  }
+ ]
+}

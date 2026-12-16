@@ -58,7 +58,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      max-parallel: 1          # Fish Audio : un épisode à la fois (limite de débit du modèle gratuit)
+      max-parallel: 5          # voix déjà publiées : simple téléchargement + transcription ; fish_tts.py s arrête seul sur une limite de débit
       matrix:
         ep: ${{ fromJson(needs.preparer.outputs.episodes) }}
     env:
@@ -66,12 +66,16 @@ jobs:
       FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
       FISH_VOICE_ID: ${{ secrets.FISH_VOICE_ID || 'b6efa2e7896645c28589046c576ddb2e' }}
       FISH_MODEL: ${{ vars.FISH_MODEL }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q faster-whisper numpy scipy pillow
+      - name: Voix déjà publiée ? (texte inchangé = aucun appel Fish)
+        id: reprise
+        run: python outils/voix_publiee.py $EP && echo "ok=1" >> "$GITHUB_OUTPUT" || true
       - name: Cache des morceaux de voix (même clé que compiler.yml)
         uses: actions/cache@v4
         with:
@@ -82,16 +86,18 @@ jobs:
         uses: actions/cache@v4
         with: { path: ~/.cache/huggingface, key: whisper-small }
       - name: Test des balises d'émotion (premier épisode seulement, section 5)
-        if: matrix.ep == '01-louvre'
+        if: matrix.ep == '01-louvre' && steps.reprise.outputs.ok != '1'
         continue-on-error: true
         run: |
           test -n "$FISH_API_KEY" || { echo "::error::Secret FISH_API_KEY absent"; exit 1; }
           python outils/fish_tts.py --test-balises "Et là, personne ne remarque rien." --out-dir $EP/voix/test
       - name: Voix off (Fish Audio)
+        if: steps.reprise.outputs.ok != '1'
         run: |
           test -n "$FISH_API_KEY" || { echo "::error::Secret FISH_API_KEY absent"; exit 1; }
           python outils/fish_tts.py $EP/script.txt --out $EP/voix/voix.mp3 --avant 3 --apres 3
           python outils/fish_tts.py $EP/short.txt --out $EP/voix/voix-short.mp3 --apres 1.5
+          python outils/voix_publiee.py $EP --marquer voix-r${{ github.run_number }}
       - name: Transcription et réécoute
         run: |
           cd $EP
@@ -109,6 +115,7 @@ jobs:
             ${{ env.EP }}/voix/*.mp3
             ${{ env.EP }}/voix/test/
             ${{ env.EP }}/voix/*.morceaux.json
+            ${{ env.EP }}/voix/source.json
             ${{ env.EP }}/mots*.json
             ${{ env.EP }}/export/relecture*.md
 
@@ -129,7 +136,10 @@ jobs:
             n=${d#artefacts/voix-}; ep=episodes/$n
             [ -d "$d/voix" ] || [ -f "$d/mots.json" ] || continue
             cp -r "$d"/. "$ep"/
-            for f in "$d"/voix/*.mp3; do [ -f "$f" ] && cp "$f" "sortie/$n-$(basename "$f")"; done
+            # mp3 publiés seulement s'ils viennent d'être générés (sinon ils sont déjà dans une pré-version antérieure)
+            if grep -q '"voix-r${{ github.run_number }}"' "$d/voix/source.json" 2>/dev/null; then
+              for f in "$d"/voix/*.mp3; do [ -f "$f" ] && cp "$f" "sortie/$n-$(basename "$f")"; done
+            fi
             for f in "$d"/voix/test/*.mp3; do [ -f "$f" ] && cp "$f" "sortie/$n-test-$(basename "$f")"; done
             for f in "$d"/export/relecture*.md; do [ -f "$f" ] && cp "$f" "sortie/$n-$(basename "$f")"; done
           done
@@ -139,7 +149,7 @@ jobs:
             --notes "Voix Fish Audio et réécoute automatique. À réécouter avant le storyboard." || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add episodes/*/mots*.json episodes/*/voix/*.morceaux.json episodes/*/export/relecture*.md 2>/dev/null || true
+          git add episodes/*/mots*.json episodes/*/voix/*.morceaux.json episodes/*/voix/source.json episodes/*/export/relecture*.md 2>/dev/null || true
           git diff --cached --quiet && { echo "Rien de nouveau"; exit 0; }
           git commit -q -m "Voix off : transcriptions et réécoute (workflow ${{ github.run_number }})"
           for i in 1 2 3; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep 10; done

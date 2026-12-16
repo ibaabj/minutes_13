@@ -1,0 +1,97 @@
+{
+ "modele": "s3-pro-free",
+ "sortie": "voix-short.mp3",
+ "avant_s": 0.0,
+ "apres_s": 1.5,
+ "duree_s": 57.083,
+ "morceaux": [
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Il a sauté d'un avion avec deux cent mille dollars… et on ne l'a jamais retrouvé.",
+   "texte_envoye": "Il a sauté d'un avion avec deux cent mille dollars… et on ne l'a jamais retrouvé.",
+   "silence_apres": 0.35,
+   "id": 1,
+   "cache": "0ebbc84bcf57f563b871.mp3",
+   "debut_s": 0.0,
+   "duree_s": 4.963
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "24 novembre 1971. Vol Portland-Seattle. Au dernier rang, un homme en costume sombre. Il commande un bourbon. Puis il tend un mot à l'hôtesse : il a une bombe dans sa mallette.",
+   "texte_envoye": "24 novembre 1971. Vol Portland-Seattle. Au dernier rang, un homme en costume sombre. Il commande un bourbon. Puis il tend un mot à l'hôtesse : il a une bombe dans sa mallette.",
+   "silence_apres": 0.35,
+   "id": 2,
+   "cache": "1fac7c3e88163497aae1.mp3",
+   "debut_s": 5.313,
+   "duree_s": 13.61
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "À Seattle, il obtient deux cent mille dollars en billets de vingt, et des parachutes. Il libère les passagers. L'avion repart, vers le Mexique.",
+   "texte_envoye": "À Seattle, il obtient deux cent mille dollars en billets de vingt, et des parachutes. Il libère les passagers. L'avion repart, vers le Mexique.",
+   "silence_apres": 0.35,
+   "id": 3,
+   "cache": "29f5211533c398b7d316.mp3",
+   "debut_s": 19.273,
+   "duree_s": 9.326
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Quelque part au-dessus de l'État de Washington, de nuit, sous la pluie… l'escalier arrière s'ouvre.",
+   "texte_envoye": "Quelque part au-dessus de l'État de Washington, de nuit, sous la pluie… l'escalier arrière s'ouvre.",
+   "silence_apres": 0.35,
+   "id": 4,
+   "cache": "a7056b9342a7acf2e1d4.mp3",
+   "debut_s": 28.949,
+   "duree_s": 6.713
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "À l'atterrissage, l'homme a disparu. L'argent aussi.",
+   "texte_envoye": "À l'atterrissage, l'homme a disparu. L'argent aussi.",
+   "silence_apres": 0.35,
+   "id": 5,
+   "cache": "1a378b22f75cb7d2dbd9.mp3",
+   "debut_s": 36.012,
+   "duree_s": 3.84
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Son billet était au nom de Dan Cooper. Un faux nom, sans doute. Le FBI a enquêté quarante-cinq ans.",
+   "texte_envoye": "Son billet était au nom de Dan Cooper. Un faux nom, sans doute. Le F.B.I. a enquêté quarante-cinq ans.",
+   "silence_apres": 0.35,
+   "id": 6,
+   "cache": "4b9cd742e3cecdcf0232.mp3",
+   "debut_s": 40.202,
+   "duree_s": 7.367
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Et neuf ans plus tard, sur une plage, un enfant de huit ans creuse le sable…",
+   "texte_envoye": "Et neuf ans plus tard, sur une plage, un enfant de huit ans creuse le sable…",
+   "silence_apres": 0.35,
+   "id": 7,
+   "cache": "5d0e627c08747c3810c7.mp3",
+   "debut_s": 47.919,
+   "duree_s": 5.146
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Le dossier complet est sur la chaîne.",
+   "texte_envoye": "Le dossier complet est sur la chaîne.",
+   "silence_apres": 0.0,
+   "id": 8,
+   "cache": "9e388f37ed1d6e5fa9dc.mp3",
+   "debut_s": 53.415,
+   "duree_s": 2.168
+  }
+ ]
+}

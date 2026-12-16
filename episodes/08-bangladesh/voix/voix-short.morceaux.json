@@ -1,0 +1,97 @@
+{
+ "modele": "s3-pro-free",
+ "sortie": "voix-short.mp3",
+ "avant_s": 0.0,
+ "apres_s": 1.5,
+ "duree_s": 58.703,
+ "morceaux": [
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Huit cent cinquante millions de dollars… sauvés par un nom de rue.",
+   "texte_envoye": "Huit cent cinquante millions de dollars… sauvés par un nom de rue.",
+   "silence_apres": 0.35,
+   "id": 1,
+   "cache": "e620f8623e1bc4f78b5a.mp3",
+   "debut_s": 0.0,
+   "duree_s": 4.728
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Février 2016. Depuis les ordinateurs de la banque centrale du Bangladesh, trente-cinq faux ordres de virement partent vers la Fed de New York. Près d'un milliard de dollars.",
+   "texte_envoye": "Février 2016. Depuis les ordinateurs de la banque centrale du Bangladesh, trente-cinq faux ordres de virement partent vers la Fed de New York. Près d'un milliard de dollars.",
+   "silence_apres": 0.35,
+   "id": 2,
+   "cache": "39b010b79f6786ac5ee9.mp3",
+   "debut_s": 5.078,
+   "duree_s": 11.128
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "On a raconté qu'une faute de frappe avait tout arrêté. C'est faux, en partie. La faute, un mot mal écrit dans le nom d'une fondation, n'a bloqué qu'un virement : vingt millions.",
+   "texte_envoye": "On a raconté qu'une faute de frappe avait tout arrêté. C'est faux, en partie. La faute, un mot mal écrit dans le nom d'une fondation, n'a bloqué qu'un virement : vingt millions.",
+   "silence_apres": 0.35,
+   "id": 3,
+   "cache": "cae2697b4de92dce8a17.mp3",
+   "debut_s": 16.556,
+   "duree_s": 11.102
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Les huit cent cinquante millions, eux, sont bloqués à cause d'un mot. L'agence philippine qui devait recevoir l'argent se trouve sur Jupiter Street. Et « Jupiter », c'est aussi le nom d'un pétrolier visé par les sanctions américaines contre l'Iran.",
+   "texte_envoye": "Les huit cent cinquante millions, eux, sont bloqués à cause d'un mot. L'agence philippine qui devait recevoir l'argent se trouve sur Jupiter Strite. Et « Jupiter », c'est aussi le nom d'un pétrolier visé par les sanctions américaines contre l'Iran.",
+   "silence_apres": 0.35,
+   "id": 4,
+   "cache": "f1b47d63ebcf4ba401fc.mp3",
+   "debut_s": 28.008,
+   "duree_s": 15.125
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Les alarmes sonnent. Trente ordres sont retenus.",
+   "texte_envoye": "Les alarmes sonnent. Trente ordres sont retenus.",
+   "silence_apres": 0.35,
+   "id": 5,
+   "cache": "f9580b5c9263eaa1fe5b.mp3",
+   "debut_s": 43.483,
+   "duree_s": 3.344
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Mais cinq passent. Quatre-vingt-un millions de dollars filent vers Manille.",
+   "texte_envoye": "Mais cinq passent. Quatre-vingt-un millions de dollars filent vers Manille.",
+   "silence_apres": 0.35,
+   "id": 6,
+   "cache": "edc9524f30a7169a20c3.mp3",
+   "debut_s": 47.177,
+   "duree_s": 4.911
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Et à Dacca, c'est le week-end.",
+   "texte_envoye": "Et à Dacca, c'est le week-end.",
+   "silence_apres": 0.35,
+   "id": 7,
+   "cache": "f43a5b384b88f6d73071.mp3",
+   "debut_s": 52.438,
+   "duree_s": 2.325
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Le dossier complet est sur la chaîne.",
+   "texte_envoye": "Le dossier complet est sur la chaîne.",
+   "silence_apres": 0.0,
+   "id": 8,
+   "cache": "9e388f37ed1d6e5fa9dc.mp3",
+   "debut_s": 55.113,
+   "duree_s": 2.09
+  }
+ ]
+}

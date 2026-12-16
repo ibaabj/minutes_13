@@ -1,0 +1,86 @@
+{
+ "modele": "s3-pro-free",
+ "sortie": "voix-short.mp3",
+ "avant_s": 0.0,
+ "apres_s": 1.5,
+ "duree_s": 59.711,
+ "morceaux": [
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Comment vendre la tour Eiffel… alors qu'elle ne t'appartient pas ?",
+   "texte_envoye": "Comment vendre la tour Eiffel… alors qu'elle ne t'appartient pas ?",
+   "silence_apres": 0.35,
+   "id": 1,
+   "cache": "fa61c4243acc17a73046.mp3",
+   "debut_s": 0.0,
+   "duree_s": 3.892
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Paris, 1925. Selon la légende, un homme élégant se présente comme un haut fonctionnaire du ministère des Postes. Il réunit des ferrailleurs dans un palace. Et il leur confie un secret d'État : la tour Eiffel va être démontée. Et vendue comme ferraille.",
+   "texte_envoye": "Paris, 1925. Selon la légende, un homme élégant se présente comme un haut fonctionnaire du ministère des Postes. Il réunit des ferrailleurs dans un palace. Et il leur confie un secret d'État : la tour Eiffel va être démontée. Et vendue comme ferraille.",
+   "silence_apres": 0.35,
+   "id": 2,
+   "cache": "95bf139dc741e433170c.mp3",
+   "debut_s": 4.242,
+   "duree_s": 17.45
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "L'un d'eux paie. Il verse même un pot-de-vin en plus. L'escroc disparaît. Et la victime, honteuse, ne porte jamais plainte.",
+   "texte_envoye": "L'un d'eux paie. Il verse même un pot-de-vin en plus. L'escroc disparaît. Et la victime, honteuse, ne porte jamais plainte.",
+   "silence_apres": 0.35,
+   "id": 3,
+   "cache": "3d1fe8ec1af5baeb0b12.mp3",
+   "debut_s": 22.042,
+   "duree_s": 8.673
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Cet homme, c'est Victor Lustig. Le « comte ». Un vrai escroc, arrêté des dizaines de fois.",
+   "texte_envoye": "Cet homme, c'est Victor Lustig. Le « comte ». Un vrai escroc, arrêté des dizaines de fois.",
+   "silence_apres": 0.35,
+   "id": 4,
+   "cache": "1fe46ace0ffaf121534d.mp3",
+   "debut_s": 31.065,
+   "duree_s": 6.766
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Mais voilà le problème. Dans la presse américaine de l'époque, sur Lustig, on trouve tout : ses arrestations, son évasion, sa condamnation. Et la tour Eiffel… pas une ligne.",
+   "texte_envoye": "Mais voilà le problème. Dans la presse américaine de l'époque, sur Lustig, on trouve tout : ses arrestations, son évasion, sa condamnation. Et la tour Eiffel… pas une ligne.",
+   "silence_apres": 0.35,
+   "id": 5,
+   "cache": "92de8c85bd5d34a084aa.mp3",
+   "debut_s": 38.18,
+   "duree_s": 11.729
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Alors, a-t-il vraiment vendu la tour Eiffel ? Ou est-ce sa plus belle légende ?",
+   "texte_envoye": "Alors, a-t-il vraiment vendu la tour Eiffel ? Ou est-ce sa plus belle légende ?",
+   "silence_apres": 0.35,
+   "id": 6,
+   "cache": "975aefbe2f1424baa2dd.mp3",
+   "debut_s": 50.259,
+   "duree_s": 5.381
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Le dossier complet est sur la chaîne.",
+   "texte_envoye": "Le dossier complet est sur la chaîne.",
+   "silence_apres": 0.0,
+   "id": 7,
+   "cache": "9e388f37ed1d6e5fa9dc.mp3",
+   "debut_s": 55.991,
+   "duree_s": 2.22
+  }
+ ]
+}

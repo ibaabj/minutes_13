@@ -1,0 +1,97 @@
+{
+ "modele": "s3-pro-free",
+ "sortie": "voix-short.mp3",
+ "avant_s": 0.0,
+ "apres_s": 1.5,
+ "duree_s": 60.819,
+ "morceaux": [
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Ils ont soudé la porte de la banque… de l'intérieur.",
+   "texte_envoye": "Ils ont soudé la porte de la banque… de l'intérieur.",
+   "silence_apres": 0.35,
+   "id": 1,
+   "cache": "edb6e9ef822682b508a4.mp3",
+   "debut_s": 0.0,
+   "duree_s": 3.657
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Nice, juillet 1976. Le week-end qui suit le 14 juillet. Sous la ville, une équipe passe par les égouts et creuse un tunnel jusqu'à la salle des coffres de la Société générale.",
+   "texte_envoye": "Nice, juillet 1976. Le week-end qui suit le 14 juillet. Sous la ville, une équipe passe par les égouts et creuse un tunnel jusqu'à la salle des coffres de la Société générale.",
+   "silence_apres": 0.35,
+   "id": 2,
+   "cache": "55719e96884733600eaa.mp3",
+   "debut_s": 4.007,
+   "duree_s": 13.035
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Lundi matin, la porte blindée refuse de s'ouvrir. La banque doit percer une cloison pour entrer chez elle.",
+   "texte_envoye": "Lundi matin, la porte blindée refuse de s'ouvrir. La banque doit percer une cloison pour entrer chez elle.",
+   "silence_apres": 0.35,
+   "id": 3,
+   "cache": "1df7c1e9f1cf124b58b2.mp3",
+   "debut_s": 17.392,
+   "duree_s": 6.818
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "À l'intérieur : trois cent dix-sept coffres ouverts. Du pain. Des bouteilles de vin vides. Et une phrase sur le mur : « Ni armes, ni violence et sans haine ».",
+   "texte_envoye": "À l'intérieur : trois cent dix-sept coffres ouverts. Du pain. Des bouteilles de vin vides. Et une phrase sur le mur : « Ni armes, ni violence et sans haine ».",
+   "silence_apres": 0.35,
+   "id": 4,
+   "cache": "8ac119c57731900a24ea.mp3",
+   "debut_s": 24.56,
+   "duree_s": 11.598
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "L'organisateur s'appelle Albert Spaggiari. Photographe. Ancien parachutiste. Arrêté en octobre, il finit par avouer.",
+   "texte_envoye": "L'organisateur s'appelle Albert Spadjari. Photographe. Ancien parachutiste. Arrêté en octobre, il finit par avouer.",
+   "silence_apres": 0.35,
+   "id": 5,
+   "cache": "79ff760c8147c5fe928e.mp3",
+   "debut_s": 36.509,
+   "duree_s": 8.307
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Mais le 10 mars 1977, dans le bureau du juge d'instruction, il se lève. Il s'approche du juge. Il fait demi-tour…",
+   "texte_envoye": "Mais le 10 mars 1977, dans le bureau du juge d'instruction, il se lève. Il s'approche du juge. Il fait demi-tour…",
+   "silence_apres": 0.35,
+   "id": 6,
+   "cache": "19a802071c2c126e3cfc.mp3",
+   "debut_s": 45.166,
+   "duree_s": 9.43
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Et il marche vers la fenêtre.",
+   "texte_envoye": "Et il marche vers la fenêtre.",
+   "silence_apres": 0.35,
+   "id": 7,
+   "cache": "47281d7e6acce467b3d6.mp3",
+   "debut_s": 54.946,
+   "duree_s": 1.907
+  },
+  {
+   "partie": 1,
+   "titre_partie": null,
+   "texte_script": "Le dossier complet est sur la chaîne.",
+   "texte_envoye": "Le dossier complet est sur la chaîne.",
+   "silence_apres": 0.0,
+   "id": 8,
+   "cache": "9e388f37ed1d6e5fa9dc.mp3",
+   "debut_s": 57.203,
+   "duree_s": 2.116
+  }
+ ]
+}

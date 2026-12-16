@@ -1,0 +1,8 @@
+{
+ "release": "voix-r1",
+ "empreinte": "3f39a34385fe672ed28b06c31248dce33eef4e462e81bfa88409a176bfcb8c69",
+ "fichiers": {
+  "voix.mp3": "07-cooper-voix.mp3",
+  "voix-short.mp3": "07-cooper-voix-short.mp3"
+ }
+}

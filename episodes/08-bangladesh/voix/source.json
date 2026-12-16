@@ -1,0 +1,8 @@
+{
+ "release": "voix-r1",
+ "empreinte": "fc49441a2ebd0dfc06fa2c0bbd1312413e5cf359fbf68e94f8f6a2bf6ad2e546",
+ "fichiers": {
+  "voix.mp3": "08-bangladesh-voix.mp3",
+  "voix-short.mp3": "08-bangladesh-voix-short.mp3"
+ }
+}
