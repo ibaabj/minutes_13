@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: write
+  actions: read          # voix reprises des artefacts d'un run précédent (outils/voix_publiee.py)
 
 concurrency:
   group: voix
@@ -119,7 +120,7 @@ jobs:
         if: always()
         with:
           name: voix-${{ matrix.ep }}
-          retention-days: 30
+          retention-days: 90     # copie de référence des voix (la pré-version peut être refusée au jeton)
           path: |
             ${{ env.EP }}/voix/*.mp3
             ${{ env.EP }}/voix/test/
@@ -165,4 +166,5 @@ jobs:
           # pré-version après le commit : le jeton ne peut pas étiqueter un commit qui modifie .github/workflows
           gh release create "voix-r${{ github.run_number }}" sortie/* --prerelease --target "$(python3 outils/cible_release.py)" \
             --title "Voix off — passage ${{ github.run_number }}" \
-            --notes "Voix Fish Audio et réécoute automatique."
+            --notes "Voix Fish Audio et réécoute automatique." \
+            || echo "::warning::Pré-version refusée au jeton d'Actions : les voix restent dans les artefacts de ce run (90 jours), notés dans voix/source.json"

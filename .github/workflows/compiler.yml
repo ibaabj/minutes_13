@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: write
+  actions: read          # voix reprises des artefacts d'un run précédent (outils/voix_publiee.py)
 
 concurrency:
   group: compilation
@@ -189,6 +190,19 @@ jobs:
       - run: python outils/sons.py sfx
       - name: Assemblage, mixage, Short, miniature, images de contrôle
         run: python outils/assembler.py $EP --rendus rendus/${{ matrix.ep }}
+      - name: Livrables en artefact (copie sûre, 90 jours)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: livrables-${{ matrix.ep }}
+          retention-days: 90
+          path: |
+            ${{ env.EP }}/export/minutes13-*.mp4
+            ${{ env.EP }}/export/miniature-base.png
+            ${{ env.EP }}/export/youtube.md
+            ${{ env.EP }}/export/NOTES.md
+            ${{ env.EP }}/export/relecture*.md
+            ${{ env.EP }}/export/controle/
       - name: Pré-version GitHub (téléchargement privé)
         if: always()
         run: |
@@ -199,4 +213,5 @@ jobs:
           F=$(ls minutes13-*.mp4 miniature-base.png youtube.md NOTES.md relecture*.md controle.zip 2>/dev/null)
           gh release create "$TAG" $F --prerelease --target "${{ github.sha }}" \
             --title "Épisode $N — compilation ${{ github.run_number }}" \
-            --notes "Compilation automatique de ${{ matrix.ep }}. À vérifier avant toute publication (validation 3)."
+            --notes "Compilation automatique de ${{ matrix.ep }}. À vérifier avant toute publication (validation 3)." \
+            || echo "::warning::Pré-version refusée au jeton d'Actions : livrables dans l'artefact livrables-${{ matrix.ep }}"
