@@ -9,6 +9,11 @@ on:
   push:
     paths: ['episodes/*/medias/demande.json']
   workflow_dispatch:
+    inputs:
+      prendre_seulement:
+        description: "1 = télécharger seulement les médias choisis (« prendre »), sans nouvelle recherche"
+        required: false
+        default: '0'
 
 permissions:
   contents: write
@@ -25,6 +30,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: liste
+        env:
+          MEDIAS_PRENDRE_SEULEMENT: ${{ github.event.inputs.prendre_seulement }}
         run: |
           python3 - <<'EOF'
           import json, os
@@ -37,7 +44,8 @@ jobs:
               faits = set(fait.get('prendre', [])) | set(fait.get('refuses', []))
               reste = [p for p in dem.get('prendre', []) if p['nom'] not in faits]
               cles = {f"{r['q']}|{r.get('sources', 'commons,openverse,loc')}|{r.get('type', 'image')}" for r in dem.get('chercher', [])}
-              reste += list(cles - set(fait.get('chercher', [])))
+              if os.environ.get('MEDIAS_PRENDRE_SEULEMENT') != '1':
+                  reste += list(cles - set(fait.get('chercher', [])))
               if reste or dem.get('planches_version', 0) > fait.get('planches_version', 0):
                   ok.append(ep.name)
           print('Épisodes à traiter :', ok)
@@ -52,7 +60,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      max-parallel: 6
+      max-parallel: 2      # Wikimedia limite le débit par plage d'adresses : 6 jobs simultanés déclenchaient des HTTP 429 en rafale
       matrix:
         ep: ${{ fromJson(needs.preparer.outputs.episodes) }}
     steps:
@@ -70,6 +78,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           EUROPEANA_API_KEY: ${{ secrets.EUROPEANA_API_KEY }}
           NARA_API_KEY: ${{ secrets.NARA_API_KEY }}
+          MEDIAS_PRENDRE_SEULEMENT: ${{ github.event.inputs.prendre_seulement }}
         run: python outils/medias_demande.py episodes/${{ matrix.ep }}
       - name: Commit des médias
         if: always()

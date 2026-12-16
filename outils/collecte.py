@@ -54,7 +54,7 @@ def get(url, params=None, essais=3, brut=False, headers=None):
                 return data if brut else json.loads(data)
         except urllib.error.HTTPError as e:
             if e.code in (429, 503) and n < essais:
-                attente = int(e.headers.get('Retry-After') or 0) or 6 * 3 ** n
+                attente = max(int(e.headers.get('Retry-After') or 0), 6 * 2 ** n)
                 if attente > 120:   # attente démesurée (ex. 600 s sur les vignettes) : abandonner ce fichier, pas tout le travail
                     raise
                 print(f'  … {urllib.parse.urlparse(url).netloc} limite le débit (HTTP {e.code}), attente {attente} s', file=sys.stderr)
@@ -390,7 +390,7 @@ def prendre(ep, ident, nom):
         ext = '.jpg'
     dossier = ep / 'medias' / ('videos' if typ == 'video' else 'images') / 'originaux'; dossier.mkdir(parents=True, exist_ok=True)
     dest = dossier / f'{nom}{ext}'
-    dest.write_bytes(get(url, brut=True, headers={'Accept': '*/*'}))
+    dest.write_bytes(get(url, brut=True, headers={'Accept': '*/*'}, essais=6))   # téléchargement choisi : patience
     rel = dest.relative_to(ep / 'medias').as_posix()
     ecrire_credit(ep, {'fichier': rel, 'titre': c['titre'], 'auteur': c['auteur'], 'url_source': c['url_source'],
                        'licence': c['licence'], 'url_licence': c['url_licence'], 'modifications': modif})

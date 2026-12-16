@@ -15,7 +15,7 @@ Fait ce qui n'a pas encore été fait (suivi dans medias/demande-fait.json) :
     une recherche refusée (limite de débit) n'est pas marquée faite : elle sera retentée au prochain passage ;
   - chaque prise -> original + crédit (collecte.py), puis version traitée (traitement.py).
 """
-import json, re, subprocess, sys, time, unicodedata, io
+import os, json, re, subprocess, sys, time, unicodedata, io
 from pathlib import Path
 
 OUTILS = Path(__file__).resolve().parent
@@ -98,6 +98,7 @@ def main():
     for r in dem.get('prendre', []):
         if r['nom'] in fait['prendre'] or r['nom'] in fait.get('refuses', []):
             continue
+        time.sleep(4)   # Wikimedia limite le débit des vignettes : un téléchargement toutes les quelques secondes
         print(f"\n=== prendre {r['id']} -> {r['nom']} ({r.get('traitement', 'photo')})")
         try:
             collecte.prendre(ep, r['id'], r['nom'])
@@ -119,7 +120,10 @@ def main():
             else:
                 echecs_total += 1; print(f'  ⚠ échec : {e}')
         fait_f.write_text(json.dumps(fait, ensure_ascii=False, indent=1))
-    for r in dem.get('chercher', []):
+    seul = os.environ.get('MEDIAS_PRENDRE_SEULEMENT', '') in ('1', 'oui', 'true')
+    if seul:
+        print('Mode « prendre seulement » : aucune nouvelle recherche.')
+    for r in ([] if seul else dem.get('chercher', [])):
         cle = f"{r['q']}|{r.get('sources', 'commons,openverse,loc')}|{r.get('type', 'image')}"
         if cle in fait['chercher']:
             continue
