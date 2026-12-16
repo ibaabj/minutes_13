@@ -13,3 +13,6 @@
 - [ ] I. Rendu
 - [ ] J. Publication
 - [ ] VALIDATION 3
+
+## Voix — 16/12/2026
+- Fish Audio sautait deux fois de suite « Il est nigérian. » (morceau 9). Phrase reformulée sans changer le fait (F01) : « Ce Nigérian est né le 11 octobre 1982. » Seul ce morceau est régénéré.

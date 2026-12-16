@@ -1,7 +1,7 @@
 {
  "fps": 30,
- "total": 27925,
- "duree_s": 930.829,
+ "total": 27901,
+ "duree_s": 930.049,
  "source": "estimation",
  "taille": "1920x1080",
  "scenes": [
@@ -27,7 +27,7 @@
    "nom": "ch2",
    "fichier": "scenes/ch2.html",
    "de": 2318,
-   "a": 5609,
+   "a": 5586,
    "chapitre": 2,
    "titre": "Le catalogue",
    "debut_s": 77.27
@@ -35,56 +35,56 @@
   {
    "nom": "ch3",
    "fichier": "scenes/ch3.html",
-   "de": 5609,
-   "a": 11615,
+   "de": 5586,
+   "a": 11592,
    "chapitre": 3,
    "titre": "L'argent des autres",
-   "debut_s": 186.97
+   "debut_s": 186.2
   },
   {
    "nom": "ch4",
    "fichier": "scenes/ch4.html",
-   "de": 11615,
-   "a": 15711,
+   "de": 11592,
+   "a": 15688,
    "chapitre": 4,
    "titre": "Fox Hunt 2",
-   "debut_s": 387.17
+   "debut_s": 386.4
   },
   {
    "nom": "ch5",
    "fichier": "scenes/ch5.html",
-   "de": 15711,
-   "a": 21812,
+   "de": 15688,
+   "a": 21789,
    "chapitre": 5,
    "titre": "Expulsé",
-   "debut_s": 523.7
+   "debut_s": 522.93
   },
   {
    "nom": "ch6",
    "fichier": "scenes/ch6.html",
-   "de": 21812,
-   "a": 25724,
+   "de": 21789,
+   "a": 25700,
    "chapitre": 6,
    "titre": "135 mois",
-   "debut_s": 727.07
+   "debut_s": 726.3
   },
   {
    "nom": "ch7",
    "fichier": "scenes/ch7.html",
-   "de": 25724,
-   "a": 27719,
+   "de": 25700,
+   "a": 27696,
    "chapitre": 7,
    "titre": "Internet n'oublie rien",
-   "debut_s": 857.47
+   "debut_s": 856.67
   },
   {
    "nom": "fin",
    "fichier": "scenes/fin.html",
-   "de": 27719,
-   "a": 27925,
+   "de": 27696,
+   "a": 27901,
    "chapitre": null,
    "titre": null,
-   "debut_s": 923.97
+   "debut_s": 923.2
   }
  ]
 }
