@@ -3,9 +3,22 @@
   "Tokyo Detention House|commons,openverse,loc|image",
   "Beirut Achrafieh|commons,openverse,loc|image",
   "Bombardier Global Express|commons,openverse,loc|image",
-  "Beirut city|commons,archive|video"
+  "Beirut city|commons,archive|video",
+  "Kansai International Airport|commons,openverse,loc|image",
+  "Nissan headquarters Yokohama|commons,openverse,loc|image",
+  "Kansai airport|commons,archive|video",
+  "Tokyo night street|commons,archive|video",
+  "business jet takeoff|commons,archive|video"
  ],
  "prendre": [
-  "grand-hyatt-tokyo-20150429-001"
+  "grand-hyatt-tokyo-20150429-001",
+  "tokyo-detention-house-jan-7-2020-various",
+  "kosuge-prison-circa-1930",
+  "iss023-e-11255-view-of-earth",
+  "road-cases-for-backstage",
+  "flightcase"
+ ],
+ "refuses": [
+  "tokyo-detention-center-1989-air"
  ]
 }
