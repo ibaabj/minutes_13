@@ -1654,5 +1654,23 @@
   "date": "2012-07-07",
   "requete": "New York financial district",
   "type": "video"
+ },
+ "fichier:File:Flight over mid Manhattan New York.webm": {
+  "id": "fichier:File:Flight over mid Manhattan New York.webm",
+  "source": "Wikimedia Commons",
+  "titre": "Flight over mid Manhattan New York",
+  "auteur": "the Dronalist",
+  "credit": "",
+  "url_source": "https://commons.wikimedia.org/wiki/File:Flight_over_mid_Manhattan_New_York.webm",
+  "url_media": "https://upload.wikimedia.org/wikipedia/commons/2/21/Flight_over_mid_Manhattan_New_York.webm",
+  "url_apercu": "",
+  "licence": "CC BY 3.0",
+  "url_licence": "https://creativecommons.org/licenses/by/3.0",
+  "accepte": true,
+  "mime": "video/webm",
+  "type": "video",
+  "taille": "3840x2160",
+  "date": "",
+  "requete": "(repéré à la main)"
  }
 }

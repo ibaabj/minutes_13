@@ -1114,5 +1114,23 @@
   "date": "2026-06-10",
   "requete": "Dubai Marina",
   "type": "video"
+ },
+ "fichier:File:Dubai Part I - Aug 10, 2012.webm": {
+  "id": "fichier:File:Dubai Part I - Aug 10, 2012.webm",
+  "source": "Wikimedia Commons",
+  "titre": "Dubai Part I - Aug 10, 2012",
+  "auteur": "54t4n0d",
+  "credit": "",
+  "url_source": "https://commons.wikimedia.org/wiki/File:Dubai_Part_I_-_Aug_10,_2012.webm",
+  "url_media": "https://upload.wikimedia.org/wikipedia/commons/3/35/Dubai_Part_I_-_Aug_10%2C_2012.webm",
+  "url_apercu": "",
+  "licence": "CC BY 3.0",
+  "url_licence": "https://creativecommons.org/licenses/by/3.0",
+  "accepte": true,
+  "mime": "video/webm",
+  "type": "video",
+  "taille": "1920x1080",
+  "date": "",
+  "requete": "(repéré à la main)"
  }
 }
