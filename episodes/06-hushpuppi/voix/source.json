@@ -1,8 +1,13 @@
 {
- "release": "voix-r1",
+ "release": "voix-r3",
  "empreinte": "ed9084340536666a861135e0f75a835db86b3d84df912abc513cc5c7379a3b81",
  "fichiers": {
   "voix.mp3": "06-hushpuppi-voix.mp3",
   "voix-short.mp3": "06-hushpuppi-voix-short.mp3"
+ },
+ "retouches": {
+  "voix": [
+   9
+  ]
  }
 }

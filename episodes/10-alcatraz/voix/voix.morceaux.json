@@ -3,7 +3,7 @@
  "sortie": "voix.mp3",
  "avant_s": 3.0,
  "apres_s": 3.0,
- "duree_s": 985.478,
+ "duree_s": 985.344,
  "morceaux": [
   {
    "partie": 1,
@@ -35,7 +35,7 @@
    "silence_apres": 0.35,
    "id": 3,
    "cache": "ab9c4f3cd98e040d892b.mp3",
-   "debut_s": 26.218,
+   "debut_s": 26.217,
    "duree_s": 5.042
   },
   {
@@ -101,7 +101,7 @@
    "silence_apres": 0.35,
    "id": 9,
    "cache": "3eb535264bcb7ed7d1ba.mp3",
-   "debut_s": 89.79,
+   "debut_s": 89.789,
    "duree_s": 13.218
   },
   {
@@ -112,7 +112,7 @@
    "silence_apres": 0.35,
    "id": 10,
    "cache": "70964c4258ceed5e4aa6.mp3",
-   "debut_s": 103.358,
+   "debut_s": 103.357,
    "duree_s": 19.905
   },
   {
@@ -123,7 +123,7 @@
    "silence_apres": 0.35,
    "id": 11,
    "cache": "a9c5bc9da27596bbdc43.mp3",
-   "debut_s": 123.613,
+   "debut_s": 123.612,
    "duree_s": 16.718
   },
   {
@@ -134,7 +134,7 @@
    "silence_apres": 0.35,
    "id": 12,
    "cache": "e446a74d5604c4887e95.mp3",
-   "debut_s": 140.681,
+   "debut_s": 140.68,
    "duree_s": 14.341
   },
   {
@@ -145,7 +145,7 @@
    "silence_apres": 0.35,
    "id": 13,
    "cache": "a8cb8f603f20ceb003f9.mp3",
-   "debut_s": 155.372,
+   "debut_s": 155.371,
    "duree_s": 4.206
   },
   {
@@ -156,7 +156,7 @@
    "silence_apres": 0.35,
    "id": 14,
    "cache": "ad144eae67d04793e2c2.mp3",
-   "debut_s": 159.928,
+   "debut_s": 159.927,
    "duree_s": 18.939
   },
   {
@@ -167,7 +167,7 @@
    "silence_apres": 0.35,
    "id": 15,
    "cache": "d36eb18d24e248d6f47f.mp3",
-   "debut_s": 179.217,
+   "debut_s": 179.216,
    "duree_s": 13.793
   },
   {
@@ -178,7 +178,7 @@
    "silence_apres": 0.35,
    "id": 16,
    "cache": "9d135135452a564366e7.mp3",
-   "debut_s": 193.36,
+   "debut_s": 193.359,
    "duree_s": 9.848
   },
   {
@@ -189,7 +189,7 @@
    "silence_apres": 0.35,
    "id": 17,
    "cache": "36b5f7f59e17721ed360.mp3",
-   "debut_s": 203.558,
+   "debut_s": 203.557,
    "duree_s": 4.362
   },
   {
@@ -200,7 +200,7 @@
    "silence_apres": 0.8,
    "id": 18,
    "cache": "79ca6fe619259485f5d1.mp3",
-   "debut_s": 208.27,
+   "debut_s": 208.269,
    "duree_s": 1.071
   },
   {
@@ -211,7 +211,7 @@
    "silence_apres": 0.35,
    "id": 19,
    "cache": "7d88b4c4c120b6acc25b.mp3",
-   "debut_s": 210.141,
+   "debut_s": 210.14,
    "duree_s": 1.332
   },
   {
@@ -222,7 +222,7 @@
    "silence_apres": 0.35,
    "id": 20,
    "cache": "278d101d2316bc689ed3.mp3",
-   "debut_s": 211.823,
+   "debut_s": 211.822,
    "duree_s": 32.731
   },
   {
@@ -233,7 +233,7 @@
    "silence_apres": 0.35,
    "id": 21,
    "cache": "4668b345c3f5f13d3cff.mp3",
-   "debut_s": 244.905,
+   "debut_s": 244.903,
    "duree_s": 25.678
   },
   {
@@ -244,7 +244,7 @@
    "silence_apres": 0.35,
    "id": 22,
    "cache": "31e24ce42b352e1cae34.mp3",
-   "debut_s": 270.933,
+   "debut_s": 270.931,
    "duree_s": 5.146
   },
   {
@@ -255,7 +255,7 @@
    "silence_apres": 0.35,
    "id": 23,
    "cache": "47b3280511ae13b75bee.mp3",
-   "debut_s": 276.429,
+   "debut_s": 276.427,
    "duree_s": 9.874
   },
   {
@@ -266,7 +266,7 @@
    "silence_apres": 0.35,
    "id": 24,
    "cache": "e30668c2440359afcb51.mp3",
-   "debut_s": 286.654,
+   "debut_s": 286.651,
    "duree_s": 19.879
   },
   {
@@ -277,7 +277,7 @@
    "silence_apres": 0.35,
    "id": 25,
    "cache": "1824736273334db67a45.mp3",
-   "debut_s": 306.883,
+   "debut_s": 306.88,
    "duree_s": 4.624
   },
   {
@@ -288,7 +288,7 @@
    "silence_apres": 0.35,
    "id": 26,
    "cache": "ed73670e75f8ff80246f.mp3",
-   "debut_s": 311.857,
+   "debut_s": 311.854,
    "duree_s": 23.484
   },
   {
@@ -299,7 +299,7 @@
    "silence_apres": 0.35,
    "id": 27,
    "cache": "bc8c27a95992428125c5.mp3",
-   "debut_s": 335.691,
+   "debut_s": 335.688,
    "duree_s": 5.198
   },
   {
@@ -310,7 +310,7 @@
    "silence_apres": 0.35,
    "id": 28,
    "cache": "ce9ef1acf1c7af73b386.mp3",
-   "debut_s": 341.239,
+   "debut_s": 341.236,
    "duree_s": 10.162
   },
   {
@@ -321,7 +321,7 @@
    "silence_apres": 0.35,
    "id": 29,
    "cache": "cf3554ef827da6c68426.mp3",
-   "debut_s": 351.751,
+   "debut_s": 351.748,
    "duree_s": 2.691
   },
   {
@@ -332,7 +332,7 @@
    "silence_apres": 0.35,
    "id": 30,
    "cache": "adb9abda78ac24b2c1d4.mp3",
-   "debut_s": 354.791,
+   "debut_s": 354.789,
    "duree_s": 20.558
   },
   {
@@ -343,7 +343,7 @@
    "silence_apres": 0.35,
    "id": 31,
    "cache": "886e2d64ff24076bcc5a.mp3",
-   "debut_s": 375.7,
+   "debut_s": 375.697,
    "duree_s": 21.029
   },
   {
@@ -354,7 +354,7 @@
    "silence_apres": 0.8,
    "id": 32,
    "cache": "f0425492710658f3a90e.mp3",
-   "debut_s": 397.078,
+   "debut_s": 397.076,
    "duree_s": 10.945
   },
   {
@@ -365,7 +365,7 @@
    "silence_apres": 0.35,
    "id": 33,
    "cache": "9347ff9301fa097f233e.mp3",
-   "debut_s": 408.823,
+   "debut_s": 408.821,
    "duree_s": 8.49
   },
   {
@@ -376,7 +376,7 @@
    "silence_apres": 0.35,
    "id": 34,
    "cache": "c3aaabaeec1eafe828a0.mp3",
-   "debut_s": 417.663,
+   "debut_s": 417.661,
    "duree_s": 7.758
   },
   {
@@ -387,7 +387,7 @@
    "silence_apres": 0.35,
    "id": 35,
    "cache": "0cb2ceb4b3f603e562b9.mp3",
-   "debut_s": 425.772,
+   "debut_s": 425.769,
    "duree_s": 17.319
   },
   {
@@ -398,7 +398,7 @@
    "silence_apres": 0.35,
    "id": 36,
    "cache": "e646b4df729cfac2438c.mp3",
-   "debut_s": 443.441,
+   "debut_s": 443.438,
    "duree_s": 1.332
   },
   {
@@ -409,7 +409,7 @@
    "silence_apres": 0.35,
    "id": 37,
    "cache": "5f4ed16c8f90da4f28f5.mp3",
-   "debut_s": 445.123,
+   "debut_s": 445.12,
    "duree_s": 8.255
   },
   {
@@ -420,7 +420,7 @@
    "silence_apres": 0.35,
    "id": 38,
    "cache": "d30cb2070c2e8ba36e2a.mp3",
-   "debut_s": 453.728,
+   "debut_s": 453.725,
    "duree_s": 7.001
   },
   {
@@ -431,7 +431,7 @@
    "silence_apres": 0.35,
    "id": 39,
    "cache": "02032b6a3f5d49965429.mp3",
-   "debut_s": 461.079,
+   "debut_s": 461.076,
    "duree_s": 28.656
   },
   {
@@ -442,7 +442,7 @@
    "silence_apres": 0.35,
    "id": 40,
    "cache": "ba39fca0a87976e64cf5.mp3",
-   "debut_s": 490.085,
+   "debut_s": 490.082,
    "duree_s": 14.106
   },
   {
@@ -453,7 +453,7 @@
    "silence_apres": 0.8,
    "id": 41,
    "cache": "209a12b5617b54b5b8ad.mp3",
-   "debut_s": 504.541,
+   "debut_s": 504.538,
    "duree_s": 3.709
   },
   {
@@ -464,7 +464,7 @@
    "silence_apres": 0.35,
    "id": 42,
    "cache": "cf15df00a68459b7c81d.mp3",
-   "debut_s": 509.05,
+   "debut_s": 509.047,
    "duree_s": 6.4
   },
   {
@@ -475,7 +475,7 @@
    "silence_apres": 0.35,
    "id": 43,
    "cache": "111d247e144a69a9aeb2.mp3",
-   "debut_s": 515.8,
+   "debut_s": 515.797,
    "duree_s": 9.874
   },
   {
@@ -486,7 +486,7 @@
    "silence_apres": 0.35,
    "id": 44,
    "cache": "618583c01d85cdd97f73.mp3",
-   "debut_s": 526.025,
+   "debut_s": 526.021,
    "duree_s": 17.371
   },
   {
@@ -497,7 +497,7 @@
    "silence_apres": 0.35,
    "id": 45,
    "cache": "e70ec9577cab6b0afafd.mp3",
-   "debut_s": 543.746,
+   "debut_s": 543.742,
    "duree_s": 10.475
   },
   {
@@ -508,7 +508,7 @@
    "silence_apres": 0.35,
    "id": 46,
    "cache": "0f2a32acefc5e48fec60.mp3",
-   "debut_s": 554.571,
+   "debut_s": 554.567,
    "duree_s": 13.192
   },
   {
@@ -519,7 +519,7 @@
    "silence_apres": 0.35,
    "id": 47,
    "cache": "d4a8cca89a12a1efc129.mp3",
-   "debut_s": 568.113,
+   "debut_s": 568.109,
    "duree_s": 15.543
   },
   {
@@ -530,7 +530,7 @@
    "silence_apres": 0.35,
    "id": 48,
    "cache": "f652c937e8204188c973.mp3",
-   "debut_s": 584.006,
+   "debut_s": 584.002,
    "duree_s": 15.491
   },
   {
@@ -541,7 +541,7 @@
    "silence_apres": 0.35,
    "id": 49,
    "cache": "903d2ff2dfda5a0532ed.mp3",
-   "debut_s": 599.847,
+   "debut_s": 599.843,
    "duree_s": 5.042
   },
   {
@@ -552,7 +552,7 @@
    "silence_apres": 0.35,
    "id": 50,
    "cache": "d524662e1c3fcd92c37a.mp3",
-   "debut_s": 605.238,
+   "debut_s": 605.235,
    "duree_s": 22.335
   },
   {
@@ -563,7 +563,7 @@
    "silence_apres": 0.35,
    "id": 51,
    "cache": "7f80042bb932ae3d3ea0.mp3",
-   "debut_s": 627.923,
+   "debut_s": 627.92,
    "duree_s": 24.242
   },
   {
@@ -574,7 +574,7 @@
    "silence_apres": 0.35,
    "id": 52,
    "cache": "87f5d4ee843d1921b965.mp3",
-   "debut_s": 652.514,
+   "debut_s": 652.512,
    "duree_s": 8.803
   },
   {
@@ -585,7 +585,7 @@
    "silence_apres": 0.8,
    "id": 53,
    "cache": "fd6262718808c23a522e.mp3",
-   "debut_s": 661.668,
+   "debut_s": 661.665,
    "duree_s": 3.344
   },
   {
@@ -596,7 +596,7 @@
    "silence_apres": 0.35,
    "id": 54,
    "cache": "3a0172d1db52820eb43e.mp3",
-   "debut_s": 665.811,
+   "debut_s": 665.809,
    "duree_s": 7.131
   },
   {
@@ -607,7 +607,7 @@
    "silence_apres": 0.35,
    "id": 55,
    "cache": "9d135940a11c3d4cb70e.mp3",
-   "debut_s": 673.293,
+   "debut_s": 673.29,
    "duree_s": 6.766
   },
   {
@@ -618,7 +618,7 @@
    "silence_apres": 0.35,
    "id": 56,
    "cache": "bab8749e996a79772c47.mp3",
-   "debut_s": 680.409,
+   "debut_s": 680.406,
    "duree_s": 31.373
   },
   {
@@ -629,7 +629,7 @@
    "silence_apres": 0.35,
    "id": 57,
    "cache": "7f5e6069cccc2e0d33b8.mp3",
-   "debut_s": 712.132,
+   "debut_s": 712.129,
    "duree_s": 24.66
   },
   {
@@ -640,7 +640,7 @@
    "silence_apres": 0.35,
    "id": 58,
    "cache": "ebeaa924e8ce301ab369.mp3",
-   "debut_s": 737.141,
+   "debut_s": 737.139,
    "duree_s": 12.774
   },
   {
@@ -651,7 +651,7 @@
    "silence_apres": 0.35,
    "id": 59,
    "cache": "4e7d1c53d06bbf900825.mp3",
-   "debut_s": 750.265,
+   "debut_s": 750.263,
    "duree_s": 3.056
   },
   {
@@ -662,7 +662,7 @@
    "silence_apres": 0.35,
    "id": 60,
    "cache": "73f1d6545a2c7e148c69.mp3",
-   "debut_s": 753.671,
+   "debut_s": 753.669,
    "duree_s": 12.382
   },
   {
@@ -673,7 +673,7 @@
    "silence_apres": 0.35,
    "id": 61,
    "cache": "77f15f2a29c64f4e4ee5.mp3",
-   "debut_s": 766.403,
+   "debut_s": 766.401,
    "duree_s": 17.136
   },
   {
@@ -684,7 +684,7 @@
    "silence_apres": 0.35,
    "id": 62,
    "cache": "f084c58828b6065eb1ae.mp3",
-   "debut_s": 783.89,
+   "debut_s": 783.887,
    "duree_s": 5.669
   },
   {
@@ -695,7 +695,7 @@
    "silence_apres": 0.35,
    "id": 63,
    "cache": "0998528c62b546d11c15.mp3",
-   "debut_s": 789.908,
+   "debut_s": 789.906,
    "duree_s": 11.598
   },
   {
@@ -706,7 +706,7 @@
    "silence_apres": 0.35,
    "id": 64,
    "cache": "fb8b8b2b13d673c8cd29.mp3",
-   "debut_s": 801.857,
+   "debut_s": 801.854,
    "duree_s": 17.502
   },
   {
@@ -717,7 +717,7 @@
    "silence_apres": 0.35,
    "id": 65,
    "cache": "73c59cce802427d653cf.mp3",
-   "debut_s": 819.709,
+   "debut_s": 819.706,
    "duree_s": 6.635
   },
   {
@@ -728,7 +728,7 @@
    "silence_apres": 0.35,
    "id": 66,
    "cache": "b3ad87691ef4d7b3d91e.mp3",
-   "debut_s": 826.694,
+   "debut_s": 826.691,
    "duree_s": 18.808
   },
   {
@@ -739,7 +739,7 @@
    "silence_apres": 0.8,
    "id": 67,
    "cache": "f31db7be88f3a042f906.mp3",
-   "debut_s": 845.852,
+   "debut_s": 845.849,
    "duree_s": 14.446
   },
   {
@@ -750,7 +750,7 @@
    "silence_apres": 0.35,
    "id": 68,
    "cache": "c501b8d5e9846ee56a05.mp3",
-   "debut_s": 861.098,
+   "debut_s": 861.095,
    "duree_s": 11.18
   },
   {
@@ -761,7 +761,7 @@
    "silence_apres": 0.35,
    "id": 69,
    "cache": "98b6e6aab6525e01e526.mp3",
-   "debut_s": 872.628,
+   "debut_s": 872.625,
    "duree_s": 1.672
   },
   {
@@ -772,7 +772,7 @@
    "silence_apres": 0.35,
    "id": 70,
    "cache": "fa849d59e52bcb741f70.mp3",
-   "debut_s": 874.65,
+   "debut_s": 874.647,
    "duree_s": 21.551
   },
   {
@@ -783,7 +783,7 @@
    "silence_apres": 0.35,
    "id": 71,
    "cache": "1446912fc9a76eb69bb0.mp3",
-   "debut_s": 896.551,
+   "debut_s": 896.548,
    "duree_s": 18.991
   },
   {
@@ -794,7 +794,7 @@
    "silence_apres": 0.35,
    "id": 72,
    "cache": "f52e585abf7a1d17670d.mp3",
-   "debut_s": 915.892,
+   "debut_s": 915.889,
    "duree_s": 10.527
   },
   {
@@ -805,8 +805,8 @@
    "silence_apres": 0.35,
    "id": 73,
    "cache": "265a533221068228cce4.mp3",
-   "debut_s": 926.769,
-   "duree_s": 17.998
+   "debut_s": 926.766,
+   "duree_s": 17.868
   },
   {
    "partie": 7,
@@ -816,7 +816,7 @@
    "silence_apres": 0.35,
    "id": 74,
    "cache": "411898c89353d44482ea.mp3",
-   "debut_s": 945.118,
+   "debut_s": 944.984,
    "duree_s": 12.382
   },
   {
@@ -827,7 +827,7 @@
    "silence_apres": 0.35,
    "id": 75,
    "cache": "0ada021ac7db09b8b42c.mp3",
-   "debut_s": 957.85,
+   "debut_s": 957.716,
    "duree_s": 16.144
   },
   {
@@ -838,7 +838,7 @@
    "silence_apres": 0.35,
    "id": 76,
    "cache": "70b3107fad52bf4a6134.mp3",
-   "debut_s": 974.343,
+   "debut_s": 974.21,
    "duree_s": 3.709
   },
   {
@@ -849,7 +849,7 @@
    "silence_apres": 0.0,
    "id": 77,
    "cache": "6b28b091aa3252cae0fd.mp3",
-   "debut_s": 978.403,
+   "debut_s": 978.269,
    "duree_s": 4.075
   }
  ]
