@@ -90,7 +90,12 @@ def main():
         if len(t) > 70:
             alertes.append(f'titre trop long ({len(t)} car.) : « {t} »')
 
-    resume = pub.get('resume') or (' '.join(parts[0]['texte'])[:600] if parts else '')
+    resume = pub.get('resume') or ''
+    if not resume and parts:
+        for ph in re.split(r'(?<=[.!?…])\s+', ' '.join(parts[0]['texte'])):
+            if len(resume) + len(ph) > 450:
+                break
+            resume = (resume + ' ' + ph).strip()
     chs = chapitres(ep, parts, decalage)
     if chs:
         chs[0] = (0.0, chs[0][1])
@@ -114,18 +119,55 @@ def main():
             if 'FLORA' in l['licence'] and '/traitees/' not in l['fichier']:
                 flora.append(l)
 
-    desc = [resume.strip(), '']
+    from urllib.parse import unquote
+    entete = [resume.strip(), '']
     if chs:
-        desc += ['Chapitres'] + [f'{hms(t)} {n}' for t, n in chs] + ['']
-    desc += ['Sources (vérifiées)'] + [f'- {u}' for u in urls] + ['']
-    if credits:
-        desc += ['Crédits images et vidéos'] + credits.splitlines() + ['']
+        entete += ['Chapitres'] + [f'{hms(t)} {n}' for t, n in chs] + ['']
+    pied = []
     if flora:
-        desc += ['Reconstitutions', f'{len(flora)} plan(s) de cette vidéo sont des reconstitutions générées par IA (FLORA), '
+        pied += ['Reconstitutions', f'{len(flora)} plan(s) de cette vidéo sont des reconstitutions générées par IA (FLORA), '
                  'signalées à l\'écran par la mention « RECONSTITUTION ». Ce ne sont pas des images d\'archive.', '']
-    desc += ['Narration : voix de synthèse. Les personnes non condamnées sont présumées innocentes.',
+    pied += ['Narration : voix de synthèse. Les personnes non condamnées sont présumées innocentes.',
              'Minutes 13 raconte des affaires réelles à partir de sources publiques. Aucune méthode n\'est détaillée.', '', SIGNATURE]
-    description = '\n'.join(desc)
+    renvoi = 'Suite des sources et des crédits : commentaire épinglé.'
+    blocs = [('Sources (vérifiées)', [f'- {re.sub(r"^https?://(www\\.)?", "", unquote(u))}' for u in urls]),
+             ('Crédits images et vidéos', [re.sub(r'<[^>]+>|\u200e', '', unquote(l)) for l in credits.splitlines() if l.strip()])]
+    # Les crédits passent avant les sources dans la description (licences CC BY / BY-SA) ;
+    # ce qui dépasse 5 000 caractères part dans le commentaire épinglé.
+    garde = {t: [] for t, _ in blocs}; reste = {t: [] for t, _ in blocs}
+    def total():
+        corps = []
+        for t, _ in blocs:
+            if garde[t]:
+                corps += [t] + garde[t] + ['']
+        if any(reste.values()):
+            corps += [renvoi, '']
+        return len('\n'.join(entete + corps + pied))
+    for t, lignes in reversed(blocs):
+        for l in lignes:
+            garde[t].append(l)
+            if total() + len(renvoi) + 2 > 4900:
+                garde[t].pop(); reste[t].append(l)
+    corps = []
+    for t, _ in blocs:
+        if garde[t]:
+            corps += [t] + garde[t] + ['']
+    if any(reste.values()):
+        corps += [renvoi, '']
+    description = '\n'.join(entete + corps + pied)
+    commentaire = []
+    for t, _ in blocs:
+        if reste[t]:
+            commentaire += [t + ' (suite)'] + reste[t] + ['']
+    # Commentaire épinglé (10 000 car. au plus) puis, si besoin, des réponses à ce commentaire.
+    morceaux, cur = [], []
+    for l in commentaire:
+        if len('\n'.join(cur + [l])) > 9800:
+            morceaux.append('\n'.join(cur).strip()); cur = []
+        cur.append(l)
+    if '\n'.join(cur).strip():
+        morceaux.append('\n'.join(cur).strip())
+    commentaire = morceaux
     if len(description) > 5000:
         alertes.append(f'description trop longue ({len(description)} car. > 5 000)')
 
@@ -144,6 +186,11 @@ def main():
     out += [f'{i}. {t}  ({len(t)} car.)' for i, t in enumerate(titres, 1)] + ['', '## Description', '', '```', description, '```', '',
              '## Tags', '', tags_txt, f'({len(tags_txt)} car.)', '', '## Hashtags', '', ' '.join(hashtags), '',
              '## Contenu modifié ou synthétique', '', raison, '']
+    bloc = []
+    for i, c in enumerate(commentaire):
+        bloc += [('## Commentaire épinglé (à publier avec la vidéo)' if i == 0 else f'## Réponse {i} au commentaire épinglé'),
+                 '', '```', c, '```', f'({len(c)} car.)', '']
+    out[out.index('## Tags'):out.index('## Tags')] = bloc
     if alertes:
         out += ['## ⚠ À corriger', ''] + [f'- {a}' for a in alertes] + ['']
     (ep / 'export').mkdir(exist_ok=True)
