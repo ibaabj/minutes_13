@@ -1,0 +1,90 @@
+{
+ "fps": 30,
+ "total": 25931,
+ "duree_s": 864.356,
+ "source": "estimation",
+ "taille": "1920x1080",
+ "scenes": [
+  {
+   "nom": "intro",
+   "fichier": "scenes/intro.html",
+   "de": 0,
+   "a": 90,
+   "chapitre": null,
+   "titre": null,
+   "debut_s": 0
+  },
+  {
+   "nom": "ch1",
+   "fichier": "scenes/ch1.html",
+   "de": 90,
+   "a": 2311,
+   "chapitre": 1,
+   "titre": "La porte soudée",
+   "debut_s": 3
+  },
+  {
+   "nom": "ch2",
+   "fichier": "scenes/ch2.html",
+   "de": 2311,
+   "a": 5485,
+   "chapitre": 2,
+   "titre": "Un photographe à Nice",
+   "debut_s": 77.03
+  },
+  {
+   "nom": "ch3",
+   "fichier": "scenes/ch3.html",
+   "de": 5485,
+   "a": 8197,
+   "chapitre": 3,
+   "titre": "Sous la ville",
+   "debut_s": 182.83
+  },
+  {
+   "nom": "ch4",
+   "fichier": "scenes/ch4.html",
+   "de": 8197,
+   "a": 13137,
+   "chapitre": 4,
+   "titre": "Le week-end",
+   "debut_s": 273.23
+  },
+  {
+   "nom": "ch5",
+   "fichier": "scenes/ch5.html",
+   "de": 13137,
+   "a": 18760,
+   "chapitre": 5,
+   "titre": "La fenêtre du juge",
+   "debut_s": 437.9
+  },
+  {
+   "nom": "ch6",
+   "fichier": "scenes/ch6.html",
+   "de": 18760,
+   "a": 23315,
+   "chapitre": 6,
+   "titre": "Jugé sans lui",
+   "debut_s": 625.33
+  },
+  {
+   "nom": "ch7",
+   "fichier": "scenes/ch7.html",
+   "de": 23315,
+   "a": 25725,
+   "chapitre": 7,
+   "titre": "La facture",
+   "debut_s": 777.17
+  },
+  {
+   "nom": "fin",
+   "fichier": "scenes/fin.html",
+   "de": 25725,
+   "a": 25931,
+   "chapitre": null,
+   "titre": null,
+   "debut_s": 857.5
+  }
+ ]
+}

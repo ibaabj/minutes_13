@@ -1,0 +1,366 @@
+{
+ "episode": 5,
+ "titre": "Albert Spaggiari, le casse du siècle à Nice",
+ "rubrique": "Braquages et vols",
+ "_aide": "Chaque plan commence sur le mot « mot » (copié du script). Médias relatifs à medias/. Types : voir motion-studio/gabarits.js. Les chiffres affichés viennent tous du script (donc de faits.md).",
+ "chapitres": [
+  {
+   "titre": "La porte soudée",
+   "note": "19.07.1976",
+   "humeur": "tension",
+   "plans": [
+    {"mot": "Au 8, avenue Jean-Médecin", "type": "photo", "img": "images/traitees/nikaia-medecinn08-200603.jpg", "legende": "Avenue Jean-Médecin", "date": "Nice", "mouvement": "avant"},
+    {"mot": "Les employés descendent vers la", "type": "heure", "heure": "Lundi", "date": "19 juillet 1976", "lieu": "réouverture après le week-end"},
+    {"mot": "Et la porte blindée refuse", "type": "D3", "icone": "cadenas", "legende": "la porte refuse de s'ouvrir"},
+    {"mot": "Elle a été soudée", "type": "mot", "etiquette": "Porte blindée", "texte": "Soudée", "note": "de l'intérieur", "rouge": true},
+    {"mot": "Pour entrer dans sa propre", "type": "D3", "icone": "grille", "legende": "percer une cloison"},
+    {"mot": "Ce qu'on découvre de l'autre", "type": "photo", "img": "images/traitees/tresorraum-deutschland-2.jpg", "legende": "Salle de coffres", "date": "illustration", "mouvement": "avant"},
+    {"mot": "Trois cent dix-sept coffres ouverts", "type": "chiffre", "valeur": 317, "unite": "coffres ouverts", "legende": "lundi 19 juillet 1976"},
+    {"mot": "Du pain. Des bouteilles de", "type": "D4", "titre": "Dans la salle forte", "objets": [
+      {"icone": "casque", "nom": "Matériel", "date": "abandonné"},
+      {"icone": "sac", "nom": "Du pain", "date": "laissé sur place"},
+      {"icone": "bidon", "nom": "Bouteilles de vin", "date": "vides"}]},
+    {"mot": "La légende a retenu", "type": "D5", "source": "La légende", "citation": "Sans armes, ni haine, ni violence", "surligne": "Sans armes"},
+    {"mot": "Mais les sources qui citent", "type": "D5", "source": "L'inscription d'origine, selon les sources", "citation": "Ni armes, ni violence et sans haine", "surligne": "et sans haine"},
+    {"mot": "Même la phrase la plus", "type": "C3", "phrase": "Même la phrase a été retouchée."},
+    {"mot": "Et ce ne sera pas", "type": "D3", "icone": "loupe", "legende": "légende ou réalité ?"},
+    {"mot": "L'homme qui signe ce casse", "type": "C1", "pose": "buste", "nombre": 1, "etiquette": "Albert Spaggiari", "statut": "condamné par contumace en 1979"},
+    {"mot": "La presse parlera du", "type": "mot", "etiquette": "La presse", "texte": "Le casse du siècle"},
+    {"mot": "Le magazine américain Time aussi", "type": "D5", "source": "Magazine Time", "citation": "Bank Heist of the Century", "surligne": "of the Century"},
+    {"mot": "Ici Minutes 13", "type": "mot", "etiquette": "Minutes 13 — dossier n° 05", "texte": "Le casse de Nice", "rouge": true},
+    {"mot": "qui voulait sa légende presque", "type": "D4", "titre": "Ce qu'il voulait", "objets": [
+      {"icone": "document", "nom": "Sa légende"},
+      {"icone": "billets", "nom": "Son butin"}]},
+    {"mot": "Et qui a eu les", "type": "D3", "icone": "chrono", "legende": "pas pour très longtemps"}
+   ]
+  },
+  {
+   "titre": "Un photographe à Nice",
+   "note": "14.12.1932",
+   "humeur": "calme",
+   "plans": [
+    {"mot": "à Laragne-Montéglin, dans les Hautes-Alpes", "type": "D6", "titre": "Hautes-Alpes, Var, Nice", "centre": [6.55, 43.72], "zoom": 26000, "points": [
+      {"lon": 5.8186, "lat": 44.3164, "l": "Laragne-Montéglin", "rouge": true},
+      {"lon": 6.1286, "lat": 43.1204, "l": "Hyères"},
+      {"lon": 7.262, "lat": 43.7102, "l": "Nice"}]},
+    {"mot": "Jeune, il s'engage chez les", "type": "D3", "icone": "parachute", "legende": "parachutiste"},
+    {"mot": "Il part en Indochine", "type": "D6", "titre": "Indochine", "centre": [105.5, 15.5], "zoom": 2600, "pays": ["Vietnam", "Laos", "Cambodia"], "points": [
+      {"lon": 105.8, "lat": 16.2, "l": "Indochine", "rouge": true}]},
+    {"mot": "qu'il connaît sa première condamnation", "type": "heure", "heure": "1954", "date": "Indochine", "lieu": "première condamnation"},
+    {"mot": "Quatre ans selon Le Monde", "type": "chiffre", "valeur": 4, "unite": "ans", "legende": "de travaux forcés selon Le Monde ; cinq selon d'autres sources"},
+    {"mot": "À partir de 1961, il", "type": "frise", "titre": "Albert Spaggiari", "evts": [
+      {"t": "1932", "l": "naissance"},
+      {"t": "1954", "l": "Indochine, travaux forcés"},
+      {"t": "1961", "l": "il rejoint l'OAS"}]},
+    {"mot": "Il est arrêté et emprisonné", "type": "D3", "icone": "menottes", "legende": "arrêté, emprisonné"},
+    {"mot": "un attentat contre le général", "type": "mot", "etiquette": "Son affirmation", "texte": "Attentat contre de Gaulle", "note": "sa version"},
+    {"mot": "Avec Spaggiari, il faudra souvent", "type": "D2", "titre": "Avec Spaggiari", "blocs": [
+      {"t": "Ce qu'il dit", "s": "sa version", "i": "lettre"},
+      {"t": "Ce qu'on prouve", "s": "les sources", "i": "loupe"}]},
+    {"mot": "Dans les années 1970, il", "type": "mot", "etiquette": "Années 1970", "texte": "Rangé", "note": "en apparence"},
+    {"mot": "Il est photographe, à Nice", "type": "photo", "img": "images/traitees/nice-avenue-de-la-gare-1910.jpg", "c2": true, "legende": "Nice", "date": "carte postale, 1910"},
+    {"mot": "L'INA le décrit même comme", "type": "mot", "etiquette": "Selon l'INA", "texte": "Proche du maire", "note": "Jacques Médecin"},
+    {"mot": "Il a restauré une maison", "type": "D6", "titre": "L'arrière-pays niçois", "centre": [7.17, 43.75], "zoom": 60000, "points": [
+      {"lon": 7.0889, "lat": 43.8083, "l": "Bézaudun", "rouge": true},
+      {"lon": 7.262, "lat": 43.7102, "l": "Nice"}]},
+    {"mot": "Ses sympathies d'extrême droite, elles", "type": "mot", "etiquette": "Connu des enquêteurs", "texte": "Extrême droite"},
+    {"mot": "Le Monde résumera l'énigme", "type": "D5", "source": "Le Monde", "citation": "Albert Spaggiari, bandit d'honneur ou banquier de l'extrême droite ?", "surligne": "bandit d'honneur ou banquier"},
+    {"mot": "Et selon Le Monde, avant", "type": "D2", "titre": "Selon Le Monde", "blocs": [
+      {"t": "L'offre", "s": "ses services à la CIA", "i": "lettre"},
+      {"t": "L'alerte", "s": "la France prévenue", "i": "telephone"},
+      {"t": "Le classement", "s": "parmi les mythomanes", "i": "document"}]},
+    {"mot": "Et ils l'ont classé parmi", "type": "C3", "phrase": "La CIA le prenait pour un mythomane."},
+    {"mot": "Retenez bien ce détail", "type": "D3", "icone": "oeil", "legende": "retenez ce détail"},
+    {"mot": "l'un des cambriolages les plus", "type": "photo", "img": "images/traitees/societe-generale-nice.jpg", "legende": "Société générale", "date": "Nice, photo de 2008", "mouvement": "droite"},
+    {"mot": "Nice, été 1976. Le 10", "type": "heure", "heure": "10 juillet", "date": "Nice, été 1976", "lieu": "visite de Valéry Giscard d'Estaing"},
+    {"mot": "Six jours plus tard, sous", "type": "photo", "img": "images/traitees/un-egout-en-banlieue-nord-ouest-de-paris-dans-les-.jpg", "legende": "Sous les rues", "date": "égout (illustration, pas à Nice)", "mouvement": "avant"}
+   ]
+  },
+  {
+   "titre": "Sous la ville",
+   "note": "≈ 8 mètres",
+   "humeur": "enquete",
+   "plans": [
+    {"mot": "Albert Spaggiari est lui-même client", "type": "photo", "img": "images/traitees/societe-generale-nice.jpg", "c2": true, "legende": "Société générale", "date": "Nice"},
+    {"mot": "Il y a un coffre", "type": "D3", "icone": "coffre", "legende": "son propre coffre"},
+    {"mot": "c'est là que l'idée lui", "type": "mot", "etiquette": "Selon l'accusation", "texte": "L'idée", "note": "dans son coffre"},
+    {"mot": "Ensuite, selon ses propres aveux", "type": "D2", "titre": "Selon ses aveux", "blocs": [
+      {"t": "Les plans", "s": "des égouts, à la mairie", "i": "document"},
+      {"t": "Des nuits", "s": "à les explorer", "i": "tunnel"}]},
+    {"mot": "Et il passe des nuits", "type": "photo", "img": "images/traitees/un-egout-en-banlieue-nord-ouest-de-paris-dans-les-.jpg", "legende": "Égout", "date": "illustration", "mouvement": "gauche"},
+    {"mot": "C'est sa version. Elle est", "type": "mot", "etiquette": "Rapporté par Le Monde", "texte": "Sa version"},
+    {"mot": "Il lui faut une équipe", "type": "C1", "pose": "debout", "nombre": 4, "etiquette": "L'équipe", "statut": "la plupart jamais identifiés"},
+    {"mot": "Selon l'accusation, elle compte une", "type": "chiffre", "valeur": 20, "prefixe": "≈ ", "unite": "personnes", "legende": "selon l'accusation, dont six ou sept « politiques »"},
+    {"mot": "D'autres sources parlent d'une quinzaine", "type": "chiffre", "de": 20, "valeur": 15, "prefixe": "≈ ", "unite": "personnes", "legende": "selon d'autres sources"},
+    {"mot": "Le chemin choisi passe sous", "type": "D6", "titre": "Nice, juillet 1976", "centre": [7.262, 43.705], "zoom": 60000, "points": [
+      {"lon": 7.2684, "lat": 43.6996, "l": "Société générale", "rouge": true}], "c4": {"x": 50, "y": 50}},
+    {"mot": "L'équipe utilise l'égout du Paillon", "type": "photo", "img": "images/traitees/paillon-palais-des-expositions-nice.jpg", "legende": "Le Paillon, fleuve couvert", "date": "près du palais des Expositions", "mouvement": "avant"},
+    {"mot": "Et depuis cet égout, elle", "type": "D2", "titre": "Sous la ville", "blocs": [
+      {"t": "Égout du Paillon", "s": "fleuve couvert", "i": "grille"},
+      {"t": "Tunnel", "s": "≈ 8 mètres", "i": "tunnel"},
+      {"t": "Salle des coffres", "s": "le mur", "i": "coffre"}]},
+    {"mot": "Plus de six mètres, dira", "type": "chiffre", "de": 8, "valeur": 6, "prefixe": "+ de ", "unite": "mètres", "legende": "selon l'expert cité au procès"},
+    {"mot": "Le trou, lui, était", "type": "C3", "phrase": "Le trou, lui, était bien réel."},
+    {"mot": "Nous ne dirons rien de", "type": "D3", "icone": "cadenas", "legende": "aucune méthode"},
+    {"mot": "La préparation dure plus de", "type": "chiffre", "valeur": 2, "prefixe": "+ de ", "unite": "mois", "legende": "de préparation"},
+    {"mot": "après le casse, on retrouvera", "type": "D4", "titre": "Retrouvé après le casse", "objets": [
+      {"icone": "casque", "nom": "Matériel de chantier", "date": "important"},
+      {"icone": "bidon", "nom": "Bouteilles de gaz", "date": "des dizaines"},
+      {"icone": "grille", "nom": "Barrières de chantier", "date": "de faux travaux"}]},
+    {"mot": "Et même des barrières de", "type": "mot", "etiquette": "Pour faire croire à", "texte": "Travaux publics", "note": "des barrières de chantier"},
+    {"mot": "Le moment choisi, lui, est", "type": "heure", "heure": "14.07", "date": "Juillet 1976", "lieu": "le week-end suivant, banque fermée"}
+   ]
+  },
+  {
+   "titre": "Le week-end",
+   "note": "16.07.1976",
+   "humeur": "tension",
+   "plans": [
+    {"mot": "Selon la plupart des récits", "type": "heure", "heure": "16.07", "date": "Vendredi 16 juillet 1976, le soir", "lieu": "l'équipe entre dans la salle forte"},
+    {"mot": "Les dates varient selon les", "type": "frise", "titre": "Selon les sources", "evts": [
+      {"t": "16 juillet", "l": "vendredi soir"},
+      {"t": "19 juillet", "l": "lundi matin"}]},
+    {"mot": "Première chose : ils soudent", "type": "D2", "titre": "Première chose", "blocs": [
+      {"t": "La porte blindée", "s": "soudée de l'intérieur", "i": "porte"},
+      {"t": "Personne", "s": "n'entrera par là", "i": "cadenas"}]},
+    {"mot": "Puis ils se mettent au", "type": "photo", "img": "images/traitees/tresorraum-deutschland-2.jpg", "legende": "Salle de coffres", "date": "illustration", "mouvement": "droite"},
+    {"mot": "il y a environ quatre mille", "type": "chiffre", "valeur": 4000, "prefixe": "≈ ", "unite": "coffres", "legende": "dans la salle"},
+    {"mot": "Ils en ouvrent trois cent", "type": "chiffre", "de": 4000, "valeur": 317, "unite": "ouverts", "legende": "moins d'un sur dix"},
+    {"mot": "Ils ouvrent aussi plusieurs grands", "type": "D3", "icone": "coffre", "legende": "plusieurs grands coffres-forts"},
+    {"mot": "Ils prennent des espèces, des", "type": "D4", "titre": "Emporté", "objets": [
+      {"icone": "billets", "nom": "Espèces", "date": "et devises"},
+      {"icone": "diamant", "nom": "Bijoux"},
+      {"icone": "piece", "nom": "Lingots d'or"}]},
+    {"mot": "Et selon l'acte d'accusation, ils", "type": "D4", "titre": "Laissé sur place, selon l'acte d'accusation", "objets": [
+      {"icone": "document", "nom": "Titres"},
+      {"icone": "lettre", "nom": "Chèques"},
+      {"icone": "document", "nom": "Bons au porteur"}]},
+    {"mot": "Et ils prennent le temps", "type": "mot", "etiquette": "Pendant le casse", "texte": "Un repas", "note": "pain et vin"},
+    {"mot": "Le magazine Time parlera d'un", "type": "D2", "titre": "Le repas, selon qui ?", "blocs": [
+      {"t": "Les enquêteurs", "s": "pain, vin vide", "i": "loupe"},
+      {"t": "Time", "s": "plusieurs plats, du vin", "i": "document"}]},
+    {"mot": "La légende ajoute du pâté", "type": "D4", "titre": "Ce qu'ajoute la légende", "objets": [
+      {"icone": "sac", "nom": "Du pâté"},
+      {"icone": "grille", "nom": "Des matelas"},
+      {"icone": "chrono", "nom": "Un réveil", "date": "dans un coffre"}]},
+    {"mot": "Aucune des sources que nous", "type": "mot", "etiquette": "Pâté, matelas, réveil", "texte": "Aucune source", "rouge": true},
+    {"mot": "Puis vient la phrase sur", "type": "D5", "source": "Selon l'INA et France 3", "citation": "Ni armes, ni violence et sans haine", "surligne": "Ni armes, ni violence"},
+    {"mot": "Une signature autant qu'un message", "type": "C3", "phrase": "Une signature autant qu'un message."},
+    {"mot": "un départ tranquille, le dimanche", "type": "mot", "etiquette": "Ce qu'on imagine", "texte": "Départ tranquille", "note": "dimanche soir"},
+    {"mot": "Le dimanche, il pleut", "type": "D2", "titre": "Dimanche", "blocs": [
+      {"t": "La pluie", "s": "il pleut", "i": "calendrier"},
+      {"t": "L'égout", "s": "l'eau risque de monter", "i": "tunnel"},
+      {"t": "Le départ", "s": "plus tôt que prévu", "i": "chrono"}]},
+    {"mot": "dans la précipitation, en abandonnant", "type": "D3", "icone": "casque", "legende": "matériel abandonné"},
+    {"mot": "Les auteurs du casse du", "type": "C1", "pose": "debout", "nombre": 3, "etiquette": "L'équipe", "statut": "chassée par la météo ; la plupart jamais identifiés"},
+    {"mot": "Le lundi 19 juillet au", "type": "mot", "etiquette": "Lundi 19 juillet 1976", "texte": "Le désastre"},
+    {"mot": "Combien ont-ils pris ? Personne", "type": "D3", "icone": "loupe", "legende": "combien ?"},
+    {"mot": "L'acte d'accusation retiendra un chiffre", "type": "chiffre", "valeur": 46483522, "unite": "francs", "legende": "selon l'acte d'accusation"},
+    {"mot": "D'autres estimations montent jusqu'à soixante", "type": "chiffre", "de": 46, "valeur": 60, "prefixe": "jusqu'à ", "unite": "millions de francs", "legende": "selon d'autres estimations"},
+    {"mot": "La Société générale ne donnera", "type": "photo", "img": "images/traitees/societe-generale-nice.jpg", "legende": "Société générale", "date": "jamais de chiffre précis", "mouvement": "arriere"},
+    {"mot": "Même le nombre de coffres", "type": "frise", "titre": "Coffres ouverts, selon les récits", "evts": [
+      {"t": "300", "l": "selon des récits"},
+      {"t": "350", "l": "selon d'autres"},
+      {"t": "371", "l": "selon d'autres"},
+      {"t": "317", "l": "acte d'accusation, Le Monde, Time"}]},
+    {"mot": "Nous gardons celui de l'acte", "type": "mot", "etiquette": "Acte d'accusation — Le Monde — Time", "texte": "317 coffres", "rouge": true},
+    {"mot": "En euros d'aujourd'hui, selon les", "type": "D3", "icone": "billets", "legende": "plusieurs dizaines de millions d'euros"},
+    {"mot": "La raison est simple : le", "type": "mot", "etiquette": "Le contenu d'un coffre", "texte": "Secret"},
+    {"mot": "Pour être indemnisé, chaque client", "type": "D2", "titre": "Pour être indemnisé", "blocs": [
+      {"t": "Le client volé", "s": "doit prouver", "i": "personne"},
+      {"t": "Ce qu'il avait déposé", "s": "dans son coffre", "i": "document"}]},
+    {"mot": "Ce que certains clients cachaient", "type": "D3", "icone": "cadenas", "legende": "jamais déclaré"},
+    {"mot": "Devant l'agence, des clients en", "type": "photo", "img": "images/traitees/nikaia-medecinn08-200603.jpg", "legende": "Avenue Jean-Médecin", "date": "Nice", "mouvement": "gauche"},
+    {"mot": "Le casse fait la une", "type": "D3", "icone": "globe", "legende": "en France et à l'étranger"},
+    {"mot": "Et à peine un mois plus", "type": "D6", "titre": "Un mois plus tard", "centre": [4.8, 46.3], "zoom": 5000, "points": [
+      {"lon": 7.262, "lat": 43.7102, "l": "Nice"},
+      {"lon": 2.3522, "lat": 48.8566, "l": "Paris, rue Saint-Louis-en-l'Île", "rouge": true}]},
+    {"mot": "est visée par un casse", "type": "mot", "etiquette": "Rue Saint-Louis-en-l'Île", "texte": "Même genre", "note": "le succès donne des idées"}
+   ]
+  },
+  {
+   "titre": "La fenêtre du juge",
+   "note": "10.03.1977",
+   "humeur": "enquete",
+   "plans": [
+    {"mot": "Les enquêteurs pensent d'abord à", "type": "D6", "titre": "Première piste", "centre": [6.3, 43.5], "zoom": 26000, "points": [
+      {"lon": 5.3698, "lat": 43.2965, "l": "Marseille", "rouge": true},
+      {"lon": 7.262, "lat": 43.7102, "l": "Nice"}]},
+    {"mot": "La police judiciaire de Marseille", "type": "D3", "icone": "loupe", "legende": "police judiciaire de Marseille"},
+    {"mot": "Et l'équipe, elle, se fait", "type": "chiffre", "valeur": 3, "unite": "mois", "legende": "l'enquête avance sans bruit"},
+    {"mot": "Les sources ne racontent pas", "type": "D2", "titre": "Deux récits", "blocs": [
+      {"t": "Bons du Trésor", "s": "selon le Journal de l'année Larousse", "i": "document"},
+      {"t": "Lingots d'or", "s": "selon l'accusation", "i": "piece"}]},
+    {"mot": "un homme est arrêté en", "type": "D3", "icone": "document", "legende": "bons du Trésor numérotés"},
+    {"mot": "Selon l'accusation, des lingots d'or", "type": "D6", "titre": "Selon l'accusation", "centre": [7.15, 43.72], "zoom": 60000, "points": [
+      {"lon": 7.0553, "lat": 43.6719, "l": "Roquefort-les-Pins", "rouge": true},
+      {"lon": 7.262, "lat": 43.7102, "l": "Nice"}]},
+    {"mot": "Il y a sans doute eu", "type": "mot", "etiquette": "Plusieurs imprudences", "texte": "Une seule suffit"},
+    {"mot": "Le 26 octobre 1976, une", "type": "heure", "heure": "26.10", "date": "26 octobre 1976", "lieu": "sur ordre du juge Richard Bouazis"},
+    {"mot": "sont interpellées, à Marseille, à", "type": "D6", "titre": "Une trentaine d'interpellations", "centre": [4.8, 46.3], "zoom": 5000, "points": [
+      {"lon": 5.3698, "lat": 43.2965, "l": "Marseille", "g": true},
+      {"lon": 7.262, "lat": 43.7102, "l": "Nice"},
+      {"lon": 2.3522, "lat": 48.8566, "l": "Paris"}]},
+    {"mot": "Six sont inculpées", "type": "chiffre", "valeur": 6, "unite": "inculpés", "legende": "sur une trentaine de personnes interpellées"},
+    {"mot": "Albert Spaggiari descend d'avion à", "type": "D3", "icone": "avion", "legende": "aéroport de Nice, 27 octobre"},
+    {"mot": "Il revient d'un voyage au", "type": "D6", "titre": "Voyage organisé par la ville de Nice", "centre": [73, 30], "zoom": 650, "pays": ["Japan"], "points": [
+      {"lon": 139.7, "lat": 35.7, "l": "Japon", "rouge": true},
+      {"lon": 114.17, "lat": 22.32, "l": "Hong Kong"},
+      {"lon": 113.54, "lat": 22.2, "l": "Macao", "g": true},
+      {"lon": 100.5, "lat": 13.75, "l": "Bangkok", "g": true},
+      {"lon": 7.262, "lat": 43.7102, "l": "Nice", "rouge": true}], "c4": {"x": 50, "y": 50}},
+    {"mot": "Un voyage organisé par la", "type": "mot", "etiquette": "Organisé par", "texte": "La ville de Nice"},
+    {"mot": "Le casseur de la banque", "type": "D2", "titre": "Le casseur", "blocs": [
+      {"t": "La banque principale", "s": "de Nice", "i": "colonnes"},
+      {"t": "Le voyage officiel", "s": "de la ville de Nice", "i": "avion"}]},
+    {"mot": "Il est arrêté à l'aéroport", "type": "D3", "icone": "menottes", "legende": "arrêté à l'aéroport"},
+    {"mot": "On raconte souvent que Spaggiari", "type": "mot", "etiquette": "On raconte souvent", "texte": "« Rien nié »", "note": "faux"},
+    {"mot": "Pendant quarante-huit heures de garde", "type": "chiffre", "valeur": 48, "unite": "heures", "legende": "de garde à vue : il nie"},
+    {"mot": "Puis, le matin du 30", "type": "heure", "heure": "30.10", "date": "30 octobre 1976, le matin", "lieu": "il change de ton"},
+    {"mot": "Il reconnaît être l'organisateur du", "type": "C1", "pose": "buste", "nombre": 1, "etiquette": "Albert Spaggiari", "statut": "reconnaît être l'organisateur"},
+    {"mot": "Il refuse de dénoncer ses", "type": "D3", "icone": "cadenas", "legende": "aucun nom"},
+    {"mot": "Sa part, dit-il, est allée", "type": "mot", "etiquette": "Selon lui", "texte": "La « Catena »", "note": "sa part"},
+    {"mot": "Une organisation qui aiderait des", "type": "D6", "titre": "La « Catena », selon Spaggiari", "centre": [9, 43], "zoom": 1800, "pays": ["Portugal", "Italy", "Slovenia", "Croatia", "Bosnia and Herz.", "Serbia", "Montenegro", "Macedonia", "Kosovo"], "points": [
+      {"lon": 19.5, "lat": 44.3, "l": "Yougoslavie", "rouge": true},
+      {"lon": 12.5, "lat": 42.5, "l": "Italie", "rouge": true},
+      {"lon": -8.0, "lat": 39.6, "l": "Portugal", "rouge": true}]},
+    {"mot": "Le problème, c'est que personne", "type": "D2", "titre": "La Catena ?", "blocs": [
+      {"t": "La police", "s": "ne la connaît pas", "i": "loupe"},
+      {"t": "L'extrême droite", "s": "ne la connaît pas", "i": "personne"},
+      {"t": "Aucune trace", "s": "jamais retrouvée", "i": "document"}]},
+    {"mot": "Le casseur se transforme en", "type": "mot", "etiquette": "Le casseur", "texte": "Conteur", "rouge": true},
+    {"mot": "Il est inculpé de vol", "type": "D3", "icone": "grille", "legende": "maison d'arrêt de Nice"},
+    {"mot": "Dans sa maison de Bézaudun", "type": "mot", "etiquette": "Maison de Bézaudun", "texte": "Des armes"},
+    {"mot": "Le dossier semble bouclé", "type": "D3", "icone": "document", "legende": "dossier bouclé ?"},
+    {"mot": "Jeudi 10 mars 1977. Palais", "type": "heure", "heure": "Jeudi", "date": "10 mars 1977", "lieu": "palais de justice de Nice"},
+    {"mot": "Spaggiari est extrait de prison", "type": "photo", "img": "images/traitees/palais-de-justice-nice-facade-2026.jpg", "legende": "Palais de justice de Nice", "date": "façade actuelle", "mouvement": "avant"},
+    {"mot": "Ces interrogatoires ont lieu chaque", "type": "D3", "icone": "calendrier", "legende": "chaque jeudi"},
+    {"mot": "à la même heure", "type": "chiffre", "valeur": 20, "unite": "interrogatoires", "legende": "c'est le vingtième"},
+    {"mot": "Il a apporté un plan", "type": "D2", "titre": "10 mars 1977", "blocs": [
+      {"t": "Un plan", "s": "de la salle des coffres", "i": "document"},
+      {"t": "Les menottes", "s": "retirées", "i": "menottes"}]},
+    {"mot": "Pour répondre à une question", "type": "C1", "pose": "debout", "nombre": 1, "etiquette": "Albert Spaggiari", "statut": "il se lève, s'approche du juge"},
+    {"mot": "Puis il fait demi-tour", "type": "D3", "icone": "porte", "legende": "demi-tour"},
+    {"mot": "Et il saute par la fenêtre", "type": "C3", "phrase": "Et il saute par la fenêtre."},
+    {"mot": "Environ sept mètres plus bas", "type": "chiffre", "valeur": 7, "prefixe": "≈ ", "unite": "mètres", "legende": "une corniche, puis le toit d'une voiture"},
+    {"mot": "En bas, un complice l'attend", "type": "D3", "icone": "scooter", "legende": "un complice à moto"},
+    {"mot": "Ils disparaissent dans les ruelles", "type": "photo", "img": "images/traitees/nikaia-palaispe7-pano.jpg", "c2": true, "legende": "Place du Palais", "date": "vieux Nice", "mouvement": "gauche"},
+    {"mot": "Un motard de la police", "type": "mot", "etiquette": "Un motard de la police", "texte": "Il les perd"},
+    {"mot": "Environ un millier de policiers", "type": "chiffre", "valeur": 1000, "prefixe": "≈ ", "unite": "hommes", "legende": "policiers, CRS et gendarmes mobilisés"},
+    {"mot": "Le lendemain, Le Monde titre", "type": "D5", "source": "Le Monde, mars 1977", "citation": "l'évasion rocambolesque d'Albert Spaggiari", "surligne": "rocambolesque"},
+    {"mot": "Le même jour, le journal", "type": "D5", "source": "Le Monde, mars 1977", "citation": "Un organisateur méticuleux", "surligne": "méticuleux"},
+    {"mot": "Méticuleux pour entrer dans une", "type": "D2", "titre": "Méticuleux", "blocs": [
+      {"t": "Pour entrer", "s": "dans une banque", "i": "coffre"},
+      {"t": "Pour sortir", "s": "d'un palais de justice", "i": "balance"}]},
+    {"mot": "Albert Spaggiari ne sera jamais", "type": "mot", "etiquette": "Albert Spaggiari", "texte": "Jamais repris", "rouge": true}
+   ]
+  },
+  {
+   "titre": "Jugé sans lui",
+   "note": "perpétuité",
+   "humeur": "grave",
+   "plans": [
+    {"mot": "Le 25 avril 1978, il", "type": "D5", "resume": true, "source": "Condamnation par défaut, 25 avril 1978", "citation": "Il est condamné par défaut à dix ans de prison.", "surligne": "dix ans de prison"},
+    {"mot": "Pour les armes, les munitions", "type": "mot", "etiquette": "Pas pour le casse", "texte": "Armes, munitions, explosifs"},
+    {"mot": "Il est en fuite, et", "type": "D3", "icone": "chrono", "legende": "en fuite, la peine s'allonge"},
+    {"mot": "Pendant sa cavale, il écrit", "type": "D4", "titre": "Pendant la cavale", "objets": [
+      {"icone": "document", "nom": "Des livres", "date": "écrits en fuite"},
+      {"icone": "billets", "nom": "Droits d'auteur"}]},
+    {"mot": "En mai 1978, un député", "type": "D5", "source": "Un député, mai 1978", "citation": "MM. Spaggiari et Mesrine", "surligne": "Spaggiari et Mesrine"},
+    {"mot": "Le fugitif gagne donc de", "type": "mot", "etiquette": "Le fugitif", "texte": "Droits d'auteur", "note": "la boucle est presque parfaite"},
+    {"mot": "Le lundi 22 octobre 1979", "type": "heure", "heure": "1979", "date": "Lundi 22 octobre 1979", "lieu": "cour d'assises des Alpes-Maritimes"},
+    {"mot": "après trente-deux mois d'instruction", "type": "chiffre", "valeur": 32, "unite": "mois", "legende": "d'instruction"},
+    {"mot": "Le journal parle d'un", "type": "D5", "source": "Le Monde, octobre 1979", "citation": "procès étriqué", "surligne": "étriqué"},
+    {"mot": "Six sur une vingtaine de", "type": "C1", "pose": "debout", "nombre": 4, "etiquette": "Six accusés", "statut": "sur une vingtaine de participants ; nous ne les nommerons pas"},
+    {"mot": "L'organisateur, lui, est absent", "type": "D3", "icone": "personne", "legende": "absent"},
+    {"mot": "En 1979, la cour d'assises", "type": "D5", "resume": true, "source": "Cour d'assises des Alpes-Maritimes, 1979", "citation": "La cour d'assises le condamne par contumace à la réclusion criminelle à perpétuité.", "surligne": "réclusion criminelle à perpétuité"},
+    {"mot": "Une peine qui ne sera", "type": "C3", "phrase": "Une peine jamais exécutée."},
+    {"mot": "Dix ans passent. Début juin", "type": "frise", "titre": "Albert Spaggiari", "evts": [
+      {"t": "1976", "l": "le casse"},
+      {"t": "1977", "l": "l'évasion"},
+      {"t": "1979", "l": "perpétuité par contumace"},
+      {"t": "1989", "l": "mort, à 56 ans"}]},
+    {"mot": "En Italie, selon l'INA et", "type": "D6", "titre": "Juin 1989", "centre": [9.5, 43.3], "zoom": 3500, "pays": ["Italy"], "points": [
+      {"lon": 6.1286, "lat": 43.1204, "l": "Hyères", "rouge": true, "g": true}]},
+    {"mot": "Le samedi 10 juin 1989", "type": "heure", "heure": "Samedi", "date": "10 juin 1989", "lieu": "Hyères, chez sa mère"},
+    {"mot": "Deux inconnus le déposent au", "type": "C1", "pose": "debout", "nombre": 2, "etiquette": "Deux inconnus", "statut": "au domicile de sa mère, à Hyères"},
+    {"mot": "Même sa mort a quelque", "type": "mot", "etiquette": "Juin 1989", "texte": "Échappé à la justice", "note": "jusqu'au bout"},
+    {"mot": "Et le butin ? Une partie", "type": "D3", "icone": "sac", "legende": "le butin"},
+    {"mot": "Dès 1976, un membre de", "type": "D6", "titre": "1976", "centre": [5.5, 47.2], "zoom": 3500, "pays": ["Belgium"], "points": [
+      {"lon": 4.3517, "lat": 50.8503, "l": "Bruxelles", "rouge": true},
+      {"lon": 7.262, "lat": 43.7102, "l": "Nice"}]},
+    {"mot": "avec quatre cent vingt mille", "type": "chiffre", "valeur": 420000, "unite": "francs", "legende": "et des lingots, à Bruxelles"},
+    {"mot": "Pour le reste, personne ne", "type": "mot", "etiquette": "Le reste du butin", "texte": "Introuvable"},
+    {"mot": "On ne sait même pas", "type": "D3", "icone": "loupe", "legende": "combien ?"},
+    {"mot": "En 2010, un homme du", "type": "heure", "heure": "2010", "date": "Milieu marseillais", "lieu": "un livre présenté comme un roman"},
+    {"mot": "publie sous pseudonyme un livre", "type": "mot", "etiquette": "Publié sous pseudonyme", "texte": "Un « roman »"},
+    {"mot": "Il s'y présente comme le", "type": "D2", "titre": "Le cerveau ?", "blocs": [
+      {"t": "Spaggiari", "s": "la Catena : sa version", "i": "personne"},
+      {"t": "Cassandri", "s": "« le vrai cerveau » : sa version", "i": "document"}]},
+    {"mot": "Le casse lui-même est prescrit", "type": "mot", "etiquette": "Le casse", "texte": "Prescrit"},
+    {"mot": "Mais la justice poursuit Cassandri", "type": "D3", "icone": "balance", "legende": "poursuivi pour blanchiment"},
+    {"mot": "Son procès s'ouvre à Marseille", "type": "heure", "heure": "2018", "date": "Février 2018", "lieu": "procès à Marseille"},
+    {"mot": "Le 4 avril 2018, le", "type": "D5", "resume": true, "source": "Tribunal correctionnel, 4 avril 2018", "citation": "Le tribunal correctionnel le relaxe du blanchiment en bande organisée.", "surligne": "relaxe du blanchiment"},
+    {"mot": "Il est condamné à trente", "type": "chiffre", "valeur": 30, "unite": "mois de prison", "legende": "pour d'autres délits, affaire immobilière en Corse"},
+    {"mot": "Quarante-deux ans après les faits", "type": "mot", "etiquette": "42 ans après les faits", "texte": "Pas tranché", "rouge": true}
+   ]
+  },
+  {
+   "titre": "La facture",
+   "note": "Récapitulons",
+   "humeur": "ironie",
+   "plans": [
+    {"mot": "pour un mythomane réussit le", "type": "D2", "titre": "Récapitulons", "blocs": [
+      {"t": "Mythomane", "s": "selon la CIA", "i": "oeil"},
+      {"t": "Le casse du siècle", "s": "Nice, 1976", "i": "coffre"}]},
+    {"mot": "mais il part plus tôt", "type": "D3", "icone": "chrono", "legende": "à cause de la pluie"},
+    {"mot": "Il se fait arrêter en", "type": "mot", "etiquette": "Retour de voyage", "texte": "Arrêté", "note": "voyage de la mairie"},
+    {"mot": "Il nie, puis il avoue", "type": "D2", "titre": "Garde à vue", "blocs": [
+      {"t": "Il nie", "s": "48 heures", "i": "cadenas"},
+      {"t": "Il avoue", "s": "tout, sauf les noms", "i": "document"}]},
+    {"mot": "Il s'évade par la fenêtre", "type": "photo", "img": "images/traitees/palais-de-justice-nice-facade-2026.jpg", "legende": "Palais de justice de Nice", "date": "façade actuelle", "mouvement": "arriere"},
+    {"mot": "Et il écrit des livres", "type": "mot", "etiquette": "Pendant la cavale", "texte": "Des livres", "note": "et la perpétuité"},
+    {"mot": "Albert Spaggiari voulait une légende", "type": "C1", "pose": "buste", "nombre": 1, "etiquette": "Albert Spaggiari", "statut": "condamné par contumace, mort en 1989"},
+    {"mot": "Elle a même corrigé sa", "type": "D5", "source": "La légende", "citation": "Sans armes, ni haine, ni violence", "surligne": "ni haine"},
+    {"mot": "Mais une légende ne se", "type": "D4", "titre": "La facture", "objets": [
+      {"icone": "document", "nom": "Une légende", "date": "ne se dépense pas"},
+      {"icone": "repere", "nom": "Une vie de fugitif", "date": "jusqu'à la fin"}]},
+    {"mot": "Ses complices jugés, eux, ont", "type": "D3", "icone": "balance", "legende": "jugés sans lui"},
+    {"mot": "Et les clients de la", "type": "photo", "img": "images/traitees/tresorraum-deutschland-2.jpg", "legende": "Salle de coffres", "date": "illustration", "mouvement": "arriere"},
+    {"mot": "Bandit d'honneur ou banquier de", "type": "D5", "source": "Le Monde", "citation": "Bandit d'honneur ou banquier de l'extrême droite ?", "surligne": "Bandit d'honneur"},
+    {"mot": "Cinquante ans plus tard, la", "type": "chiffre", "valeur": 50, "unite": "ans plus tard", "legende": "toujours pas de réponse"},
+    {"mot": "La Catena n'a jamais été", "type": "D2", "titre": "Ce qui reste", "blocs": [
+      {"t": "La Catena", "s": "jamais retrouvée", "i": "loupe"},
+      {"t": "Le « cerveau »", "s": "relaxé du blanchiment", "i": "balance"}]},
+    {"mot": "Et la seule chose que", "type": "D5", "resume": true, "source": "Ce que la justice a écrit", "citation": "La perpétuité, par contumace. Jamais exécutée.", "surligne": "Jamais exécutée"},
+    {"mot": "Une légende, en somme, c'est", "type": "C3", "phrase": "Une légende, c'est une histoire sans ses factures."},
+    {"mot": "dont on a retiré les", "type": "D4", "titre": "Les factures", "objets": [
+      {"icone": "billets", "nom": "46 483 522 F", "date": "selon l'acte d'accusation"},
+      {"icone": "document", "nom": "10 ans", "date": "par défaut, 1978"},
+      {"icone": "balance", "nom": "Perpétuité", "date": "par contumace, 1979"}]},
+    {"mot": "Sans armes, peut-être. Sans haine", "type": "mot", "etiquette": "Sans armes, sans haine", "texte": "Pas sans facture", "rouge": true}
+   ]
+  }
+ ],
+ "short": {
+  "humeur": "tension",
+  "plans": [
+   {"mot": "Ils ont soudé la porte", "type": "mot", "etiquette": "Société générale, Nice", "texte": "Soudée", "note": "de l'intérieur", "rouge": true},
+   {"mot": "Nice, juillet 1976. Le week-end", "type": "heure", "heure": "1976", "date": "Nice, juillet", "lieu": "le week-end du 14 juillet"},
+   {"mot": "Sous la ville, une équipe", "type": "photo", "img": "images/traitees/un-egout-en-banlieue-nord-ouest-de-paris-dans-les-.jpg", "legende": "Sous la ville", "date": "égout (illustration)", "mouvement": "avant"},
+   {"mot": "et creuse un tunnel jusqu'à", "type": "D3", "icone": "tunnel", "legende": "jusqu'à la salle des coffres"},
+   {"mot": "Lundi matin, la porte blindée", "type": "photo", "img": "images/traitees/tresorraum-deutschland-2.jpg", "legende": "Salle de coffres", "date": "illustration", "mouvement": "avant"},
+   {"mot": "La banque doit percer une", "type": "D3", "icone": "grille", "legende": "percer une cloison"},
+   {"mot": "À l'intérieur : trois cent", "type": "chiffre", "valeur": 317, "unite": "coffres", "legende": "ouverts"},
+   {"mot": "Du pain. Des bouteilles de", "type": "D4", "objets": [
+     {"icone": "sac", "nom": "Du pain"},
+     {"icone": "bidon", "nom": "Vin", "date": "bouteilles vides"}]},
+   {"mot": "Et une phrase sur le", "type": "C3", "phrase": "Ni armes, ni violence et sans haine"},
+   {"mot": "L'organisateur s'appelle Albert Spaggiari", "type": "C1", "pose": "buste", "nombre": 1, "etiquette": "Albert Spaggiari", "statut": "photographe, ancien parachutiste"},
+   {"mot": "Arrêté en octobre, il finit", "type": "D3", "icone": "menottes", "legende": "il finit par avouer"},
+   {"mot": "Mais le 10 mars 1977", "type": "heure", "heure": "1977", "date": "10 mars", "lieu": "bureau du juge d'instruction"},
+   {"mot": "Il s'approche du juge", "type": "photo", "img": "images/traitees/palais-de-justice-nice-facade-2026.jpg", "legende": "Palais de justice de Nice", "mouvement": "avant"},
+   {"mot": "Et il marche vers la", "type": "mot", "etiquette": "10 mars 1977", "texte": "La fenêtre", "rouge": true}
+  ]
+ }
+}
