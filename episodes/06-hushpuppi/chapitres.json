@@ -9,7 +9,7 @@
    "nom": "intro",
    "fichier": "scenes/intro.html",
    "de": 0,
-   "a": 74,
+   "a": 75,
    "chapitre": null,
    "titre": null,
    "debut_s": 0
@@ -17,38 +17,38 @@
   {
    "nom": "ch1",
    "fichier": "scenes/ch1.html",
-   "de": 74,
-   "a": 2606,
+   "de": 75,
+   "a": 2604,
    "chapitre": 1,
    "titre": "Deux gâteaux",
-   "debut_s": 2.47
+   "debut_s": 2.5
   },
   {
    "nom": "ch2",
    "fichier": "scenes/ch2.html",
-   "de": 2606,
-   "a": 6513,
+   "de": 2604,
+   "a": 6514,
    "chapitre": 2,
    "titre": "Le catalogue",
-   "debut_s": 86.87
+   "debut_s": 86.8
   },
   {
    "nom": "ch3",
    "fichier": "scenes/ch3.html",
-   "de": 6513,
-   "a": 13061,
+   "de": 6514,
+   "a": 13057,
    "chapitre": 3,
    "titre": "L'argent des autres",
-   "debut_s": 217.1
+   "debut_s": 217.13
   },
   {
    "nom": "ch4",
    "fichier": "scenes/ch4.html",
-   "de": 13061,
+   "de": 13057,
    "a": 17568,
    "chapitre": 4,
    "titre": "Fox Hunt 2",
-   "debut_s": 435.37
+   "debut_s": 435.23
   },
   {
    "nom": "ch5",

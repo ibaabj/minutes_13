@@ -39,7 +39,7 @@ _1:16.3 → 2:43.1 · fond noir_
 |---|---|---|---|---|---|---|---|
 | 1 | 1:16.3 | 4.0 s (2 plans) | La Banque du Bangladesh est la banque centrale du pays. | Ouverture : « Chapitre 2 — Le compte de New York », chronomètre, note « Motijheel » | poussée lente + gros plan | — | D1 |
 | 2 | 1:20.3 | 2.0 s | Son siège se trouve à Dacca, | Photo : Siège de la Banque du Bangladesh | mouvement lent | ✔ images/traitees/bangladesh-bank-in-2022-01.jpg | Archive photo |
-| 3 | 1:22.3 | 4.3 s (2 plans) | dans le quartier d'affaires de Motijheel. Comme beaucoup de banques centrales, | Extrait vidéo : Croissance de Dacca vue par satellite (NASA) | poussée légère + gros plan | ✗ videos/traitees/dacca-croissance | Archive vidéo |
+| 3 | 1:22.3 | 4.3 s (2 plans) | dans le quartier d'affaires de Motijheel. Comme beaucoup de banques centrales, | Extrait vidéo : Croissance de Dacca vue par satellite (NASA) | poussée légère + gros plan | ✔ videos/traitees/dacca-croissance | Archive vidéo |
 | 4 | 1:26.6 | 6.3 s (2 plans) | elle possède un compte en dollars à la Banque fédérale de réserve de New York. La Fed de New York. | Photo : Banque fédérale de réserve de New York | mouvement lent + gros plan | ✔ images/traitees/2015-federal-reserve-bank-of-new-york-from-west.jpg | Archive photo |
 | 5 | 1:32.9 | 6.4 s (2 plans) | Pour déplacer cet argent, la banque envoie des messages à la Fed par un réseau interbancaire sécurisé. | Schéma « Un ordre de virement » : 01 Dacca → 02 Message → 03 New York → 04 Bénéficiaire | poussée lente + gros plan | — | D2 |
 | 6 | 1:39.3 | 6.3 s (2 plans) | Chaque message est un ordre : payer telle somme, depuis ce compte, vers tel autre compte. | Mot clé : « Un ordre » + note « payer telle somme » | poussée lente + gros plan | — | Doc. mot clé |
@@ -48,7 +48,7 @@ _1:16.3 → 2:43.1 · fond noir_
 | 9 | 1:56.9 | 2.7 s | Il y a aussi une question de calendrier. | Raccord : calendrier — une question de calendrier | bascule de point + geste | — | D3 |
 | 10 | 1:59.6 | 7.4 s (3 plans) | Au Bangladesh, le week-end tombe le vendredi et le samedi. À New York, c'est le samedi et le dimanche. | Schéma « Deux week-ends » : 01 Dacca → 02 New York | poussée lente + gros plan | — | D2 |
 | 11 | 2:07.0 | 8.5 s (3 plans) | Quand Dacca part en week-end, le jeudi soir, New York travaille encore le vendredi. Et quand New York s'arrête, le samedi et le dimanche, | Heure : Jeudi soir (Dacca part en week-end) — New York travaille encore le vendredi | poussée vers le cadran + gros plan | — | Doc. heure |
-| 12 | 2:15.5 | 2.3 s | Dacca vient à peine de revenir. | Extrait vidéo : Une rue de Dacca | poussée légère | ✗ videos/traitees/dacca-rue | Archive vidéo |
+| 12 | 2:15.5 | 2.3 s | Dacca vient à peine de revenir. | Extrait vidéo : Une rue de Dacca | poussée légère | ✔ videos/traitees/dacca-rue | Archive vidéo |
 | 13 | 2:17.8 | 3.6 s | Et aux Philippines, où une partie de l'argent doit arriver, | Carte « Trois calendriers » : New York → Dacca → Manille ; zones :  | poussée vers les points | — | D6 |
 | 14 | 2:21.4 | 5.9 s (2 plans) | le lundi 8 février 2016 est un jour chômé. C'est le Nouvel An chinois. | Heure : 08.02.2016 (Lundi — Philippines) — Nouvel An chinois, jour chômé | poussée vers le cadran + gros plan | — | Doc. heure |
 | 15 | 2:27.3 | 6.1 s (2 plans) | Vendredi, samedi, dimanche, lundi. Selon la BBC et l'agence Reuters, n'a d'un | Frise : Vendredi Dacca en week-end / Samedi Dacca et New York / Dimanche New York en week-end / Lundi Nouvel An chinois | panoramique latéral + gros plan | — | Doc. frise |
@@ -217,11 +217,6 @@ _15:41.8 → 15:49.4 · fond papier_
 - Plans avec une touche collage (C1 à C4) : 15, soit **9.8 %** (limite : moins de 20 %).
 - Cercles rouges C4 : 2 (2 au plus par film).
 
-### Médias à trouver (2)
+### Médias à trouver (0)
 
-- `medias/videos/traitees/dacca-croissance`
-- `medias/videos/traitees/dacca-rue`
-
-### Avertissements du générateur
-
-- 2 médias absents (repère « média à trouver » ou icône à la place)
+- aucun : tout est sur le disque

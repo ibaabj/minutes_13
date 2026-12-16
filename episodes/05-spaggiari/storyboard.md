@@ -17,13 +17,13 @@ _0:02.8 → 1:28.4 · fond papier_
 | # | Début | Durée | Phrase | Ce qu'on voit | Caméra | Médias | Code |
 |---|---|---|---|---|---|---|---|
 | 1 | 0:02.8 | 1.8 s | Nice. Lundi | Ouverture : « Chapitre 1 — La porte soudée », chronomètre, note « 19.07.1976 » | poussée lente | — | D1 |
-| 2 | 0:04.6 | 4.0 s (2 plans) | 19 juillet 1976. Le matin. | Extrait vidéo : Nice | poussée légère + gros plan | ✗ videos/traitees/nice-port | Archive vidéo |
+| 2 | 0:04.6 | 4.0 s (2 plans) | 19 juillet 1976. Le matin. | Extrait vidéo : Nice | poussée légère + gros plan | ✔ videos/traitees/nice-port | Archive vidéo |
 | 3 | 0:08.6 | 6.3 s (2 plans) | Au 8, avenue Jean-Médecin, l'agence principale de la Société générale rouvre après le week-end. | Photo : Avenue Jean-Médecin | mouvement lent + gros plan | ✔ images/traitees/nikaia-medecinn08-200603.jpg | Archive photo |
 | 4 | 0:14.9 | 2.2 s | Les employés descendent vers la salle des coffres. | Heure : Lundi (19 juillet 1976) — réouverture après le week-end | poussée vers le cadran | — | Doc. heure |
 | 5 | 0:17.1 | 5.4 s (2 plans) | Et la porte blindée refuse de s'ouvrir. Elle n'est pas bloquée. | Raccord : cadenas — la porte refuse de s'ouvrir | bascule de point + geste + gros plan | — | D3 |
 | 6 | 0:22.5 | 2.9 s | Elle a été soudée. De l'intérieur. | Mot clé : « Soudée » + note « de l'intérieur » | poussée lente | — | Doc. mot clé |
 | 7 | 0:25.4 | 5.1 s (2 plans) | Pour entrer dans sa propre salle forte, la direction doit faire percer une cloison. | Raccord : grille — percer une cloison | bascule de point + geste + gros plan | — | D3 |
-| 8 | 0:30.5 | 4.9 s (2 plans) | Ce qu'on découvre de l'autre côté va faire le tour du monde. | Photo : Salle de coffres | mouvement lent + gros plan | ✗ images/traitees/tresorraum-deutschland-2.jpg | Archive photo |
+| 8 | 0:30.5 | 4.9 s (2 plans) | Ce qu'on découvre de l'autre côté va faire le tour du monde. | Photo : Salle de coffres | mouvement lent + gros plan | ✔ images/traitees/tresorraum-deutschland-2.jpg | Archive photo |
 | 9 | 0:35.3 | 4.0 s (2 plans) | Trois cent dix-sept coffres ouverts. Du matériel abandonné. | Chiffre : 317 coffres ouverts — lundi 19 juillet 1976 | poussée lente + gros plan | — | Doc. chiffre |
 | 10 | 0:39.3 | 5.8 s (2 plans) | Du pain. Des bouteilles de vin vides. Et, sur un mur, une phrase. | Inventaire : Matériel, Du pain, Bouteilles de vin | panoramique latéral + gros plan | — | D4 |
 | 11 | 0:45.1 | 4.7 s (2 plans) | La légende a retenu : « Sans armes, ni haine, ni violence ». | Document (La légende) : « Sans armes, ni haine, ni violence… », surligné « Sans armes » | flou → net, très gros plan + gros plan | — | D5 |
@@ -53,7 +53,7 @@ _1:28.4 → 3:28.8 · fond noir_
 | 9 | 2:09.8 | 3.8 s (2 plans) | un attentat contre le général de Gaulle. C'est son affirmation. Spaggiari, | Mot clé : « Attentat contre de Gaulle » + note « sa version » | poussée lente + gros plan | — | Doc. mot clé |
 | 10 | 2:13.6 | 5.6 s (2 plans) | Avec il faudra souvent faire la différence entre ce qu'il dit et ce qu'on peut prouver. | Schéma « Avec Spaggiari » : 01 Ce qu'il dit → 02 Ce qu'on prouve | poussée lente + gros plan | — | D2 |
 | 11 | 2:19.2 | 5.2 s (2 plans) | Dans les années 1970, il s'est rangé. En apparence. photographe, | Mot clé : « Rangé » + note « en apparence » | poussée lente + gros plan | — | Doc. mot clé |
-| 12 | 2:24.4 | 5.6 s (2 plans) | Il est à Nice. Il est connu à la mairie, où il photographie des mariages. | Photo : Nice (tirage déchiré, ombre dure) | mouvement lent + gros plan | ✗ images/traitees/nice-avenue-de-la-gare-1910.jpg | Archive photo + C2 |
+| 12 | 2:24.4 | 5.6 s (2 plans) | Il est à Nice. Il est connu à la mairie, où il photographie des mariages. | Photo : Nice (tirage déchiré, ombre dure) | mouvement lent + gros plan | ✔ images/traitees/nice-avenue-de-la-gare-1910.jpg | Archive photo + C2 |
 | 13 | 2:30.0 | 3.7 s (2 plans) | L'INA le décrit même comme proche du maire de l'époque, Jacques Médecin. | Mot clé : « Proche du maire » + note « Jacques Médecin » | poussée lente + gros plan | — | Doc. mot clé |
 | 14 | 2:33.7 | 4.8 s (2 plans) | Il a restauré une maison à Bézaudun, dans l'arrière-pays niçois. | Carte « L'arrière-pays niçois » : Bézaudun → Nice | poussée vers les points + gros plan | — | D6 |
 | 15 | 2:38.5 | 5.7 s (2 plans) | Ses sympathies d'extrême droite, elles, sont connues des enquêteurs. Quelques mois après le casse, | Mot clé : « Extrême droite » | poussée lente + gros plan | — | Doc. mot clé |
@@ -63,8 +63,8 @@ _1:28.4 → 3:28.8 · fond noir_
 | 19 | 3:04.4 | 6.3 s (2 plans) | Retenez bien ce détail. L'homme que la CIA prenait pour un affabulateur est sur le point de réussir | Raccord : oeil — retenez ce détail | bascule de point + geste + gros plan | — | D3 |
 | 20 | 3:10.7 | 4.3 s (2 plans) | l'un des cambriolages les plus célèbres de l'histoire de France. | Photo : Société générale | mouvement lent + gros plan | ✔ images/traitees/societe-generale-nice.jpg | Archive photo |
 | 21 | 3:15.0 | 4.9 s (2 plans) | Nice, été 1976. Le 10 juillet, Valéry d'Estaing | Heure : 10 juillet (Nice, été 1976) — visite de Valéry Giscard d'Estaing | poussée vers le cadran + gros plan | — | Doc. heure |
-| 22 | 3:19.9 | 2.5 s | le président Giscard est en visite | Extrait vidéo : Nice, le port | poussée légère | ✗ videos/traitees/nice-port-lympia | Archive vidéo |
-| 23 | 3:22.4 | 6.4 s (2 plans) | dans la ville. Six jours plus tard, sous les rues, un chantier très discret approche de son but. | Photo : Sous les rues | mouvement lent + gros plan | ✗ images/traitees/un-egout-en-banlieue-nord-ouest-de-paris-dans-les-.jpg | Archive photo |
+| 22 | 3:19.9 | 2.5 s | le président Giscard est en visite | Extrait vidéo : Nice, le port | poussée légère | ✔ videos/traitees/nice-port-lympia | Archive vidéo |
+| 23 | 3:22.4 | 6.4 s (2 plans) | dans la ville. Six jours plus tard, sous les rues, un chantier très discret approche de son but. | Photo : Sous les rues | mouvement lent + gros plan | ✔ images/traitees/un-egout-en-banlieue-nord-ouest-de-paris-dans-les-.jpg | Archive photo |
 
 ## Chapitre 3 — Sous la ville  
 _3:28.8 → 5:02.0 · fond papier_
@@ -76,13 +76,13 @@ _3:28.8 → 5:02.0 · fond papier_
 | 3 | 3:36.8 | 2.6 s | Il y a un coffre. Selon l'accusation, | Raccord : coffre — son propre coffre | bascule de point + geste | — | D3 |
 | 4 | 3:39.4 | 2.3 s | c'est là que l'idée lui vient. | Mot clé : « L'idée » + note « dans son coffre » | poussée lente | — | Doc. mot clé |
 | 5 | 3:41.7 | 6.0 s (2 plans) | Ensuite, selon ses propres aveux, il se procure les plans des égouts de la ville, à la mairie. | Schéma « Selon ses aveux » : 01 Les plans → 02 Des nuits | poussée lente + gros plan | — | D2 |
-| 6 | 3:47.7 | 2.5 s | Et il passe des nuits à les explorer. | Photo : Égout | mouvement lent | ✗ images/traitees/un-egout-en-banlieue-nord-ouest-de-paris-dans-les-.jpg | Archive photo |
+| 6 | 3:47.7 | 2.5 s | Et il passe des nuits à les explorer. | Photo : Égout | mouvement lent | ✔ images/traitees/un-egout-en-banlieue-nord-ouest-de-paris-dans-les-.jpg | Archive photo |
 | 7 | 3:50.2 | 3.5 s | C'est sa version. Elle est rapportée par Le Monde. | Mot clé : « Sa version » | poussée lente | — | Doc. mot clé |
 | 8 | 3:53.7 | 5.4 s (2 plans) | Il lui faut une équipe. Elle se forme à partir du printemps 1976. l'accusation, | Silhouette (4) : L'équipe — la plupart jamais identifiés | poussée lente + gros plan | — | C1 |
 | 9 | 3:59.1 | 6.3 s (2 plans) | Selon elle compte une vingtaine de personnes, dont six ou sept qu'on décrit comme des « politiques ». | Chiffre : ≈ 20 personnes — selon l'accusation, dont six ou sept « politiques » | poussée lente + gros plan | — | Doc. chiffre |
 | 10 | 4:05.4 | 6.0 s (2 plans) | D'autres sources parlent d'une quinzaine. Personne ne connaîtra jamais la liste complète. | Chiffre : ≈ 15 personnes — selon d'autres sources | poussée lente + gros plan | — | Doc. chiffre |
 | 11 | 4:11.4 | 2.6 s | Le chemin choisi passe sous la ville. | Carte « Nice, juillet 1976 » : Société générale | poussée vers les points | — | D6 + C4 |
-| 12 | 4:14.0 | 6.7 s (2 plans) | L'équipe utilise l'égout du Paillon, le fleuve couvert qui traverse Nice, près du palais des Expositions. | Photo : Le Paillon, fleuve couvert | mouvement lent + gros plan | ✗ images/traitees/paillon-palais-des-expositions-nice.jpg | Archive photo |
+| 12 | 4:14.0 | 6.7 s (2 plans) | L'équipe utilise l'égout du Paillon, le fleuve couvert qui traverse Nice, près du palais des Expositions. | Photo : Le Paillon, fleuve couvert | mouvement lent + gros plan | ✔ images/traitees/paillon-palais-des-expositions-nice.jpg | Archive photo |
 | 13 | 4:20.7 | 6.0 s (2 plans) | Et depuis cet égout, elle creuse un tunnel d'environ huit mètres, jusqu'au mur de la salle des coffres. | Schéma « Sous la ville » : 01 Égout du Paillon → 02 Tunnel → 03 Salle des coffres | poussée lente + gros plan | — | D2 |
 | 14 | 4:26.6 | 4.7 s (2 plans) | Plus de six mètres, dira l'expert cité au procès. Les chiffres varient. | Chiffre : + de 6 mètres — selon l'expert cité au procès | poussée lente + gros plan | — | Doc. chiffre |
 | 15 | 4:31.3 | 2.7 s | Le trou, lui, était bien réel. | Bande rouge : « Le trou, lui, était bien réel. » | poussée lente | — | C3 |
@@ -101,7 +101,7 @@ _5:02.0 → 7:58.1 · fond noir_
 | 2 | 5:07.0 | 3.3 s | Selon la plupart des récits, l'équipe entre dans la salle forte. | Heure : 16.07 (Vendredi 16 juillet 1976, le soir) — l'équipe entre dans la salle forte | poussée vers le cadran | — | Doc. heure |
 | 3 | 5:10.3 | 7.4 s (3 plans) | Les dates varient selon les sources, du 16 au 19 juillet. Mais toutes racontent le même week-end. | Frise : 16 juillet vendredi soir / 19 juillet lundi matin | panoramique latéral + gros plan | — | Doc. frise |
 | 4 | 5:17.8 | 7.2 s (2 plans) | Première chose : ils soudent de l'intérieur la porte blindée de la salle des coffres. Personne ne pourra entrer par là. | Schéma « Première chose » : 01 La porte blindée → 02 Personne | poussée lente + gros plan | — | D2 |
-| 5 | 5:25.0 | 3.2 s | Puis ils se mettent au travail. Dans la salle, | Photo : Salle de coffres | mouvement lent | ✗ images/traitees/tresorraum-deutschland-2.jpg | Archive photo |
+| 5 | 5:25.0 | 3.2 s | Puis ils se mettent au travail. Dans la salle, | Photo : Salle de coffres | mouvement lent | ✔ images/traitees/tresorraum-deutschland-2.jpg | Archive photo |
 | 6 | 5:28.2 | 2.1 s | il y a environ quatre mille coffres. | Chiffre : ≈ 4000 coffres — dans la salle | poussée lente | — | Doc. chiffre |
 | 7 | 5:30.3 | 4.0 s (2 plans) | Ils en ouvrent trois cent dix-sept. Moins d'un sur dix. | Chiffre : 317 ouverts — moins d'un sur dix | poussée lente + gros plan | — | Doc. chiffre |
 | 8 | 5:34.3 | 2.2 s | Ils ouvrent aussi plusieurs grands coffres-forts. | Raccord : coffre — plusieurs grands coffres-forts | bascule de point + geste | — | D3 |
@@ -167,7 +167,7 @@ _7:58.1 → 11:21.4 · fond papier_
 | 27 | 10:01.6 | 3.4 s | Dans sa maison de Bézaudun, on trouve des armes. | Mot clé : « Des armes » | poussée lente | — | Doc. mot clé |
 | 28 | 10:05.0 | 3.4 s | Le dossier semble bouclé. Il ne l'est pas. | Raccord : document — dossier bouclé ? | bascule de point + geste | — | D3 |
 | 29 | 10:08.4 | 3.5 s | Jeudi 10 mars 1977. | Heure : Jeudi (10 mars 1977) — palais de justice de Nice | poussée vers le cadran | — | Doc. heure |
-| 30 | 10:11.9 | 5.3 s (2 plans) | Palais de justice de Nice. Spaggiari est extrait de prison pour être interrogé par le juge Bouazis. | Photo : Palais de justice de Nice | mouvement lent + gros plan | ✗ images/traitees/palais-de-justice-nice-facade-2026.jpg | Archive photo |
+| 30 | 10:11.9 | 5.3 s (2 plans) | Palais de justice de Nice. Spaggiari est extrait de prison pour être interrogé par le juge Bouazis. | Photo : Palais de justice de Nice | mouvement lent + gros plan | ✔ images/traitees/palais-de-justice-nice-facade-2026.jpg | Archive photo |
 | 31 | 10:17.2 | 3.2 s | Ces interrogatoires ont lieu chaque jeudi, | Raccord : calendrier — chaque jeudi | bascule de point + geste | — | D3 |
 | 32 | 10:20.4 | 2.5 s | à la même heure. C'est le vingtième. | Chiffre : 20 interrogatoires — c'est le vingtième | poussée lente | — | Doc. chiffre |
 | 33 | 10:22.9 | 6.2 s (2 plans) | Il a apporté un plan de la salle des coffres. Il l'a présenté au juge. On lui a retiré ses menottes. | Schéma « 10 mars 1977 » : 01 Un plan → 02 Les menottes | poussée lente + gros plan | — | D2 |
@@ -176,7 +176,7 @@ _7:58.1 → 11:21.4 · fond papier_
 | 36 | 10:35.0 | 1.7 s | Et il saute par la fenêtre. | Bande rouge : « Et il saute par la fenêtre. » | poussée lente | — | C3 |
 | 37 | 10:36.7 | 6.6 s (2 plans) | Environ sept mètres plus bas, il rebondit sur une corniche, puis sur le toit d'une voiture garée. | Chiffre : ≈ 7 mètres — une corniche, puis le toit d'une voiture | poussée lente + gros plan | — | Doc. chiffre |
 | 38 | 10:43.3 | 3.4 s | En bas, un complice l'attend à moto, moteur en marche. | Raccord : scooter — un complice à moto | bascule de point + geste | — | D3 |
-| 39 | 10:46.7 | 3.1 s | Ils disparaissent dans les ruelles du vieux Nice. | Photo : Place du Palais (tirage déchiré, ombre dure) | mouvement lent | ✗ images/traitees/nikaia-palaispe7-pano.jpg | Archive photo + C2 |
+| 39 | 10:46.7 | 3.1 s | Ils disparaissent dans les ruelles du vieux Nice. | Photo : Place du Palais (tirage déchiré, ombre dure) | mouvement lent | ✔ images/traitees/nikaia-palaispe7-pano.jpg | Archive photo + C2 |
 | 40 | 10:49.8 | 3.4 s | Un motard de la police les poursuit. Il les perd. | Mot clé : « Il les perd » | poussée lente | — | Doc. mot clé |
 | 41 | 10:53.2 | 6.4 s (2 plans) | Environ un millier de policiers, de CRS et de gendarmes sont mobilisés pour le retrouver. | Chiffre : ≈ 1000 hommes — policiers, CRS et gendarmes mobilisés | poussée lente + gros plan | — | Doc. chiffre |
 | 42 | 10:59.6 | 5.0 s (2 plans) | Le lendemain, Le Monde titre sur « l'évasion rocambolesque d'Albert Spaggiari ». | Document (Le Monde, mars 1977) : « l'évasion rocambolesque d'Albert Spaggiari… », surligné « rocambolesque » | flou → net, très gros plan + gros plan | — | D5 |
@@ -233,13 +233,13 @@ _14:15.2 → 15:36.7 · fond papier_
 | 3 | 14:23.7 | 3.7 s (2 plans) | mais il part plus tôt que prévu, à cause de la pluie. | Raccord : chrono — à cause de la pluie | bascule de point + geste + gros plan | — | D3 |
 | 4 | 14:27.4 | 5.5 s (2 plans) | Il se fait arrêter en revenant d'un voyage organisé par la mairie de la ville dont il a vidé la banque. | Mot clé : « Arrêté » + note « voyage de la mairie » | poussée lente + gros plan | — | Doc. mot clé |
 | 5 | 14:32.9 | 3.5 s | Il nie, puis il avoue tout, sauf les noms. | Schéma « Garde à vue » : 01 Il nie → 02 Il avoue | poussée lente | — | D2 |
-| 6 | 14:36.4 | 1.9 s | Il s'évade par la fenêtre du juge. | Photo : Palais de justice de Nice | mouvement lent | ✗ images/traitees/palais-de-justice-nice-facade-2026.jpg | Archive photo |
+| 6 | 14:36.4 | 1.9 s | Il s'évade par la fenêtre du juge. | Photo : Palais de justice de Nice | mouvement lent | ✔ images/traitees/palais-de-justice-nice-facade-2026.jpg | Archive photo |
 | 7 | 14:38.3 | 5.1 s (2 plans) | Et il écrit des livres pendant que la justice le condamne à perpétuité. | Mot clé : « Des livres » + note « et la perpétuité » | poussée lente + gros plan | — | Doc. mot clé |
 | 8 | 14:43.4 | 3.7 s (2 plans) | Albert Spaggiari voulait une légende. Il l'a eue. | Silhouette (1) : Albert Spaggiari — condamné par contumace, mort en 1989 | poussée lente + gros plan | — | C1 |
 | 9 | 14:47.1 | 2.8 s | Elle a même corrigé sa phrase sur le mur. | Document (La légende) : « Sans armes, ni haine, ni violence… », surligné « ni haine » | flou → net, très gros plan | — | D5 |
 | 10 | 14:49.9 | 5.4 s (2 plans) | Mais une légende ne se dépense pas. Il a vécu en fugitif jusqu'à la fin. | Inventaire : Une légende, Une vie de fugitif | panoramique latéral + gros plan | — | D4 |
 | 11 | 14:55.3 | 4.2 s (2 plans) | Ses complices jugés, eux, ont fait face au tribunal sans lui. | Raccord : balance — jugés sans lui | bascule de point + geste + gros plan | — | D3 |
-| 12 | 14:59.5 | 3.7 s (2 plans) | Et les clients de la banque ont dû prouver ce qu'ils avaient perdu. | Photo : Salle de coffres | mouvement lent + gros plan | ✗ images/traitees/tresorraum-deutschland-2.jpg | Archive photo |
+| 12 | 14:59.5 | 3.7 s (2 plans) | Et les clients de la banque ont dû prouver ce qu'ils avaient perdu. | Photo : Salle de coffres | mouvement lent + gros plan | ✔ images/traitees/tresorraum-deutschland-2.jpg | Archive photo |
 | 13 | 15:03.2 | 3.0 s | Bandit d'honneur ou banquier de l'extrême droite ? | Document (Le Monde) : « Bandit d'honneur ou banquier de l'extrême droite ?… », surligné « Bandit d'honneur » | flou → net, très gros plan | — | D5 |
 | 14 | 15:06.2 | 3.7 s (2 plans) | Cinquante ans plus tard, la question de Le Monde n'a toujours pas de réponse. | Chiffre : 50 ans plus tard — toujours pas de réponse | poussée lente + gros plan | — | Doc. chiffre |
 | 15 | 15:10.0 | 7.2 s (2 plans) | La Catena n'a jamais été retrouvée. L'homme qui s'est présenté comme le cerveau a été relaxé du blanchiment. | Schéma « Ce qui reste » : 01 La Catena → 02 Le « cerveau » | poussée lente + gros plan | — | D2 |
@@ -261,16 +261,9 @@ _15:36.7 → 15:44.8 · fond papier_
 - Plans avec une touche collage (C1 à C4) : 20, soit **10.2 %** (limite : moins de 20 %).
 - Cercles rouges C4 : 2 (2 au plus par film).
 
-### Médias à trouver (8)
+### Médias à trouver (0)
 
-- `medias/videos/traitees/nice-port`
-- `medias/images/traitees/tresorraum-deutschland-2.jpg`
-- `medias/images/traitees/nice-avenue-de-la-gare-1910.jpg`
-- `medias/videos/traitees/nice-port-lympia`
-- `medias/images/traitees/un-egout-en-banlieue-nord-ouest-de-paris-dans-les-.jpg`
-- `medias/images/traitees/paillon-palais-des-expositions-nice.jpg`
-- `medias/images/traitees/palais-de-justice-nice-facade-2026.jpg`
-- `medias/images/traitees/nikaia-palaispe7-pano.jpg`
+- aucun : tout est sur le disque
 
 ### Avertissements du générateur
 
@@ -278,4 +271,3 @@ _15:36.7 → 15:44.8 · fond papier_
 - chapitre 1 : ouverture D1 de 1.8 s (2 s au moins conseillées) — décale la première ancre
 - plan court (1.7 s < 1,8 s) : C3 « Et il saute par la fenêtre »
 - plan court (1.7 s < 1,8 s) : D5 « Le journal parle d'un »
-- 8 médias absents (repère « média à trouver » ou icône à la place)

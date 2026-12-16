@@ -9,10 +9,10 @@ _0:00.0 → 0:59.9 · fond papier_
 
 | # | Début | Durée | Phrase | Ce qu'on voit | Caméra | Médias | Code |
 |---|---|---|---|---|---|---|---|
-| 1 | 0:00.0 | 4.6 s (2 plans) | Et si la Joconde n'était devenue une star… que parce qu'on l'a volée ? | Photo : Le cadre vide | mouvement lent + gros plan | ✗ images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg | Archive photo |
+| 1 | 0:00.0 | 4.6 s (2 plans) | Et si la Joconde n'était devenue une star… que parce qu'on l'a volée ? | Photo : Le cadre vide | mouvement lent + gros plan | ✔ images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg | Archive photo |
 | 2 | 0:04.6 | 7.1 s (2 plans) | Lundi 21 août 1911. Le Louvre est fermé au public. C'est le jour des ouvriers. | Heure : 21.08 (Lundi 21 août 1911) — Louvre fermé au public | poussée vers le cadran + gros plan | — | Doc. heure |
 | 3 | 0:11.7 | 3.4 s | Un homme en blouse blanche décroche la Joconde du mur. | Raccord : tableau — décrochée du mur | bascule de point + geste | — | D3 |
-| 4 | 0:15.1 | 3.8 s (2 plans) | Il s'appelle Vincenzo Peruggia. Il a travaillé au Louvre, | Photo : Vincenzo Peruggia | mouvement lent + gros plan | ✗ images/traitees/excelsior-vincenzo-peruggia-vol-de-la-joconde-mona.jpg | Archive photo |
+| 4 | 0:15.1 | 3.8 s (2 plans) | Il s'appelle Vincenzo Peruggia. Il a travaillé au Louvre, | Photo : Vincenzo Peruggia | mouvement lent + gros plan | ✔ images/traitees/excelsior-vincenzo-peruggia-vol-de-la-joconde-mona.jpg | Archive photo |
 | 5 | 0:18.9 | 3.6 s | pour mettre les tableaux sous verre. Dont celui-là. | Mot clé : « Sous verre » + note « dont celui-là » | poussée lente | — | Doc. mot clé |
 | 6 | 0:22.5 | 6.4 s (2 plans) | Dans un escalier de service, il laisse le cadre et la vitre. Il glisse le tableau sous sa blouse. | Inventaire : Le cadre, La vitre | panoramique latéral + gros plan | — | D4 |
 | 7 | 0:28.9 | 2.4 s | En bas, une porte est fermée. | Mot clé : « Une porte fermée » | poussée lente | — | Doc. mot clé |
@@ -30,11 +30,6 @@ _0:00.0 → 0:59.9 · fond papier_
 - Plans avec une touche collage (C1 à C4) : 2, soit **14.3 %** (limite : moins de 20 %).
 - Cercles rouges C4 : 0 (2 au plus par film).
 
-### Médias à trouver (2)
+### Médias à trouver (0)
 
-- `medias/images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg`
-- `medias/images/traitees/excelsior-vincenzo-peruggia-vol-de-la-joconde-mona.jpg`
-
-### Avertissements du générateur
-
-- 2 médias absents (repère « média à trouver » ou icône à la place)
+- aucun : tout est sur le disque

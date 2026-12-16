@@ -18,7 +18,7 @@ _0:02.6 → 1:20.1 · fond papier_
 |---|---|---|---|---|---|---|---|
 | 1 | 0:02.6 | 5.1 s (2 plans) | New York. Mercredi 10 décembre 2008. Le soir. | Ouverture : « Chapitre 1 — Un grand mensonge », chronomètre, note « 10.12.2008 » | poussée lente + gros plan | — | D1 |
 | 2 | 0:07.7 | 2.5 s | Dans un restaurant mexicain de Manhattan, | Heure : Le soir (Mercredi 10 décembre 2008) — fête de fin d'année, Manhattan | poussée vers le cadran | — | Doc. heure |
-| 3 | 0:10.2 | 3.2 s | une société de Wall Street fête la fin de l'année. | Extrait vidéo : Manhattan | poussée légère | ✗ videos/traitees/manhattan-matin | Archive vidéo |
+| 3 | 0:10.2 | 3.2 s | une société de Wall Street fête la fin de l'année. | Extrait vidéo : Manhattan | poussée légère | ✔ videos/traitees/manhattan-matin | Archive vidéo |
 | 4 | 0:13.4 | 2.9 s | Les employés sont là. Le patron aussi. | Raccord : calendrier — la fête de fin d'année | bascule de point + geste | — | D3 |
 | 5 | 0:16.3 | 6.5 s (2 plans) | Une employée se souviendra seulement qu'il paraissait bien plus silencieux que d'habitude. Il a ses raisons. | Mot clé : « Silencieux » + note « bien plus que d'habitude » | poussée lente + gros plan | — | Doc. mot clé |
 | 6 | 0:22.8 | 3.4 s | Quelques heures plus tôt, dans son appartement, il a dit à ses deux fils | Photo : Son immeuble | mouvement lent | ✔ images/traitees/bernard-madoff-under-house-arrest.jpg | Archive photo |
@@ -48,12 +48,12 @@ _1:20.1 → 3:51.0 · fond noir_
 | 9 | 2:04.4 | 11.3 s (4 plans) | À partir de 1986, il siège au conseil de l'organisme qui surveille les courtiers. Au début des années 1990, il préside le conseil du Nasdaq. | Frise : 1960 sa société / années 1970 top 5 du Nasdaq / 1986 conseil des courtiers / début 1990 préside le conseil du Nasdaq | panoramique latéral + gros plan | — | Doc. frise |
 | 10 | 2:15.7 | 4.0 s (2 plans) | Un poste largement honorifique, selon la presse spécialisée. | Mot clé : « Honorifique » + note « mais ça rassure » | poussée lente + gros plan | — | Doc. mot clé |
 | 11 | 2:19.7 | 3.0 s | Mais sur une carte de visite, ça rassure. | Raccord : document — la carte de visite | bascule de point + geste | — | D3 |
-| 12 | 2:22.7 | 5.6 s (2 plans) | Ses bureaux se trouvent dans un immeuble célèbre de Manhattan. Le Lipstick Building. | Photo : Le Lipstick Building | mouvement lent + gros plan | ✗ images/traitees/lipstick-building-by-david-shankbone.jpg | Archive photo |
+| 12 | 2:22.7 | 5.6 s (2 plans) | Ses bureaux se trouvent dans un immeuble célèbre de Manhattan. Le Lipstick Building. | Photo : Le Lipstick Building | mouvement lent + gros plan | ✔ images/traitees/lipstick-building-by-david-shankbone.jpg | Archive photo |
 | 13 | 2:28.3 | 3.9 s (2 plans) | Une tour ovale de trente-quatre étages, en rouge, | Chiffre : 34 étages — granit rouge, achevée en 1986 | poussée lente + gros plan | — | Doc. chiffre |
-| 14 | 2:32.2 | 6.3 s (2 plans) | granit dessinée par Philip Johnson et John Burgee, achevée en 1986. | Photo : Philip Johnson et John Burgee | mouvement lent + gros plan | ✗ images/traitees/lipstick-building-new-york-city.jpg | Archive photo |
+| 14 | 2:32.2 | 6.3 s (2 plans) | granit dessinée par Philip Johnson et John Burgee, achevée en 1986. | Photo : Philip Johnson et John Burgee | mouvement lent + gros plan | ✔ images/traitees/lipstick-building-new-york-city.jpg | Archive photo |
 | 15 | 2:38.5 | 4.1 s (2 plans) | Son surnom vient de sa forme : un tube de rouge à lèvres. | Mot clé : « Lipstick Building » + note « un tube de rouge à lèvres » | poussée lente + gros plan | — | Doc. mot clé |
 | 16 | 2:42.6 | 8.7 s (3 plans) | Madoff y occupe trois étages, à partir de 1987. Le dix-septième, le dix-huitième et le dix-neuvième. | Schéma « Trois étages, depuis 1987 » : 01 19e → 02 18e → 03 17e | poussée lente + gros plan | — | D2 |
-| 17 | 2:51.4 | 4.0 s (2 plans) | En haut, le courtage, le vrai, et son bureau. | Photo : Lipstick Building | mouvement lent + gros plan | ✗ images/traitees/lipstick-building-august-2024.jpg | Archive photo |
+| 17 | 2:51.4 | 4.0 s (2 plans) | En haut, le courtage, le vrai, et son bureau. | Photo : Lipstick Building | mouvement lent + gros plan | ✔ images/traitees/lipstick-building-august-2024.jpg | Archive photo |
 | 18 | 2:55.3 | 5.3 s (2 plans) | En bas, au dix-septième, une autre activité : la gestion de fortune. | Raccord : coffre — la gestion de fortune | bascule de point + geste + gros plan | — | D3 |
 | 19 | 3:00.6 | 4.6 s (2 plans) | Retiens bien ce dix-septième étage. C'est là que tout se passe. | Mot clé : « 17e étage » + note « c'est là que tout se passe » | poussée lente + gros plan | — | Doc. mot clé |
 | 20 | 3:05.2 | 4.2 s (2 plans) | Car en parallèle du courtage, Madoff gère l'argent de clients. | Raccord : billets — l'argent des clients | bascule de point + geste + gros plan | — | D3 |
@@ -70,7 +70,7 @@ _3:51.0 → 5:35.4 · fond papier_
 | # | Début | Durée | Phrase | Ce qu'on voit | Caméra | Médias | Code |
 |---|---|---|---|---|---|---|---|
 | 1 | 3:51.0 | 3.5 s | Qu'est-ce qui se passe vraiment au dix-septième étage ? | Ouverture : « Chapitre 3 — Le dix-septième étage », chronomètre, note « Ponzi, 1920 » | poussée lente | — | D1 |
-| 2 | 3:54.5 | 5.4 s (2 plans) | Madoff l'a dit lui-même, au tribunal. Il n'a jamais fait les investissements promis. | Photo : Tribunal fédéral de Manhattan (tirage déchiré, ombre dure) | mouvement lent + gros plan | ✗ images/traitees/moynihan-us-courthouse-from-madison-st-jeh.jpg | Archive photo + C2 |
+| 2 | 3:54.5 | 5.4 s (2 plans) | Madoff l'a dit lui-même, au tribunal. Il n'a jamais fait les investissements promis. | Photo : Tribunal fédéral de Manhattan (tirage déchiré, ombre dure) | mouvement lent + gros plan | ✔ images/traitees/moynihan-us-courthouse-from-madison-st-jeh.jpg | Archive photo + C2 |
 | 3 | 3:59.9 | 1.5 s | Il a gardé l'argent. | Raccord : coffre — il a gardé l'argent | bascule de point + geste | — | D3 |
 | 4 | 4:01.4 | 4.8 s (2 plans) | Et il a fait envoyer aux clients de faux avis d'opérations et de faux relevés. | Inventaire : Faux avis, Faux relevés | panoramique latéral + gros plan | — | D4 |
 | 5 | 4:06.2 | 6.3 s (2 plans) | Sur le papier, il applique une stratégie au nom savant : la « split strike conversion ». | Mot clé : « Split strike conversion » + note « un nom savant » | poussée lente + gros plan | — | Doc. mot clé |
@@ -139,7 +139,7 @@ _8:40.2 → 11:30.4 · fond papier_
 | 6 | 9:05.4 | 6.1 s (2 plans) | Mercredi 10 décembre 2008. Madoff réunit ses deux fils et son frère au bureau. | Heure : 10.12 (Mercredi 10 décembre 2008) — au bureau, puis l'appartement | poussée vers le cadran + gros plan | — | Doc. heure |
 | 7 | 9:11.5 | 3.5 s | Puis il emmène ses fils dans son appartement de Manhattan. | Silhouette (2) : Ses deux fils — emmenés dans son appartement | poussée lente | — | C1 |
 | 8 | 9:15.0 | 3.0 s | Là, selon la plainte, il leur avoue tout. | Document (Selon la plainte, 10.12.2008) : « Tout ça n'est qu'un grand mensonge. En gros, une pyramide de Ponzi géante.… », surligné « une pyramide de Ponzi géante » | flou → net, très gros plan | — | D5 |
-| 9 | 9:18.0 | 7.8 s (3 plans) | La gestion de fortune est une fraude. « Tout ça n'est qu'un grand mensonge. » « En gros, une pyramide de Ponzi géante. » | Extrait vidéo : Manhattan, à la tombée du jour | poussée légère + gros plan | ✗ videos/traitees/manhattan-nuit | Archive vidéo |
+| 9 | 9:18.0 | 7.8 s (3 plans) | La gestion de fortune est une fraude. « Tout ça n'est qu'un grand mensonge. » « En gros, une pyramide de Ponzi géante. » | Extrait vidéo : Manhattan, à la tombée du jour | poussée légère + gros plan | ✔ videos/traitees/manhattan-nuit | Archive vidéo |
 | 10 | 9:25.8 | 4.5 s (2 plans) | Et encore : « Je suis fini. » « Je n'ai absolument plus rien. » | Document (Selon la plainte, 10.12.2008) : « Je suis fini. Je n'ai absolument plus rien.… », surligné « absolument plus rien » | flou → net, très gros plan + gros plan | — | D5 |
 | 11 | 9:30.3 | 4.4 s (2 plans) | Il estime lui-même les pertes à au moins cinquante milliards de dollars. | Chiffre : ≥ 50 milliards $ — de pertes, selon sa propre estimation | poussée lente + gros plan | — | Doc. chiffre |
 | 12 | 9:34.7 | 3.5 s | Il lui reste, dit-il, deux à trois cents millions. | Chiffre : 200 à 300 millions $ — ce qu'il lui reste, dit-il | poussée lente | — | Doc. chiffre |
@@ -184,7 +184,7 @@ _11:30.4 → 14:19.0 · fond noir_
 | 17 | 12:45.8 | 9.3 s (3 plans) | Dans les affaires financières, les condamnés reçoivent d'habitude des lettres de soutien. De proches, d'amis, de collègues. Pour Madoff, auc | Inventaire : Proches, Amis, Collègues | panoramique latéral + gros plan | — | D4 |
 | 18 | 12:55.1 | 3.9 s (2 plans) | L'absence d'un tel soutien, dit le juge, en dit long. » | Document (Juge Denny Chin, 29.06.2009) : « L'absence d'un tel soutien en dit long.… », surligné « en dit long » | flou → net, très gros plan + gros plan | — | D5 |
 | 19 | 12:59.0 | 6.4 s (2 plans) | Le 14 juillet 2009, il arrive à la prison fédérale de Butner, en Caroline du Nord. | Carte « 14 juillet 2009 » : Manhattan → Butner | poussée vers les points + gros plan | — | D6 + C4 |
-| 20 | 13:05.4 | 6.2 s (2 plans) | Détenu numéro 61727-054. Et il n'était pas seul. | Photo : Prison fédérale de Butner | mouvement lent + gros plan | ✗ images/traitees/butner-fci.jpg | Archive photo |
+| 20 | 13:05.4 | 6.2 s (2 plans) | Détenu numéro 61727-054. Et il n'était pas seul. | Photo : Prison fédérale de Butner | mouvement lent + gros plan | ✔ images/traitees/butner-fci.jpg | Archive photo |
 | 21 | 13:11.6 | 7.1 s (2 plans) | Son frère, directeur de la conformité de la société, est condamné en 2012 à dix ans de prison. | Silhouette (1) : Son frère — condamné en 2012 à dix ans de prison | poussée lente + gros plan | — | C1 |
 | 22 | 13:18.7 | 6.2 s (2 plans) | En 2014, cinq anciens employés sont condamnés à des peines de deux ans et demi à dix ans. | Frise : 2012 son frère, 10 ans / 2014 cinq employés, 2 ans ½ à 10 ans / 2015 mort du directeur financier | panoramique latéral + gros plan | — | Doc. frise |
 | 23 | 13:24.9 | 7.4 s (3 plans) | Son directeur financier, qui avait plaidé coupable et témoigné contre eux, meurt en 2015 avant d'être condamné. | Mot clé : « Mort en 2015 » + note « avant d'être condamné » | poussée lente + gros plan | — | Doc. mot clé |
@@ -223,7 +223,7 @@ _14:19.0 → 16:33.8 · fond papier_
 | 20 | 16:14.8 | 7.8 s (3 plans) | Un homme a eu besoin de cinq minutes pour avoir un doute. Il a fallu seize ans de plaintes pour que le doute devienne une enquête. | Frise : 5 minutes pour un doute / 16 ans de plaintes / 2008 une crise mondiale | panoramique latéral + gros plan | — | Doc. frise |
 | 21 | 16:22.6 | 3.8 s (2 plans) | Et c'est une crise mondiale qui a fini par faire le travail. | Raccord : globe — la crise a fait le travail | bascule de point + geste + gros plan | — | D3 |
 | 22 | 16:26.4 | 4.1 s (2 plans) | Alors la prochaine fois qu'on te promet des gains sans jamais une mauvaise année, | Mot clé : « Jamais une mauvaise année ? » | poussée lente + gros plan | — | Doc. mot clé |
-| 23 | 16:30.5 | 3.3 s | pense au dix-septième étage du Lipstick Building. | Photo : Lipstick Building | mouvement lent | ✗ images/traitees/lipstick-building-august-2024.jpg | Archive photo |
+| 23 | 16:30.5 | 3.3 s | pense au dix-septième étage du Lipstick Building. | Photo : Lipstick Building | mouvement lent | ✔ images/traitees/lipstick-building-august-2024.jpg | Archive photo |
 
 ## Fin  
 _16:33.8 → 16:41.2 · fond papier_
@@ -238,16 +238,6 @@ _16:33.8 → 16:41.2 · fond papier_
 - Plans avec une touche collage (C1 à C4) : 17, soit **9.8 %** (limite : moins de 20 %).
 - Cercles rouges C4 : 1 (2 au plus par film).
 
-### Médias à trouver (7)
+### Médias à trouver (0)
 
-- `medias/videos/traitees/manhattan-matin`
-- `medias/images/traitees/lipstick-building-by-david-shankbone.jpg`
-- `medias/images/traitees/lipstick-building-new-york-city.jpg`
-- `medias/images/traitees/lipstick-building-august-2024.jpg`
-- `medias/images/traitees/moynihan-us-courthouse-from-madison-st-jeh.jpg`
-- `medias/videos/traitees/manhattan-nuit`
-- `medias/images/traitees/butner-fci.jpg`
-
-### Avertissements du générateur
-
-- 7 médias absents (repère « média à trouver » ou icône à la place)
+- aucun : tout est sur le disque

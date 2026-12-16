@@ -19,7 +19,7 @@ _0:02.6 → 1:11.6 · fond papier_
 | 1 | 0:02.6 | 5.8 s (2 plans) | Paris. Mardi 22 août 1911. Un peintre, Louis Béroud, | Ouverture : « Chapitre 1 — Un mur au Salon carré », chronomètre, note « 22.08.1911 » | poussée lente + gros plan | — | D1 |
 | 2 | 0:08.4 | 5.7 s (2 plans) | entre au Salon carré du Louvre avec son matériel. Il vient copier un tableau. | Silhouette (1) : Louis Béroud — peintre, venu copier un tableau | poussée lente + gros plan | — | C1 |
 | 3 | 0:14.1 | 4.7 s (2 plans) | Le plus célèbre portrait de femme du monde, d'après la presse du lendemain. | Mot clé : « Le plus célèbre portrait » + note « de femme du monde » | poussée lente + gros plan | — | Doc. mot clé |
-| 4 | 0:18.9 | 3.9 s (2 plans) | Le tableau n'est pas là. À sa place, un mur. | Photo : Le cadre vide | mouvement lent + gros plan | ✗ images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg | Archive photo |
+| 4 | 0:18.9 | 3.9 s (2 plans) | Le tableau n'est pas là. À sa place, un mur. | Photo : Le cadre vide | mouvement lent + gros plan | ✔ images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg | Archive photo |
 | 5 | 0:22.8 | 8.8 s (3 plans) | Béroud demande à un gardien. Le gardien ne s'affole pas. Au Louvre, des photographes sont autorisés à emporter les œuvres pour les prendre e | Raccord : oeil — le gardien ne s'affole pas | bascule de point + geste + gros plan | — | D3 |
 | 6 | 0:31.6 | 5.0 s (2 plans) | La Joconde doit être chez eux. Elle va revenir. Elle ne revient pas. | Mot clé : « Chez les photographes » + note « elle va revenir » | poussée lente + gros plan | — | Doc. mot clé |
 | 7 | 0:36.6 | 3.2 s | Dans l'après-midi, la police ferme le musée. | Heure : 22.08 (Mardi 22 août 1911) — après-midi : le musée fermé | poussée vers le cadran | — | Doc. heure |
@@ -63,7 +63,7 @@ _3:14.7 → 5:25.9 · fond papier_
 |---|---|---|---|---|---|---|---|
 | 1 | 3:14.7 | 6.9 s (2 plans) | Vincenzo Peruggia est né en 1881 en Lombardie, près du lac Majeur. | Ouverture : « Chapitre 3 — L'ancien vitrier », chronomètre, note « 1881 » | poussée lente + gros plan | — | D1 |
 | 2 | 3:21.6 | 4.5 s (2 plans) | Il part travailler en France. Il est vitrier, peintre décorateur. | Carte « De la Lombardie à Paris » : Lac Majeur → Paris ; zones : France, Italy, Switzerland | poussée vers les points + gros plan | — | D6 |
-| 3 | 3:26.1 | 4.4 s (2 plans) | Il s'installe à Paris. Et il a un détail intéressant sur son CV. | Photo : Vincenzo Peruggia | mouvement lent + gros plan | ✗ images/traitees/excelsior-vincenzo-peruggia-vol-de-la-joconde-mona.jpg | Archive photo |
+| 3 | 3:26.1 | 4.4 s (2 plans) | Il s'installe à Paris. Et il a un détail intéressant sur son CV. | Photo : Vincenzo Peruggia | mouvement lent + gros plan | ✔ images/traitees/excelsior-vincenzo-peruggia-vol-de-la-joconde-mona.jpg | Archive photo |
 | 4 | 3:30.4 | 4.9 s (2 plans) | Il a travaillé au Louvre, pour une entreprise chargée de mettre les tableaux sous | Raccord : grille — mettre les tableaux sous verre | bascule de point + geste + gros plan | — | D3 |
 | 5 | 3:35.3 | 5.6 s (2 plans) | verre. Parmi eux, la Joconde. L'homme qui va la voler a aidé à la protéger. | Mot clé : « La Joconde » + note « il a aidé à la protéger » | poussée lente + gros plan | — | Doc. mot clé |
 | 6 | 3:40.9 | 5.0 s (2 plans) | Ce travail lui a appris comment on circule dans le Louvre quand on n'est pas un visiteur. | Raccord : cle — circuler sans être visiteur | bascule de point + geste + gros plan | — | D3 |
@@ -138,7 +138,7 @@ _7:20.8 → 10:15.6 · fond papier_
 | 21 | 9:38.4 | 6.8 s (2 plans) | 29 août, le Louvre a rouvert. Et là, il se passe quelque chose que personne n'avait prévu. | Heure : 29.08 (29 août 1911) — le Louvre rouvre | poussée vers le cadran + gros plan | — | Doc. heure |
 | 22 | 9:45.3 | 5.5 s (2 plans) | Les visiteurs se pressent au Salon carré. Pour regarder quoi ? La place vide. | Raccord : oeil — pour regarder quoi ? | bascule de point + geste + gros plan | — | D3 |
 | 23 | 9:50.7 | 2.8 s | Des milliers de gens viennent voir un mur. | Mot clé : « Un mur vide » + note « des milliers de gens » | poussée lente | — | Doc. mot clé |
-| 24 | 9:53.5 | 14.7 s (5 plans) | Le mur vide devient une attraction. On vient le voir comme on viendrait voir le tableau. On en parle comme d'une œuvre. Une absence, qu'on f | Photo : Le cadre vide (tirage déchiré, ombre dure) | mouvement lent + gros plan | ✗ images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg | Archive photo + C2 |
+| 24 | 9:53.5 | 14.7 s (5 plans) | Le mur vide devient une attraction. On vient le voir comme on viendrait voir le tableau. On en parle comme d'une œuvre. Une absence, qu'on f | Photo : Le cadre vide (tirage déchiré, ombre dure) | mouvement lent + gros plan | ✔ images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg | Archive photo + C2 |
 | 25 | 10:08.2 | 7.4 s (3 plans) | Dans une chambre du dixième arrondissement. Caché dans une malle à double fond. Il va y rester plus de deux ans. | Inventaire : Une malle, La Joconde | panoramique latéral + gros plan | — | D4 |
 
 ## Chapitre 6 — Florence, décembre 1913  
@@ -155,7 +155,7 @@ _10:15.6 → 13:05.6 · fond noir_
 | 7 | 10:40.7 | 4.7 s (2 plans) | À la mi-décembre 1913, Peruggia arrive à Florence. | Carte « Mi-décembre 1913 » : Paris → Florence ; zones : France, Italy, Switzerland | poussée vers les points + gros plan | — | D6 + C4 |
 | 8 | 10:45.4 | 2.5 s | Il prend une chambre à l'hôtel Tripoli. | Mot clé : « Hôtel Tripoli » + note « une chambre » | poussée lente | — | Doc. mot clé |
 | 9 | 10:47.9 | 5.6 s (2 plans) | Il montre le tableau à Geri et à Poggi. Poggi l'emporte aux Offices pour l'examiner. | Schéma « Florence, décembre 1913 » : 01 Hôtel Tripoli → 02 Les Offices → 03 L'hôtel | poussée lente + gros plan | — | D2 |
-| 10 | 10:53.6 | 4.0 s (2 plans) | Ensuite, la police vient chercher Peruggia à son hôtel. | Photo : Vincenzo Peruggia | mouvement lent + gros plan | ✗ images/traitees/excelsior-vincenzo-peruggia-vol-de-la-joconde-mona.jpg | Archive photo |
+| 10 | 10:53.6 | 4.0 s (2 plans) | Ensuite, la police vient chercher Peruggia à son hôtel. | Photo : Vincenzo Peruggia | mouvement lent + gros plan | ✔ images/traitees/excelsior-vincenzo-peruggia-vol-de-la-joconde-mona.jpg | Archive photo |
 | 11 | 10:57.6 | 7.9 s (3 plans) | Imaginez la scène, sans rien y ajouter. Deux spécialistes florentins devant un panneau de bois apporté par un inconnu. | Silhouette (2) : Deux spécialistes florentins — Geri et Poggi | poussée lente + gros plan | — | C1 |
 | 12 | 11:05.4 | 6.6 s (2 plans) | Le tableau le plus recherché du monde, qui a échappé deux ans à la police française, est posé devant eux. | Raccord : tableau — le plus recherché du monde | bascule de point + geste + gros plan | — | D3 |
 | 13 | 11:12.0 | 4.2 s (2 plans) | C'est la vraie Joconde. Peruggia a une explication. | Mot clé : « La vraie Joconde » | poussée lente + gros plan | — | Doc. mot clé |
@@ -195,14 +195,14 @@ _13:05.6 → 14:54.4 · fond papier_
 | 12 | 14:07.0 | 6.6 s (2 plans) | puis il l'a proposé à un antiquaire, qui a aussitôt prévenu un musée. Et la police, dans tout ça ? | Raccord : lettre — un antiquaire prévient un musée | bascule de point + geste + gros plan | — | D3 |
 | 13 | 14:13.6 | 4.7 s (2 plans) | Elle avait ses empreintes. Elle avait sa photo. Elle avait son nom dans ses fichiers. | Inventaire : Ses empreintes, Sa photo, Son nom | panoramique latéral + gros plan | — | D4 |
 | 14 | 14:18.2 | 7.4 s (3 plans) | Elle ne l'a jamais trouvé. C'est lui qui est venu se présenter, tableau en main, à un antiquaire qui a prévenu un musée. | Mot clé : « Jamais trouvé » | poussée lente + gros plan | — | Doc. mot clé |
-| 15 | 14:25.6 | 4.8 s (2 plans) | Quant à Peruggia, il a obtenu exactement l'inverse de ce qu'il voulait. | Photo : Vincenzo Peruggia | mouvement lent + gros plan | ✗ images/traitees/excelsior-vincenzo-peruggia-vol-de-la-joconde-mona.jpg | Archive photo |
+| 15 | 14:25.6 | 4.8 s (2 plans) | Quant à Peruggia, il a obtenu exactement l'inverse de ce qu'il voulait. | Photo : Vincenzo Peruggia | mouvement lent + gros plan | ✔ images/traitees/excelsior-vincenzo-peruggia-vol-de-la-joconde-mona.jpg | Archive photo |
 | 16 | 14:30.4 | 2.1 s | Il voulait l'enlever au Louvre. | Bande rouge : « Il voulait l'enlever au Louvre. Il en a fait la star du Louvre. » | poussée lente | — | C3 |
-| 17 | 14:32.5 | 2.3 s | Il en a fait la star du Louvre. | Extrait vidéo : La salle de la Joconde | poussée légère | ✗ videos/traitees/salle-joconde-2013 | Archive vidéo |
-| 18 | 14:34.8 | 6.8 s (2 plans) | Pendant deux ans, le monde entier a parlé d'elle, et des milliers de gens sont venus regarder un mur vide. | Photo : Le cadre vide | mouvement lent + gros plan | ✗ images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg | Archive photo |
+| 17 | 14:32.5 | 2.3 s | Il en a fait la star du Louvre. | Extrait vidéo : La salle de la Joconde | poussée légère | ✔ videos/traitees/salle-joconde-2013 | Archive vidéo |
+| 18 | 14:34.8 | 6.8 s (2 plans) | Pendant deux ans, le monde entier a parlé d'elle, et des milliers de gens sont venus regarder un mur vide. | Photo : Le cadre vide | mouvement lent + gros plan | ✔ images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg | Archive photo |
 | 19 | 14:41.6 | 4.1 s (2 plans) | Le Louvre n'avait jamais eu de meilleure campagne de publicité. | Mot clé : « Campagne de publicité » + note « jamais meilleure » | poussée lente + gros plan | — | Doc. mot clé |
 | 20 | 14:45.7 | 4.1 s (2 plans) | Cent quatorze ans plus tard, le 19 octobre 2025, Louvre | Chiffre : 114 ans — plus tard | poussée lente + gros plan | — | Doc. chiffre |
 | 21 | 14:49.8 | 2.4 s | le est de nouveau cambriolé. c'est | Heure : 2025 (19 octobre 2025) — le Louvre de nouveau cambriolé | poussée vers le cadran | — | Doc. heure |
-| 22 | 14:52.2 | 2.2 s | Mais une autre pièce du dossier. | Extrait vidéo : Galerie d'Apollon | poussée légère | ✗ videos/traitees/galerie-apollon-video | Archive vidéo |
+| 22 | 14:52.2 | 2.2 s | Mais une autre pièce du dossier. | Extrait vidéo : Galerie d'Apollon | poussée légère | ✔ videos/traitees/galerie-apollon-video | Archive vidéo |
 
 ## Fin  
 _14:54.4 → 15:01.7 · fond papier_
@@ -217,13 +217,6 @@ _14:54.4 → 15:01.7 · fond papier_
 - Plans avec une touche collage (C1 à C4) : 16, soit **10.5 %** (limite : moins de 20 %).
 - Cercles rouges C4 : 1 (2 au plus par film).
 
-### Médias à trouver (4)
+### Médias à trouver (0)
 
-- `medias/images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg`
-- `medias/images/traitees/excelsior-vincenzo-peruggia-vol-de-la-joconde-mona.jpg`
-- `medias/videos/traitees/salle-joconde-2013`
-- `medias/videos/traitees/galerie-apollon-video`
-
-### Avertissements du générateur
-
-- 4 médias absents (repère « média à trouver » ou icône à la place)
+- aucun : tout est sur le disque

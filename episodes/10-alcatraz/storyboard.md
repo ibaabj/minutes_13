@@ -139,12 +139,12 @@ _8:28.5 → 11:05.0 · fond papier_
 | 12 | 9:33.1 | 10.6 s (3 plans) | Le FBI l'examine, et conclut à un canular : la signature de Clarence a probablement été imitée. Ce ne sera pas le dernier message attribué a | Mot clé : « Canular » + note « signature de Clarence imitée » | poussée lente + gros plan | — | Doc. mot clé |
 | 13 | 9:43.7 | 6.3 s (2 plans) | Puis, le 17 juillet 1962, un cargo norvégien signale un corps qui flotte | Heure : 17 juillet (17 juillet 1962) — un cargo norvégien | poussée vers le cadran + gros plan | — | Doc. heure |
 | 14 | 9:50.0 | 2.2 s | au large du Golden Gate. | Carte « Au large du Golden Gate » : Alcatraz → Golden Gate | poussée vers les points | — | D6 |
-| 15 | 9:52.3 | 3.1 s | Il porte un pantalon semblable à ceux de la prison. | Extrait vidéo : Le Golden Gate en construction | poussée légère | ✗ videos/traitees/golden-gate-1936 | Archive vidéo |
+| 15 | 9:52.3 | 3.1 s | Il porte un pantalon semblable à ceux de la prison. | Extrait vidéo : Le Golden Gate en construction | poussée légère | ✔ videos/traitees/golden-gate-1936 | Archive vidéo |
 | 16 | 9:55.4 | 4.3 s (2 plans) | Le corps n'est pas récupéré. Il ne sera jamais identifié. | Mot clé : « Jamais identifié » | poussée lente + gros plan | — | Doc. mot clé |
 | 17 | 9:59.7 | 5.3 s (2 plans) | L'enquête tourne en rond. Et pendant ce temps, Alcatraz vit ses derniers mois. | Raccord : loupe — l'enquête tourne en rond | bascule de point + geste + gros plan | — | D3 |
 | 18 | 10:05.0 | 8.4 s (3 plans) | Le 16 décembre 1962, un autre détenu, John Paul Scott, s'évade par une fenêtre des cuisines. | Silhouette (1) : John Paul Scott — détenu, 16 décembre 1962 | poussée lente + gros plan | — | C1 |
 | 19 | 10:13.4 | 3.5 s | Lui atteint la côte, au pied du Golden Gate. | Mot clé : « Hypothermie » + note « repris aussitôt » | poussée lente | — | Doc. mot clé |
-| 20 | 10:16.9 | 2.1 s | Épuisé. En hypothermie. | Extrait vidéo : Le Golden Gate | poussée légère | ✗ videos/traitees/golden-gate-2017 | Archive vidéo |
+| 20 | 10:16.9 | 2.1 s | Épuisé. En hypothermie. | Extrait vidéo : Le Golden Gate | poussée légère | ✔ videos/traitees/golden-gate-2017 | Archive vidéo |
 | 21 | 10:19.0 | 8.7 s (3 plans) | Il est repris aussitôt. C'est le seul détenu connu à avoir rejoint la terre à la nage. Et il n'est pas allé plus loin que la plage. | Chiffre : 1 seul détenu — connu pour avoir rejoint la terre à la nage | poussée lente + gros plan | — | Doc. chiffre |
 | 22 | 10:27.6 | 10.6 s (3 plans) | En juillet 1962, l'Associated Press annonce que le ministre de la Justice, Robert Kennedy, veut fermer Alcatraz. Pour des raisons de coût. | Mot clé : « Fermer Alcatraz » + note « Robert Kennedy, ministre de la Justice » | poussée lente + gros plan | — | Doc. mot clé |
 | 23 | 10:38.3 | 6.1 s (2 plans) | Le directeur des prisons fédérales avance alors un chiffre : treize dollars par jour et par détenu. | Chiffre : 13 $ par jour — par détenu, selon le directeur | poussée lente + gros plan | — | Doc. chiffre |
@@ -229,11 +229,6 @@ _16:18.0 → 16:25.3 · fond papier_
 - Plans avec une touche collage (C1 à C4) : 17, soit **10.3 %** (limite : moins de 20 %).
 - Cercles rouges C4 : 2 (2 au plus par film).
 
-### Médias à trouver (2)
+### Médias à trouver (0)
 
-- `medias/videos/traitees/golden-gate-1936`
-- `medias/videos/traitees/golden-gate-2017`
-
-### Avertissements du générateur
-
-- 2 médias absents (repère « média à trouver » ou icône à la place)
+- aucun : tout est sur le disque

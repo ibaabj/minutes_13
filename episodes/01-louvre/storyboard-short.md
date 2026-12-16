@@ -12,7 +12,7 @@ _0:00.0 → 1:01.7 · fond papier_
 | 1 | 0:00.0 | 2.7 s | Huit bijoux de la Couronne de France. | Photo : Bijoux de la Couronne | mouvement lent | ✔ images/traitees/vitrine-joyaux-couronne.jpg | Archive photo |
 | 2 | 0:02.7 | 3.1 s | Volés en huit minutes. En plein jour. | Chiffre : 8 minutes — en plein jour | poussée lente | — | Doc. chiffre |
 | 3 | 0:05.9 | 4.9 s (2 plans) | Dimanche 19 octobre 2025. Le Louvre vient d'ouvrir. camion-nacelle | Heure : 9 h 30 (Dimanche 19 octobre 2025) — musée du Louvre | poussée vers le cadran + gros plan | — | Doc. heure |
-| 4 | 0:10.7 | 4.8 s (2 plans) | Dehors, côté Seine, un se met en place au pied de la façade. gilets | Photo : Le Louvre, côté Seine | mouvement lent + gros plan | ✗ images/traitees/facade-louvre-seine.jpg | Archive photo |
+| 4 | 0:10.7 | 4.8 s (2 plans) | Dehors, côté Seine, un se met en place au pied de la façade. gilets | Photo : Le Louvre, côté Seine | mouvement lent + gros plan | ✔ images/traitees/facade-louvre-seine.jpg | Archive photo |
 | 5 | 0:15.5 | 4.2 s (2 plans) | Deux hommes en de chantier montent jusqu'au balcon de la galerie d'Apollon. | Silhouette (2) : Deux hommes — gilets de chantier | poussée lente + gros plan | — | C1 |
 | 6 | 0:19.7 | 4.1 s (2 plans) | Ils forcent la porte-fenêtre, fracturent deux vitrines, et repartent en | Raccord : cadenas | bascule de point + geste + gros plan | — | D3 |
 | 7 | 0:23.8 | 3.8 s (2 plans) | scooter avec des joyaux estimés à quatre-vingt-huit millions d'euros. | Chiffre : 88 M€ — estimation du musée | poussée lente + gros plan | — | Doc. chiffre |
@@ -31,10 +31,6 @@ _0:00.0 → 1:01.7 · fond papier_
 - Plans avec une touche collage (C1 à C4) : 1, soit **6.7 %** (limite : moins de 20 %).
 - Cercles rouges C4 : 0 (2 au plus par film).
 
-### Médias à trouver (1)
+### Médias à trouver (0)
 
-- `medias/images/traitees/facade-louvre-seine.jpg`
-
-### Avertissements du générateur
-
-- 1 médias absents (repère « média à trouver » ou icône à la place)
+- aucun : tout est sur le disque

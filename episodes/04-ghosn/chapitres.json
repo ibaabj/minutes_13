@@ -18,7 +18,7 @@
    "nom": "ch1",
    "fichier": "scenes/ch1.html",
    "de": 85,
-   "a": 2280,
+   "a": 2282,
    "chapitre": 1,
    "titre": "Beyrouth, 30 décembre",
    "debut_s": 2.83
@@ -26,65 +26,65 @@
   {
    "nom": "ch2",
    "fichier": "scenes/ch2.html",
-   "de": 2280,
-   "a": 7314,
+   "de": 2282,
+   "a": 7313,
    "chapitre": 2,
    "titre": "Le cost killer",
-   "debut_s": 76
+   "debut_s": 76.07
   },
   {
    "nom": "ch3",
    "fichier": "scenes/ch3.html",
-   "de": 7314,
-   "a": 12675,
+   "de": 7313,
+   "a": 12677,
    "chapitre": 3,
    "titre": "Sous caution",
-   "debut_s": 243.8
+   "debut_s": 243.77
   },
   {
    "nom": "ch4",
    "fichier": "scenes/ch4.html",
-   "de": 12675,
-   "a": 16427,
+   "de": 12677,
+   "a": 16422,
    "chapitre": 4,
    "titre": "Le 29 décembre",
-   "debut_s": 422.5
+   "debut_s": 422.57
   },
   {
    "nom": "ch5",
    "fichier": "scenes/ch5.html",
-   "de": 16427,
-   "a": 20619,
+   "de": 16422,
+   "a": 20618,
    "chapitre": 5,
    "titre": "Les complices",
-   "debut_s": 547.57
+   "debut_s": 547.4
   },
   {
    "nom": "ch6",
    "fichier": "scenes/ch6.html",
-   "de": 20619,
-   "a": 25519,
+   "de": 20618,
+   "a": 25521,
    "chapitre": 6,
    "titre": "Pas de verdict",
-   "debut_s": 687.3
+   "debut_s": 687.27
   },
   {
    "nom": "ch7",
    "fichier": "scenes/ch7.html",
-   "de": 25519,
-   "a": 28541,
+   "de": 25521,
+   "a": 28570,
    "chapitre": 7,
    "titre": "La facture",
-   "debut_s": 850.63
+   "debut_s": 850.7
   },
   {
    "nom": "fin",
    "fichier": "scenes/fin.html",
-   "de": 28541,
+   "de": 28570,
    "a": 28790,
    "chapitre": null,
    "titre": null,
-   "debut_s": 951.37
+   "debut_s": 952.33
   }
  ]
 }

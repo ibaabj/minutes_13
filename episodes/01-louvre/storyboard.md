@@ -18,10 +18,10 @@ _0:02.9 → 1:07.7 · fond papier_
 |---|---|---|---|---|---|---|---|
 | 1 | 0:02.9 | 4.5 s (2 plans) | Dimanche 19 octobre 2025. Neuf heures du matin. | Ouverture : « Chapitre 1 — Un dimanche matin », chronomètre, note « 19.10.2025 » | poussée lente + gros plan | — | D1 |
 | 2 | 0:07.4 | 3.8 s (2 plans) | Le musée le plus visité du monde ouvre ses portes. | Heure : 9 h 00 (Dimanche 19 octobre 2025) — ouverture du Louvre | poussée vers le cadran + gros plan | — | Doc. heure |
-| 3 | 0:11.2 | 3.8 s (2 plans) | Disons que tu es agent de surveillance au Louvre ce matin-là. | Photo : Musée du Louvre | mouvement lent + gros plan | ✗ images/traitees/louvre-pyramide.jpg | Archive photo |
-| 4 | 0:15.0 | 1.9 s | Les premiers visiteurs entrent. | Photo : Le Louvre | mouvement lent | ✗ images/traitees/louvre-grande-galerie.jpg | Archive photo |
+| 3 | 0:11.2 | 3.8 s (2 plans) | Disons que tu es agent de surveillance au Louvre ce matin-là. | Photo : Musée du Louvre | mouvement lent + gros plan | ✔ images/traitees/louvre-pyramide.jpg | Archive photo |
+| 4 | 0:15.0 | 1.9 s | Les premiers visiteurs entrent. | Photo : Le Louvre | mouvement lent | ✔ images/traitees/louvre-grande-galerie.jpg | Archive photo |
 | 5 | 0:16.9 | 5.4 s (2 plans) | Certains filent vers la Joconde. D'autres prennent leur temps. Une journée comme les autres. | Photo : La Joconde | mouvement lent + gros plan | ✔ images/traitees/joconde.jpg | Archive photo |
-| 6 | 0:22.4 | 5.7 s (2 plans) | Sauf que dehors, côté Seine, un camion vient de se mettre en place au pied de la façade. | Extrait vidéo : La Seine, au pont des Arts | poussée légère + gros plan | ✗ videos/traitees/seine-louvre-2022 | Archive vidéo |
+| 6 | 0:22.4 | 5.7 s (2 plans) | Sauf que dehors, côté Seine, un camion vient de se mettre en place au pied de la façade. | Extrait vidéo : La Seine, au pont des Arts | poussée légère + gros plan | ✔ videos/traitees/seine-louvre-2022 | Archive vidéo |
 | 7 | 0:28.0 | 4.6 s (2 plans) | Un camion avec une nacelle, une plateforme qui monte le long des murs. | Mot clé : « Camion-nacelle » + note « plateforme qui monte » | poussée lente + gros plan | — | Doc. mot clé |
 | 8 | 0:32.7 | 8.1 s (3 plans) | À bord, deux hommes en gilets de chantier. À Paris, des ouvriers devant un monument, c'est presque du mobilier urbain. | Silhouette (2) : Deux hommes — en gilets de chantier | poussée lente + gros plan | — | C1 |
 | 9 | 0:40.7 | 2.9 s | Vers neuf heures trente, la nacelle monte. | Heure : 9 h 30 (19.10.2025) — la nacelle monte | poussée vers le cadran | — | Doc. heure |
@@ -37,31 +37,31 @@ _1:07.7 → 4:45.7 · fond noir_
 | # | Début | Durée | Phrase | Ce qu'on voit | Caméra | Médias | Code |
 |---|---|---|---|---|---|---|---|
 | 1 | 1:07.7 | 5.7 s (2 plans) | Pour comprendre ce qui s'est passé, il faut d'abord comprendre où ça s'est passé. | Ouverture : « Chapitre 2 — La galerie d'Apollon », chronomètre, note « 1661 » | poussée lente + gros plan | — | D1 |
-| 2 | 1:13.3 | 8.3 s (3 plans) | Au premier étage du Louvre, dans l'aile Denon, il y a une salle qui ressemble à l'intérieur d'un écrin. La galerie d'Apollon. | Photo : Galerie d'Apollon | mouvement lent + gros plan | ✗ images/traitees/galerie-apollon.jpg | Archive photo |
+| 2 | 1:13.3 | 8.3 s (3 plans) | Au premier étage du Louvre, dans l'aile Denon, il y a une salle qui ressemble à l'intérieur d'un écrin. La galerie d'Apollon. | Photo : Galerie d'Apollon | mouvement lent + gros plan | ✔ images/traitees/galerie-apollon.jpg | Archive photo |
 | 3 | 1:21.6 | 4.4 s (2 plans) | Après un incendie, en 1661, Louis XIV la | Frise : 1661 incendie, reconstruction / XIXe s. Delacroix peint le plafond / 1887 les diamants de la Couronne | panoramique latéral + gros plan | — | Doc. frise |
-| 4 | 1:26.0 | 11.0 s (4 plans) | fait reconstruire. L'architecte Le Vau et le peintre Le Brun imaginent un décor à la gloire du Soleil. Puis le chantier traîne. Pendant près | Photo : Le décor de la galerie | mouvement lent + gros plan | ✗ images/traitees/apollon-plafond.jpg | Archive photo |
-| 5 | 1:37.0 | 6.3 s (2 plans) | Il faut attendre le milieu du dix-neuvième siècle pour que Delacroix peigne enfin le centre du plafond. | Photo : Eugène Delacroix | mouvement lent + gros plan | ✗ images/traitees/delacroix-apollon.jpg | Archive photo |
+| 4 | 1:26.0 | 11.0 s (4 plans) | fait reconstruire. L'architecte Le Vau et le peintre Le Brun imaginent un décor à la gloire du Soleil. Puis le chantier traîne. Pendant près | Photo : Le décor de la galerie | mouvement lent + gros plan | ✔ images/traitees/apollon-plafond.jpg | Archive photo |
+| 5 | 1:37.0 | 6.3 s (2 plans) | Il faut attendre le milieu du dix-neuvième siècle pour que Delacroix peigne enfin le centre du plafond. | Photo : Eugène Delacroix | mouvement lent + gros plan | ✔ images/traitees/delacroix-apollon.jpg | Archive photo |
 | 6 | 1:43.3 | 12.2 s (4 plans) | Depuis 1887, cette galerie abrite les diamants de la Couronne. Enfin, ce qu'il en reste. Cette année-là, la Troisième République vend aux en | Mot clé : « Vente de 1887 » + note « presque tout est vendu » | poussée lente + gros plan | — | Doc. mot clé |
-| 7 | 1:55.5 | 3.8 s (2 plans) | Elle garde quelques pièces, dont la plus célèbre : le Régent, | Photo : Le Régent | mouvement lent + gros plan | ✗ images/traitees/regent.jpg | Archive photo |
+| 7 | 1:55.5 | 3.8 s (2 plans) | Elle garde quelques pièces, dont la plus célèbre : le Régent, | Photo : Le Régent | mouvement lent + gros plan | ✔ images/traitees/regent.jpg | Archive photo |
 | 8 | 1:59.4 | 2.9 s | un diamant d'environ cent quarante carats. | Chiffre : ≈ 140 carats — le Régent | poussée lente | — | Doc. chiffre |
 | 9 | 2:02.2 | 7.0 s (2 plans) | Depuis, le Louvre rachète les bijoux quand ils réapparaissent. Un par un. Parfois un siècle plus tard. | Raccord : diamant — rachetés un par un | bascule de point + geste + gros plan | — | D3 |
-| 10 | 2:09.2 | 12.5 s (4 plans) | Le 19 octobre 2025, il y a donc là le Régent. Le Sancy, un diamant d'environ cinquante-cinq carats. Et les parures des reines et des impérat | Inventaire : Le Régent, Le Sancy, Parures | panoramique latéral + gros plan | ✔ images/traitees/regent-objet.png<br>✗ images/traitees/sancy.png | D4 |
+| 10 | 2:09.2 | 12.5 s (4 plans) | Le 19 octobre 2025, il y a donc là le Régent. Le Sancy, un diamant d'environ cinquante-cinq carats. Et les parures des reines et des impérat | Inventaire : Le Régent, Le Sancy, Parures | panoramique latéral + gros plan | ✔ images/traitees/regent-objet.png<br>✔ images/traitees/sancy.png | D4 |
 | 11 | 2:21.7 | 15.0 s (5 plans) | Il y a la parure d'émeraudes que Napoléon offre à sa deuxième épouse, Marie-Louise, pour leur mariage, en 1810. Le Louvre en a racheté le co | Photo : Parure d'émeraudes | mouvement lent + gros plan | ✔ images/traitees/emeraudes-collier.png | Archive photo |
 | 12 | 2:36.7 | 9.6 s (3 plans) | Il y a la parure de saphirs des reines Hortense et Marie-Amélie. Elle est restée dans la famille d'Orléans jusqu'en 1985, quand le Louvre l' | Photo : Parure de saphirs | mouvement lent + gros plan | ✔ images/traitees/saphirs-collier.png | Archive photo |
-| 13 | 2:46.3 | 4.9 s (2 plans) | Et il y a les bijoux de l'impératrice Eugénie, la femme de Napoléon III. | Photo : L'impératrice Eugénie | mouvement lent + gros plan | ✗ images/traitees/eugenie-portrait.jpg | Archive photo |
+| 13 | 2:46.3 | 4.9 s (2 plans) | Et il y a les bijoux de l'impératrice Eugénie, la femme de Napoléon III. | Photo : L'impératrice Eugénie | mouvement lent + gros plan | ✔ images/traitees/eugenie-portrait.jpg | Archive photo |
 | 14 | 2:51.3 | 7.7 s (3 plans) | Un diadème de deux cent douze perles et de près de deux mille diamants, revenu au Louvre en 1992. | Chiffre : 212 perles — et près de 2 000 diamants | poussée lente + gros plan | — | Doc. chiffre |
 | 15 | 2:59.0 | 8.9 s (3 plans) | Une immense broche en forme de nœud, couverte de milliers de diamants. Vendue en 1887, elle est partie jusqu'à New York. | Inventaire : Grand nœud de corsage | panoramique latéral + gros plan | — | D4 |
 | 16 | 3:07.9 | 5.1 s (2 plans) | Le Louvre l'a rachetée en 2008, pour six millions sept cent vingt mille euros. | Chiffre : 6720000 € — racheté par le Louvre en 2008 | poussée lente + gros plan | — | Doc. chiffre |
 | 17 | 3:13.0 | 3.0 s | Et enfin, la couronne de l'impératrice. | Inventaire : Couronne d'Eugénie | panoramique latéral | — | D4 |
 | 18 | 3:16.1 | 15.2 s (5 plans) | Cinquante-six émeraudes, huit aigles d'or, et plus de mille trois cents diamants. Elle est entrée au Louvre en 1988, grâce à un mécène. Ces  | Chiffre : + de 1300 diamants — 56 émeraudes, 8 aigles d'or | poussée lente + gros plan | — | Doc. chiffre |
 | 19 | 3:31.3 | 2.2 s | Ils ont même déjà été volés. | Frise : 1792 le Garde-Meuble pillé / 1793 le Régent retrouvé / 1976 l'épée de Charles X | panoramique latéral | — | Doc. frise |
-| 20 | 3:33.5 | 12.9 s (4 plans) | En septembre 1792, des pillards vident pendant plusieurs nuits le Garde-Meuble, où sont gardés les diamants de la Couronne. Le Régent est re | Photo : Le Garde-Meuble | mouvement lent + gros plan | ✗ images/traitees/garde-meuble.jpg | Archive photo |
+| 20 | 3:33.5 | 12.9 s (4 plans) | En septembre 1792, des pillards vident pendant plusieurs nuits le Garde-Meuble, où sont gardés les diamants de la Couronne. Le Régent est re | Photo : Le Garde-Meuble | mouvement lent + gros plan | ✔ images/traitees/garde-meuble.jpg | Archive photo |
 | 21 | 3:46.4 | 10.2 s (3 plans) | Et en 1976, dans cette même galerie d'Apollon, des voleurs emportent l'épée du sacre de Charles X. Elle n'a jamais été retrouvée. | Mot clé : « L'épée du sacre » + note « jamais retrouvée » | poussée lente + gros plan | — | Doc. mot clé |
 | 22 | 3:56.6 | 6.7 s (2 plans) | Autrement dit, ce n'est pas la première fois que cette galerie attire des visiteurs qui n'ont pas l'intention de payer leur billet. | Raccord : porte | bascule de point + geste + gros plan | — | D3 |
 | 23 | 4:03.3 | 11.5 s (4 plans) | Et il y a un détail que presque personne ne connaissait avant le vol. En 2018, la maison de joaillerie Van Cleef et Arpels réalise un audit  | Mot clé : « Van Cleef & Arpels » | poussée lente + gros plan | — | Doc. mot clé |
 | 24 | 4:14.8 | 11.0 s (4 plans) | Selon Le Monde, ce rapport désigne le balcon côté Seine comme l'un des plus grands points faibles. Et il évoque un risque très précis : une  | Schéma « Audit 2018, selon Le Monde » : 01 Balcon côté Seine → 02 Nacelle | poussée lente + gros plan | — | D2 |
 | 25 | 4:25.8 | 16.7 s (5 plans) | Après cet audit, le musée change ses vitrines. Mais selon l'inspection du ministère de la Culture, la porte-fenêtre du balcon, elle, n'est g | Frise : 2018 audit / ensuite nouvelles vitrines / 2021 nouvelle direction / oct. 2025 rapport découvert après le vol | panoramique latéral + gros plan | — | Doc. frise |
-| 26 | 4:42.5 | 3.2 s | Retiens bien ce balcon. Il va compter. | Photo : Le Louvre, côté Seine | mouvement lent | ✗ images/traitees/quai-francois-mitterrand.jpg | Archive photo + C4 |
+| 26 | 4:42.5 | 3.2 s | Retiens bien ce balcon. Il va compter. | Photo : Le Louvre, côté Seine | mouvement lent | ✔ images/traitees/quai-francois-mitterrand.jpg | Archive photo + C4 |
 
 ## Chapitre 3 — Le plan  
 _4:45.7 → 7:30.0 · fond papier_
@@ -97,11 +97,11 @@ _7:30.0 → 10:10.0 · fond noir_
 | # | Début | Durée | Phrase | Ce qu'on voit | Caméra | Médias | Code |
 |---|---|---|---|---|---|---|---|
 | 1 | 7:30.0 | 3.8 s (2 plans) | Dimanche 19 octobre, neuf heures trente. | Ouverture : « Chapitre 4 — Huit minutes », chronomètre, note « 9 h 34 » | poussée lente + gros plan | — | D1 |
-| 2 | 7:33.8 | 3.9 s (2 plans) | Le camion est en place sur le quai, au pied de la galerie d'Apollon. | Photo : Le quai | mouvement lent + gros plan | ✗ images/traitees/facade-louvre-seine.jpg | Archive photo |
+| 2 | 7:33.8 | 3.9 s (2 plans) | Le camion est en place sur le quai, au pied de la galerie d'Apollon. | Photo : Le quai | mouvement lent + gros plan | ✔ images/traitees/facade-louvre-seine.jpg | Archive photo |
 | 3 | 7:37.7 | 6.7 s (2 plans) | La nacelle monte jusqu'au balcon du premier étage. Dans le panier, deux hommes, le visage masqué. | Schéma « 19 octobre 2025 » : 01 Nacelle → 02 Galerie → 03 Vitrines → 04 Fuite | poussée lente + gros plan | — | D2 |
 | 4 | 7:44.4 | 5.6 s (2 plans) | Ils attaquent la porte-fenêtre à la disqueuse. Neuf heures trente-quatre : ils sont dans la galerie. | Heure : 9 h 34 (19.10.2025) — dans la galerie | poussée vers le cadran + gros plan | — | Doc. heure |
 | 5 | 7:50.0 | 5.1 s (2 plans) | Selon la présidente du Louvre, l'alarme de la porte-fenêtre se déclenche à ce moment-là. | Mot clé : « Alarme » + note « porte-fenêtre » | poussée lente + gros plan | — | Doc. mot clé |
-| 6 | 7:55.1 | 3.9 s (2 plans) | À l'intérieur, il y a des visiteurs. Et des agents. | Extrait vidéo : Galerie d'Apollon | poussée légère + gros plan | ✗ videos/traitees/galerie-apollon-video | Archive vidéo |
+| 6 | 7:55.1 | 3.9 s (2 plans) | À l'intérieur, il y a des visiteurs. Et des agents. | Extrait vidéo : Galerie d'Apollon | poussée légère + gros plan | ✔ videos/traitees/galerie-apollon-video | Archive vidéo |
 | 7 | 7:59.0 | 11.4 s (4 plans) | Cinq sont dans la salle et les espaces voisins, selon le ministère de la Culture. Leur priorité, ce sont les personnes. Ils alertent les for | Chiffre : 5 agents — dans la salle et les espaces voisins | poussée lente + gros plan | — | Doc. chiffre |
 | 8 | 8:10.3 | 15.0 s (5 plans) | Neuf heures trente-cinq : appel au commissariat. Neuf heures trente-six : le bouton d'alerte relié à la préfecture de police. Neuf heures tr | Frise : 9 h 35 appel au commissariat / 9 h 36 alerte à la préfecture de police / 9 h 37 portes fermées | panoramique latéral + gros plan | — | Doc. frise |
 | 9 | 8:25.3 | 4.9 s (2 plans) | Des vitrines de haute sécurité, selon le ministère. Ils les fracturent. | Raccord : cadenas — de haute sécurité, selon le ministère | bascule de point + geste + gros plan | — | D3 |
@@ -114,7 +114,7 @@ _7:30.0 → 10:10.0 · fond noir_
 | 16 | 9:14.8 | 5.8 s (2 plans) | Huit objets. Et une neuvième pièce : la couronne de l'impératrice Eugénie. | Chiffre : 8 objets — et une neuvième pièce : la couronne | poussée lente + gros plan | — | Doc. chiffre |
 | 17 | 9:20.6 | 9.6 s (3 plans) | Neuf heures trente-huit. Les deux hommes ressortent par le balcon, redescendent avec la nacelle, et rejoignent leurs complices. Deux scooter | Heure : 9 h 38 (19.10.2025) — fuite en scooter | poussée vers le cadran + gros plan | — | Doc. heure |
 | 18 | 9:30.2 | 19.2 s (6 plans) | Combien de temps a duré le vol ? Ça dépend de qui le raconte. Environ quatre minutes, pour la ministre de la Culture. Sept minutes, pour le  | Schéma « Combien de temps ? » : 01 ≈ 4 min → 02 7 min → 03 < 4 min → 04 ≈ 8 min | poussée lente + gros plan | — | D2 |
-| 19 | 9:49.4 | 8.3 s (3 plans) | Pendant ce temps, la Joconde n'a pas bougé. Et le Régent, le plus célèbre diamant de la galerie, est toujours dans sa vitrine. | Photo : Le Régent | mouvement lent + gros plan | ✗ images/traitees/regent.jpg | Archive photo |
+| 19 | 9:49.4 | 8.3 s (3 plans) | Pendant ce temps, la Joconde n'a pas bougé. Et le Régent, le plus célèbre diamant de la galerie, est toujours dans sa vitrine. | Photo : Le Régent | mouvement lent + gros plan | ✔ images/traitees/regent.jpg | Archive photo |
 | 20 | 9:57.7 | 7.1 s (2 plans) | Le casse du siècle vient d'avoir lieu en plein jour, au cœur de Paris. Le musée ferme pour le reste de la journée. | Bande rouge : « En plein jour, au cœur de Paris. » | poussée lente + gros plan | — | C3 |
 | 21 | 10:04.8 | 5.2 s (2 plans) | Mais en bas, au pied de la façade, les choses commencent déjà à se gâter. | Raccord : couronne | bascule de point + geste + gros plan | — | D3 |
 
@@ -129,14 +129,14 @@ _10:10.0 → 13:27.8 · fond papier_
 | 4 | 10:31.4 | 19.6 s (6 plans) | Troisième chose. Sur place, ils abandonnent une bonne partie de leur matériel. Deux disqueuses, un chalumeau, de l'essence, une couverture,  | Inventaire : Deux disqueuses, Un chalumeau, De l'essence, Un talkie-walkie, Un casque | panoramique latéral + gros plan | — | D4 |
 | 5 | 10:51.1 | 2.4 s | Et puis, il y a la caméra. | Raccord : camera | bascule de point + geste | — | D3 |
 | 6 | 10:53.4 | 14.9 s (5 plans) | Quelques jours après le vol, devant le Sénat, la présidente du Louvre explique que la seule caméra de ce côté est tournée vers l'ouest, et q | Schéma « Une caméra, deux versions » : 01 Au Sénat → 02 L'inspection | poussée lente + gros plan | — | D2 |
-| 7 | 11:08.3 | 10.8 s (4 plans) | Selon ses auteurs, une caméra extérieure, dans le jardin de l'Infante, a bel et bien filmé la scène. La nacelle qui monte. Les deux hommes q | Photo : Jardin de l'Infante | mouvement lent + gros plan | ✗ images/traitees/jardin-infante.jpg | Archive photo |
+| 7 | 11:08.3 | 10.8 s (4 plans) | Selon ses auteurs, une caméra extérieure, dans le jardin de l'Infante, a bel et bien filmé la scène. La nacelle qui monte. Les deux hommes q | Photo : Jardin de l'Infante | mouvement lent + gros plan | ✔ images/traitees/jardin-infante.jpg | Archive photo |
 | 8 | 11:19.1 | 12.2 s (4 plans) | Seulement voilà : faute d'écrans en nombre suffisant au poste central de sécurité, ses images ne s'affichaient pas en direct. Elles n'appara | Heure : 9 h 38 (19.10.2025) — les images s'affichent enfin | poussée vers le cadran + gros plan | — | Doc. heure |
 | 9 | 11:31.4 | 10.2 s (3 plans) | Devant les députés, l'un des auteurs de cette enquête reprendra même une formule qui circule : la fuite aurait pu être empêchée… à trente se | Document (audition de l'IGAC, Assemblée nationale, 2026) : « On dit qu'à trente secondes près, les agents de Securitas ou les policiers aurai… », surligné « à trente secondes près » | flou → net, très gros plan + gros plan | — | D5 |
 | 10 | 11:41.5 | 8.5 s (3 plans) | Côté police, l'enquête est confiée à la Brigade de répression du banditisme et à l'Office central de lutte contre le trafic des biens cultur | Schéma « L'enquête » : 01 BRB → 02 OCBC | poussée lente + gros plan | — | D2 |
 | 11 | 11:50.0 | 7.7 s (3 plans) | Une centaine d'enquêteurs. Selon la procureure de Paris, cent cinquante prélèvements et cent quatre-vingt-neuf scellés. | Chiffre : 189 scellés — et 150 prélèvements, selon la procureure | poussée lente + gros plan | — | Doc. chiffre |
 | 12 | 11:57.7 | 11.3 s (4 plans) | Et l'ADN parle. Selon la procureure, l'un des suspects a laissé le sien sur un scooter. Un autre, sur une vitrine de la galerie, et sur des  | Mot clé : « ADN » + note « scooter, vitrine » | poussée lente + gros plan | — | Doc. mot clé |
 | 13 | 12:09.0 | 8.7 s (3 plans) | Samedi 25 octobre, six jours après le vol. Vers vingt heures, un premier homme est interpellé à l'aéroport de Roissy-Charles-de-Gaulle. s'ap | Heure : ≈ 20 h (Samedi 25 octobre 2025) — aéroport de Roissy-Charles-de-Gaulle | poussée vers le cadran + gros plan | — | Doc. heure |
-| 14 | 12:17.6 | 4.3 s (2 plans) | Il à partir pour l'Algérie. Sans billet retour, précise la procureure. | Photo : Aéroport de Roissy-Charles-de-Gaulle | mouvement lent + gros plan | ✗ images/traitees/roissy.jpg | Archive photo |
+| 14 | 12:17.6 | 4.3 s (2 plans) | Il à partir pour l'Algérie. Sans billet retour, précise la procureure. | Photo : Aéroport de Roissy-Charles-de-Gaulle | mouvement lent + gros plan | ✔ images/traitees/roissy.jpg | Archive photo |
 | 15 | 12:21.9 | 9.1 s (3 plans) | Quarante minutes plus tard, un deuxième homme est arrêté près de chez lui, à Aubervilliers, en Seine-Saint-Denis. Tous les deux sont trenten | Carte « 25 octobre 2025 » : Roissy → Aubervilliers | poussée vers les points + gros plan | — | D6 |
 | 16 | 12:31.1 | 12.6 s (4 plans) | Le 29 octobre, ils sont mis en examen pour vol en bande organisée et association de malfaiteurs, et placés en détention provisoire. Selon la | Silhouette (2) : Suspects n° 1 et 2 — mis en examen — présumés innocents | poussée lente + gros plan | — | C1 |
 | 17 | 12:43.6 | 15.4 s (5 plans) | Le soir même, cinq nouvelles personnes sont interpellées. Deux sont mises en examen : un homme, que l'ADN relie à la nacelle selon la presse | Silhouette (2) : Suspects n° 3 et 4 — un homme et une femme mis en examen ; ils contestent | poussée lente + gros plan | — | C1 |
@@ -151,7 +151,7 @@ _13:27.8 → 15:29.4 · fond noir_
 | # | Début | Durée | Phrase | Ce qu'on voit | Caméra | Médias | Code |
 |---|---|---|---|---|---|---|---|
 | 1 | 13:27.8 | 2.5 s | Les bijoux. Moins d'une heure | Ouverture : « Chapitre 6 — Le butin », chronomètre, note « 0 retrouvé » | poussée lente | — | D1 |
-| 2 | 13:30.3 | 8.9 s (3 plans) | après le vol, des caméras filment des membres présumés du commando dans un parking souterrain d'Aubervilliers. Avec une partie du butin. | Photo : Aubervilliers | mouvement lent + gros plan | ✗ images/traitees/aubervilliers.jpg | Archive photo |
+| 2 | 13:30.3 | 8.9 s (3 plans) | après le vol, des caméras filment des membres présumés du commando dans un parking souterrain d'Aubervilliers. Avec une partie du butin. | Photo : Aubervilliers | mouvement lent + gros plan | ✔ images/traitees/aubervilliers.jpg | Archive photo |
 | 3 | 13:39.2 | 8.6 s (3 plans) | C'est la dernière trace connue des bijoux. Après ça, plus rien. Les mois passent. Et les versions des suspects ne se ressemblent pas. | Raccord : sac — la dernière trace connue | bascule de point + geste + gros plan | — | D3 |
 | 4 | 13:47.8 | 23.6 s (7 plans) | En juin 2026, devant les juges, les deux premiers arrêtés reconnaissent leur participation, en détail. Ils affirment que les deux autres hom | Schéma « Deux récits » : 01 Les deux premiers → 02 Les autres | poussée lente + gros plan | — | D2 |
 | 5 | 14:11.4 | 23.3 s (7 plans) | Les enquêteurs, eux, ne sont pas convaincus. Début juin 2026, sur France 2, le chef de la Brigade de répression du banditisme l'explique : r | Mot clé : « Commanditaire ? » + note « aucune trace » | poussée lente + gros plan | — | Doc. mot clé |
@@ -173,7 +173,7 @@ _15:29.4 → 16:57.2 · fond papier_
 | 4 | 15:47.9 | 10.7 s (3 plans) | La crainte, c'est qu'ils soient démontés, et que leurs pierres soient retaillées et vendues séparément, comme des pierres ordinaires. Deux s | Schéma « La crainte » : 01 Démontés → 02 Retaillés → 03 Vendus séparément | poussée lente + gros plan | — | D2 |
 | 5 | 15:58.5 | 13.4 s (4 plans) | Ce casse dit quelque chose de vertigineux. Des bijoux qui ont survécu à des révolutions ont été emportés avec un camion pris sous la menace  | Inventaire : Bijoux de la Couronne, Camion-nacelle, Disqueuse | panoramique latéral + gros plan | — | D4 |
 | 6 | 16:11.9 | 19.0 s (6 plans) | Mais il dit aussi autre chose. Les voleurs ont réussi le casse. Ils ont raté presque tout le reste. Une couronne laissée sur le trottoir. Un | Schéma « Ce qu'ils ont raté » : 01 Couronne → 02 Camion → 03 ADN → 04 Départ | poussée lente + gros plan | — | D2 |
-| 7 | 16:30.9 | 6.8 s (2 plans) | Et au Louvre, l'une des premières mesures après le vol a été… de reposer une grille sur ce balcon. | Photo : Le Louvre, côté Seine | mouvement lent + gros plan | ✗ images/traitees/quai-francois-mitterrand.jpg | Archive photo + C4 |
+| 7 | 16:30.9 | 6.8 s (2 plans) | Et au Louvre, l'une des premières mesures après le vol a été… de reposer une grille sur ce balcon. | Photo : Le Louvre, côté Seine | mouvement lent + gros plan | ✔ images/traitees/quai-francois-mitterrand.jpg | Archive photo + C4 |
 | 8 | 16:37.7 | 12.3 s (4 plans) | Ce n'est pas la première fois que le Louvre perd un trésor. En août 1911, c'est la Joconde qui disparaît. Il faudra plus de deux ans pour la | Photo : La Joconde | mouvement lent + gros plan | ✔ images/traitees/joconde.jpg | Archive photo |
 | 9 | 16:50.0 | 7.2 s (3 plans) | Si tu veux savoir comment finira l'affaire du Louvre, abonne-toi. On mettra ce dossier à jour. Et souviens-toi. | Mot clé : « À suivre » | poussée lente + gros plan | — | Doc. mot clé |
 
@@ -190,25 +190,6 @@ _16:57.2 → 17:05.2 · fond papier_
 - Plans avec une touche collage (C1 à C4) : 12, soit **9.5 %** (limite : moins de 20 %).
 - Cercles rouges C4 : 2 (2 au plus par film).
 
-### Médias à trouver (16)
+### Médias à trouver (0)
 
-- `medias/images/traitees/louvre-pyramide.jpg`
-- `medias/images/traitees/louvre-grande-galerie.jpg`
-- `medias/videos/traitees/seine-louvre-2022`
-- `medias/images/traitees/galerie-apollon.jpg`
-- `medias/images/traitees/apollon-plafond.jpg`
-- `medias/images/traitees/delacroix-apollon.jpg`
-- `medias/images/traitees/regent.jpg`
-- `medias/images/traitees/sancy.png`
-- `medias/images/traitees/eugenie-portrait.jpg`
-- `medias/images/traitees/garde-meuble.jpg`
-- `medias/images/traitees/quai-francois-mitterrand.jpg`
-- `medias/images/traitees/facade-louvre-seine.jpg`
-- `medias/videos/traitees/galerie-apollon-video`
-- `medias/images/traitees/jardin-infante.jpg`
-- `medias/images/traitees/roissy.jpg`
-- `medias/images/traitees/aubervilliers.jpg`
-
-### Avertissements du générateur
-
-- 16 médias absents (repère « média à trouver » ou icône à la place)
+- aucun : tout est sur le disque

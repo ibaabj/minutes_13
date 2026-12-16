@@ -99,7 +99,7 @@ _5:45.5 → 7:13.9 · fond noir_
 | 6 | 6:13.5 | 5.6 s (2 plans) | Deux minutes plus tard, un voyant s'allume dans le cockpit : l'escalier arrière est ouvert. | Photo : L'escalier arrière | mouvement lent + gros plan | ✔ images/traitees/northwest-boeing-727-airstair-1975.jpg | Archive photo |
 | 7 | 6:19.2 | 7.2 s (2 plans) | Deux chasseurs F-106 de l'armée de l'air, partis de la base de McChord, suivent le Boeing. | Chiffre : 2 F-106 — partis de la base de McChord | poussée lente + gros plan | — | Doc. chiffre |
 | 8 | 6:26.3 | 3.3 s | Ils ne le voient pas. Il fait nuit noire. Il pleut. | Mot clé : « Rien vu » + note « nuit noire, pluie » | poussée lente | — | Doc. mot clé |
-| 9 | 6:29.6 | 1.9 s | Les nuages cachent le sol. | Extrait vidéo : Pluie et nuages vus par satellite (NOAA) | poussée légère | ✗ videos/traitees/pluie-satellite | Archive vidéo |
+| 9 | 6:29.6 | 1.9 s | Les nuages cachent le sol. | Extrait vidéo : Pluie et nuages vus par satellite (NOAA) | poussée légère | ✔ videos/traitees/pluie-satellite | Archive vidéo |
 | 10 | 6:31.5 | 6.6 s (2 plans) | Et vers vingt heures treize, l'équipage sent ce mouvement à l'arrière. Ce changement de pression. | Heure : 20 h 13 (24.11.1971) — un changement de pression | poussée vers le cadran + gros plan | — | Doc. heure |
 | 11 | 6:38.1 | 3.0 s | C'est l'heure que les enquêteurs retiendront pour le saut. | Bande rouge : « 20 h 13 : l'heure retenue pour le saut. » | poussée lente | — | C3 |
 | 12 | 6:41.1 | 3.5 s | Quelque part au-dessus du sud-ouest de l'État de Washington. | Carte « Sud-ouest de l'État de Washington » : Seattle → Portland → Zone du saut supposée | poussée vers les points | — | D6 + C4 |
@@ -133,7 +133,7 @@ _7:13.9 → 10:13.2 · fond papier_
 | 17 | 9:13.4 | 4.9 s (2 plans) | C'est la seule poursuite jamais engagée dans cette affaire. Contre un homme sans visage. | Bande rouge : « La seule poursuite : contre un homme sans visage. » | poussée lente + gros plan | — | C3 |
 | 18 | 9:18.3 | 10.2 s (3 plans) | Et puis, le 10 février 1980, un garçon de huit ans s'en mêle. Il s'appelle Brian Ingram. Il est en sortie avec sa famille | Heure : 1980 (10 février 1980) — un garçon de huit ans | poussée vers le cadran + gros plan | — | Doc. heure |
 | 19 | 9:28.5 | 4.2 s (2 plans) | sur Tena Bar, une plage au bord du fleuve Columbia, côté Washington, | Carte « Fleuve Columbia, 1980 » : Portland → Vancouver → Ariel → Tena Bar | poussée vers les points + gros plan | — | D6 + C4 |
-| 20 | 9:32.7 | 3.6 s | une quinzaine de kilomètres en aval de Vancouver. | Extrait vidéo : Le fleuve Columbia | poussée légère | ✗ videos/traitees/fleuve-columbia | Archive vidéo |
+| 20 | 9:32.7 | 3.6 s | une quinzaine de kilomètres en aval de Vancouver. | Extrait vidéo : Le fleuve Columbia | poussée légère | ✔ videos/traitees/fleuve-columbia | Archive vidéo |
 | 21 | 9:36.2 | 1.9 s | Il creuse le sable pour faire un | Raccord : loupe — il creuse le sable | bascule de point + geste | — | D3 |
 | 22 | 9:38.2 | 6.3 s (2 plans) | feu. Et il tombe sur trois liasses de billets de vingt dollars. Abîmés, en décomposition. | Photo : Billets de la rançon (tirage déchiré, ombre dure) | mouvement lent + gros plan | ✔ images/traitees/money-stolen-by-d-b-cooper.jpg | Archive photo + C2 |
 | 23 | 9:44.5 | 7.5 s (3 plans) | Deux cent quatre-vingt-dix billets. Cinq mille huit cents dollars. Les numéros de série correspondent à ceux de la rançon. | Chiffre : 290 billets — 5 800 $, numéros de la rançon | poussée lente + gros plan | — | Doc. chiffre |
@@ -217,12 +217,10 @@ _15:58.3 → 16:06.2 · fond papier_
 - Plans avec une touche collage (C1 à C4) : 16, soit **10.5 %** (limite : moins de 20 %).
 - Cercles rouges C4 : 2 (2 au plus par film).
 
-### Médias à trouver (2)
+### Médias à trouver (0)
 
-- `medias/videos/traitees/pluie-satellite`
-- `medias/videos/traitees/fleuve-columbia`
+- aucun : tout est sur le disque
 
 ### Avertissements du générateur
 
 - plan court (1.5 s < 1,8 s) : mot « L'homme s'assoit au dernier rang. »
-- 2 médias absents (repère « média à trouver » ou icône à la place)

@@ -2,3 +2,9 @@
 # Modifier ce fichier et pousser lance .github/workflows/compiler.yml.
 # Un épisode n'est compilé que si NOTES-avancement.md coche la VALIDATION 1 et la VALIDATION 2 (ou « mode autonome »).
 04-ghosn
+05-spaggiari
+06-hushpuppi
+07-cooper
+08-bangladesh
+09-joconde
+10-alcatraz
