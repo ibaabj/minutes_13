@@ -13,3 +13,16 @@
 - [ ] I. Rendu
 - [ ] J. Publication
 - [ ] VALIDATION 3
+
+## Test des balises d'émotion (section 5) — 16/12/2026
+Phrase : « Et là, personne ne remarque rien. » — modèle s3-pro-free, voix « Voix de documentaire » (pré-version voix-r1).
+Transcription faster-whisper (small) : les 4 variantes donnent exactement la phrase, aucune balise n'est lue à voix haute.
+
+| Variante | Durée | Volume moyen | Effet mesuré |
+|---|---|---|---|
+| sans balise | 2,53 s | −21,4 dB | référence |
+| [serious] | 2,69 s | −22,2 dB | quasi nul : **écartée** |
+| [softly] | 3,00 s | −26,9 dB | voix plus douce et plus lente : **gardée** (avant une révélation) |
+| [whispering] | 2,77 s | −29,4 dB | chuchotée : **gardée**, très rarement |
+
+Ces mesures disent si la balise change le rendu, pas si l'intention est réussie : à réécouter (fichiers dans la pré-version voix-r1).

@@ -240,7 +240,7 @@ G.D5 = {
   fond: () => 'papier',
   build(p, cam, C) {
     const s = {}, V = C.V, L = V ? 90 : 220, maxW = C.W - 2 * L;
-    s.src = mk(cam, 'div', `position:absolute;left:${L}px;top:${V ? 560 : 300}px;font-size:${V ? 40 : 26}px;letter-spacing:2px;color:${GRI};white-space:nowrap`, esc(('Extrait — ' + (p.source || '')).toUpperCase()), 'mono');
+    s.src = mk(cam, 'div', `position:absolute;left:${L}px;top:${V ? 560 : 300}px;font-size:${V ? 40 : 26}px;letter-spacing:2px;color:${GRI};white-space:nowrap`, esc(((p.resume ? 'Résumé — ' : 'Extrait — ') + (p.source || '')).toUpperCase()), 'mono');
     fit(s.src, maxW, V ? 40 : 26, V ? 40 : 22);
     const txt = mk(cam, 'div', `position:absolute;left:${L}px;top:${V ? 680 : 380}px;width:${maxW}px;font-family:'Courier Prime';font-weight:400;line-height:1.55;color:${INK}`);
     // mots, avec l'expression surlignée découpée en segments par ligne après mesure
