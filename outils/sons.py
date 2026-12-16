@@ -250,10 +250,10 @@ def musique(humeur='enquete', duree=60.0, graine=1):
                         out[c:c + m] += np.sin(2 * np.pi * 52 * np.arange(m) / SR) * env(m, .004, .05) * .35 * amp * puls
         t0 += acc_d; i += 1
     # basse tenue sur toute la durée (drone)
-    tt = t_(duree + 4)
-    out += lp(np.sin(2 * np.pi * mtof(ton) * tt) + .3 * np.sin(2 * np.pi * mtof(ton + 7) * tt), 300)[:len(out)] * .035
+    tt = np.arange(len(out)) / SR                     # même longueur que out (t_(duree + 4) pouvait faire 1 échantillon de moins)
+    out += lp(np.sin(2 * np.pi * mtof(ton) * tt) + .3 * np.sin(2 * np.pi * mtof(ton + 7) * tt), 300) * .035
     out = hp(reverb(out, 3.0, .35, graine, 4500)[:n], 90, 2)
-    tt = t_(duree); fade = np.minimum(1, np.minimum(tt / 3, (duree - tt) / 4)).clip(0)
+    tt = np.arange(len(out)) / SR; fade = np.minimum(1, np.minimum(tt / 3, (duree - tt) / 4)).clip(0)
     return norm(out * fade, .7)
 
 
