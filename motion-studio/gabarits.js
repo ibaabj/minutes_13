@@ -589,6 +589,10 @@ window.monter = function (S) {
       let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; const R0 = p._cam.getBoundingClientRect();
       p._cam.querySelectorAll('div,img,svg *').forEach(e => { const r = e.getBoundingClientRect(); if (!r.width || r.width > S.W * .9 || r.height > S.H * .9) return; x0 = Math.min(x0, r.left - R0.left); y0 = Math.min(y0, r.top - R0.top); x1 = Math.max(x1, r.right - R0.left); y1 = Math.max(y1, r.bottom - R0.top); });
       p._foyer = x1 > x0 ? [(x0 + x1) / 2, (y0 + y1) / 2] : [S.W / 2, S.H / 2];
+      // boîte des textes (légendes, titres, étiquettes) : le gros plan du Short ne doit pas les pousser hors du cadre
+      let t0 = 1e9, u0 = 1e9, t1 = -1e9, u1 = -1e9;
+      p._cam.querySelectorAll('div,span,text').forEach(e => { if (e.classList.contains('curseur') || ![...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())) return; const r = e.getBoundingClientRect(); if (!r.width) return; t0 = Math.min(t0, r.left - R0.left); u0 = Math.min(u0, r.top - R0.top); t1 = Math.max(t1, r.right - R0.left); u1 = Math.max(u1, r.bottom - R0.top); });
+      p._textes = t1 > t0 ? [t0, u0, t1, u1] : null;
       p._sh.style.display = 'none';
     });
     built = true;
@@ -603,8 +607,15 @@ window.monter = function (S) {
     if (p.type !== 'fin') applyFocusCut(p._cadre, f, sg[0], sg[1]);
     if (sg[2] > 0) {   // gros plan : autour du foyer, légèrement décalé à chaque recoupe ; plus serré sur une photo
       const r = rng(p._i * 101 + sg[2]), ph = p.type === 'photo' || p.type === 'video', z = ph ? 1.26 + .06 * ((sg[2] - 1) % 3) : 1.14 + .04 * ((sg[2] - 1) % 2);
-      const fx = ph ? (25 + r() * 50) * S.W / 100 : p._foyer[0] + (r() - .5) * S.W * .06, fy = ph ? (28 + r() * 44) * S.H / 100 : p._foyer[1] + (r() - .5) * S.H * .06;
-      p._cadre.style.transformOrigin = `${fx}px ${fy}px`; p._cadre.style.transform = `scale(${z})`;
+      let fx = ph ? (25 + r() * 50) * S.W / 100 : p._foyer[0] + (r() - .5) * S.W * .06, fy = ph ? (28 + r() * 44) * S.H / 100 : p._foyer[1] + (r() - .5) * S.H * .06, zz = z;
+      if (C.V && p._textes) {   // Short : rien à moins de 40 px du bord (section 4.I), textes compris pendant le gros plan
+        const M = 110, [a0, b0, a1, b1] = p._textes;   // 40 px + la poussée de caméra du plan (jusqu’'à 60-70 px)
+        const zmax = (cx, cy) => Math.min(a0 < cx ? (cx - M) / (cx - a0) : 9, a1 > cx ? (S.W - M - cx) / (a1 - cx) : 9,
+                                          b0 < cy ? (cy - M) / (cy - b0) : 9, b1 > cy ? (S.H - M - cy) / (b1 - cy) : 9);
+        if (zmax(fx, fy) < zz) { fx = (a0 + a1) / 2; fy = (b0 + b1) / 2; }   // recentrer sur les textes avant de réduire le zoom
+        zz = Math.max(1, Math.min(zz, zmax(fx, fy)));
+      }
+      p._cadre.style.transformOrigin = `${fx}px ${fy}px`; p._cadre.style.transform = `scale(${zz})`;
     }
     else p._cadre.style.transform = 'none';
     const imgs = [...p._sh.querySelectorAll('img')].filter(i => !i.complete || !i.naturalWidth);

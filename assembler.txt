@@ -1,2 +1,5 @@
-# « <id du run Compiler un épisode> <dossier d épisode> » : pousser ce fichier refait seulement l assemblage (assembler.yml)
-49798552797 01-louvre
+# « <id du run Compiler un épisode> <dossier d'épisode> [short] » : une ligne par épisode ; pousser ce fichier refait l'assemblage (assembler.yml).
+# « short » : rendre à nouveau le Short avec le code actuel avant d'assembler.
+49798552797 01-louvre short
+49798552797 02-lustig short
+49798552797 03-madoff short

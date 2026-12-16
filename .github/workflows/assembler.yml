@@ -1,6 +1,8 @@
 # Minutes 13 — refaire seulement l'assemblage d'une compilation, à partir des rendus d'un run de « Compiler un épisode »
-# (artefacts prep-<ep> et rendu-<ep>-*, gardés 7 jours). Aucun nouveau rendu de scène.
-# Déclenchement : écrire dans assembler.txt une ligne « <id du run> <dossier d'épisode> » et pousser.
+# (artefacts prep-<ep> et rendu-<ep>-*, gardés 7 jours). Aucun nouveau rendu de scène, sauf le Short si demandé.
+# Déclenchement : écrire dans assembler.txt une ligne par épisode « <id du run> <dossier d'épisode> [short] » et pousser
+# (toutes les lignes non commentées sont traitées, un job par ligne). « short » : le Short est rendu à nouveau avec le
+# code actuel de motion-studio avant l'assemblage.
 # Livrables : artefact livrables-<ep> (90 jours).
 name: Assembler un épisode
 
@@ -13,40 +15,76 @@ permissions:
   actions: read
 
 jobs:
-  assembler:
+  lire:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    outputs:
+      lignes: ${{ steps.l.outputs.lignes }}
     steps:
       - uses: actions/checkout@v4
-      - id: lire
+      - id: l
         run: |
-          set -- $(grep -v '^#' assembler.txt | grep . | tail -1)
-          echo "run=$1" >> "$GITHUB_OUTPUT"; echo "ep=$2" >> "$GITHUB_OUTPUT"; echo "EP=episodes/$2" >> "$GITHUB_ENV"
+          python3 - <<'PY'
+          import json, os
+          L = []
+          for l in open('assembler.txt', encoding='utf-8'):
+              m = l.split('#')[0].split()
+              if len(m) >= 2:
+                  L.append({'run': m[0], 'ep': m[1], 'short': '1' if 'short' in m[2:] else '0'})
+          print(L)
+          open(os.environ['GITHUB_OUTPUT'], 'a').write('lignes=' + json.dumps(L) + '\n')
+          PY
+
+  assembler:
+    needs: lire
+    if: needs.lire.outputs.lignes != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJson(needs.lire.outputs.lignes) }}
+    env:
+      EP: episodes/${{ matrix.ep }}
+    steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: for i in 1 2 3; do sudo apt-get update -qq || true; sudo apt-get install -y -qq ffmpeg && break; sleep 20; done; command -v ffmpeg   # un dépôt tiers en panne (ex. packages.microsoft.com 403) ne doit pas bloquer
       - run: pip install -q numpy scipy pillow
       - uses: actions/download-artifact@v4
         with:
-          name: prep-${{ steps.lire.outputs.ep }}
+          name: prep-${{ matrix.ep }}
           path: ${{ env.EP }}
-          run-id: ${{ steps.lire.outputs.run }}
+          run-id: ${{ matrix.run }}
           github-token: ${{ github.token }}
       - uses: actions/download-artifact@v4
         with:
-          pattern: rendu-${{ steps.lire.outputs.ep }}-*
-          path: rendus/${{ steps.lire.outputs.ep }}
+          pattern: rendu-${{ matrix.ep }}-*
+          path: rendus/${{ matrix.ep }}
           merge-multiple: true
-          run-id: ${{ steps.lire.outputs.run }}
+          run-id: ${{ matrix.run }}
           github-token: ${{ github.token }}
+      - uses: actions/setup-node@v4
+        if: matrix.short == '1'
+        with: { node-version: '20' }
+      - name: Nouveau rendu du Short (code actuel de motion-studio)
+        if: matrix.short == '1'
+        run: |
+          (cd motion-studio && npm ci --no-audit --no-fund)
+          python outils/traitement.py sequences $EP
+          rm -f rendus/${{ matrix.ep }}/short.mp4 rendus/${{ matrix.ep }}/short_controle.jpg
+          cd motion-studio
+          node render.mjs ../$EP/scenes/short.html --mode controle --taille 1080x1920
+          node render.mjs ../$EP/scenes/short.html --taille 1080x1920 --out ../rendus/${{ matrix.ep }}/short.mp4
+          cp ../$EP/scenes/short_controle.jpg ../rendus/${{ matrix.ep }}/ 2>/dev/null || true
       - run: python outils/sons.py sfx
       - name: Assemblage, mixage, Short, miniature, images de contrôle
-        run: python outils/assembler.py $EP --rendus rendus/${{ steps.lire.outputs.ep }}
+        run: python outils/assembler.py $EP --rendus rendus/${{ matrix.ep }}
       - name: Livrables en artefact (90 jours)
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: livrables-${{ steps.lire.outputs.ep }}
+          name: livrables-${{ matrix.ep }}
           retention-days: 90
           path: |
             ${{ env.EP }}/export/minutes13-*.mp4

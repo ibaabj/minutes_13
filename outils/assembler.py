@@ -66,9 +66,22 @@ def main():
         ff('-i', R / 'short.mp4', '-i', ex / 'mix-short.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac',
            '-b:a', '192k', '-movflags', '+faststart', short)
         s = sonde(short)
+        if s['duree'] > 60.0:   # section 2 : Short de 60 s au plus
+            # d'abord couper la fin muette (0,4 s après le dernier mot), puis, s'il le faut, accélérer image et son ensemble
+            mots = json.loads((ep / 'mots-short.json').read_text(encoding='utf-8'))
+            garde = min(s['duree'], mots[-1]['t1'] + 0.4); vit = max(1.0, garde / 59.6)
+            brut = tmp / 'short-brut.mp4'; short.rename(brut)
+            ff('-t', f'{garde:.3f}', '-i', brut, '-filter_complex',
+               f"[0:v]setpts=PTS/{vit:.5f},fps=30[v];[0:a]atempo={vit:.5f},afade=t=out:st={garde / vit - 0.4:.3f}:d=0.4[a]",
+               '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '16', '-preset', 'medium', '-pix_fmt', 'yuv420p',
+               '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', short)
+            note = f"Short ramené de {s['duree']:.1f} s à {sonde(short)['duree']:.1f} s : fin muette coupée" + \
+                   (f", accéléré de {100 * (vit - 1):.1f} % (image et voix)" if vit > 1.0005 else '')
+            print(note); (ex / 'short-duree.txt').write_text(note + '\n', encoding='utf-8')
+            s = sonde(short)
         if (s['w'], s['h']) != (1080, 1920):
             erreurs.append(f"Short en {s['w']}x{s['h']} au lieu de 1080x1920")
-        if not 45 <= s['duree'] <= 61:
+        if not 45 <= s['duree'] <= 60.05:
             erreurs.append(f"Short de {s['duree']:.1f} s (attendu : 45 à 60 s)")
     else:
         erreurs.append('short.mp4 absent')
@@ -98,7 +111,8 @@ def main():
         notes.write_text(f"# Épisode {NN} — notes de production\n\n", encoding='utf-8')
     auto = [f"## Compilation automatique ({ch['source']})", '',
             f"- Film : {sonde(long_)['duree']:.1f} s ; voix : {voix:.1f} s.",
-            f"- Short : {sonde(short)['duree']:.1f} s." if short else '- Short : absent.',
+            (f"- Short : {sonde(short)['duree']:.1f} s." + (' ' + (ex / 'short-duree.txt').read_text(encoding='utf-8').strip() + '.'
+             if (ex / 'short-duree.txt').exists() else '')) if short else '- Short : absent.',
             '- Musique de fond et effets sonores composés en code (outils/sons.py) : aucun droit tiers.',
             '- Logo : ' + ('marque/logo.png.' if (ep / 'medias' / 'marque' / 'logo.png').exists() else 'provisoire, typographique (marque/logo.png absent).'),
             '- Reconstitutions Flora : aucune (visuels dessinés en code à la place).',
