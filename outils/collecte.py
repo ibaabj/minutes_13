@@ -367,6 +367,47 @@ def vignette_standard(url, taille, typ):
     return url, 'aucune (original)'
 
 
+def derive_commons(ident, typ):
+    """Wikimedia demande aux robots de ne pas tirer les originaux (HTTP 429, https://w.wiki/GHai) mais les dérivés
+    standard que donne l'API imageinfo : vignette de 1920 px (largeur standard) pour une image, transcodage WebM
+    (1080p, sinon 720p, sinon 480p) pour une vidéo. Renvoie (url, modification) ou None."""
+    pid = ident.split(':', 1)[1]
+    try:
+        if typ == 'video':
+            d = get('https://commons.wikimedia.org/w/api.php', {'action': 'query', 'format': 'json', 'pageids': pid,
+                    'prop': 'videoinfo', 'viprop': 'url|derivatives|size'})
+            vi = next(iter(d['query']['pages'].values())).get('videoinfo', [{}])[0]
+            der = {x.get('transcodekey'): x['src'] for x in vi.get('derivatives', [])}
+            for k in ('1080p.vp9.webm', '720p.vp9.webm', '480p.vp9.webm'):
+                if k in der:
+                    return der[k].split('?')[0], f'aucune (transcodage Wikimedia {k.split(".")[0]})'
+            return None
+        d = get('https://commons.wikimedia.org/w/api.php', {'action': 'query', 'format': 'json', 'pageids': pid,
+                'prop': 'imageinfo', 'iiprop': 'url|size', 'iiurlwidth': 1920})
+        ii = next(iter(d['query']['pages'].values())).get('imageinfo', [{}])[0]
+        if ii.get('thumburl') and int(ii.get('width') or 0) > 1920:
+            return ii['thumburl'].split('?')[0], 'aucune (vignette Wikimedia standard de 1920 px de large)'
+        if ii.get('thumburl') and ii.get('thumbwidth') == ii.get('width'):
+            return ii['thumburl'].split('?')[0], 'aucune (original)'
+    except Exception as e:  # noqa: BLE001
+        print(f'  (API Commons indisponible : {e})', file=sys.stderr)
+    return None
+
+
+def get_patient(url, essais=8):
+    """Téléchargement d'un fichier Wikimedia, un à la fois : en cas de limite de débit, on attend au moins 45 s
+    (et au moins le Retry-After) avant de redemander. Pas de requêtes parallèles."""
+    for n in range(essais + 1):
+        try:
+            return get(url, brut=True, headers={'Accept': '*/*'}, essais=0)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or n == essais:
+                raise
+            attente = max(int(e.headers.get('Retry-After') or 0), 45)
+            print(f'  … Wikimedia limite le débit (HTTP {e.code}), nouvel essai dans {attente} s', file=sys.stderr)
+            time.sleep(attente)
+
+
 def prendre(ep, ident, nom):
     ep = Path(ep); cf = ep / 'medias' / 'candidats.json'
     cand = json.loads(cf.read_text()) if cf.exists() else {}
@@ -385,12 +426,18 @@ def prendre(ep, ident, nom):
     if not url:
         sys.exit('Pas d\'URL de média.')
     url, modif = vignette_standard(url, c.get('taille', ''), typ)
+    derive = derive_commons(ident, typ) if ident.startswith('commons:') else None
+    if derive:
+        url, modif = derive
     ext = Path(urllib.parse.urlparse(url).path).suffix.lower() or ('.mp4' if typ == 'video' else '.jpg')
     if ext in ('.highres', '.thumbnail'):
         ext = '.jpg'
     dossier = ep / 'medias' / ('videos' if typ == 'video' else 'images') / 'originaux'; dossier.mkdir(parents=True, exist_ok=True)
     dest = dossier / f'{nom}{ext}'
-    dest.write_bytes(get(url, brut=True, headers={'Accept': '*/*'}, essais=6))   # téléchargement choisi : patience
+    if 'wikimedia.org' in url:
+        dest.write_bytes(get_patient(url))
+    else:
+        dest.write_bytes(get(url, brut=True, headers={'Accept': '*/*'}, essais=6))   # téléchargement choisi : patience
     rel = dest.relative_to(ep / 'medias').as_posix()
     ecrire_credit(ep, {'fichier': rel, 'titre': c['titre'], 'auteur': c['auteur'], 'url_source': c['url_source'],
                        'licence': c['licence'], 'url_licence': c['url_licence'], 'modifications': modif})

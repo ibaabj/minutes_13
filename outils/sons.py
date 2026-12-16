@@ -192,6 +192,9 @@ HUMEURS = {
     'tension':   (40, 'mineur', 70, [0, 1, 0, 5], .9, .0, .12),
     'chute':     (43, 'mineur', 60, [0, 6, 5, 4], .0, .0, .2),
     'lecon':     (41, 'dorien', 66, [0, 3, 4, 0], .0, .25, .25),
+    'grave':     (36, 'mineur', 58, [0, 5, 3, 0], .0, .0, .14),
+    'calme':     (43, 'dorien', 62, [0, 3, 0, 4], .0, .2, .18),
+    'ironie':    (47, 'dorien', 84, [0, 4, 3, 6], .35, .45, .3),
 }
 
 def nappe(freqs, d, graine):
@@ -213,7 +216,7 @@ def ajouter(out, b, p, g):
         p = p[:len(out) - b]; out[b:b + len(p)] += p * g
 
 def musique(humeur='enquete', duree=60.0, graine=1):
-    ton, gam, bpm, prog, puls, arp, dens = HUMEURS[humeur]
+    ton, gam, bpm, prog, puls, arp, dens = HUMEURS.get(humeur, HUMEURS['enquete'])   # humeur inconnue : enquête
     r = np.random.default_rng(graine)
     ton += int(r.integers(-2, 3))                      # chaque épisode dans une tonalité un peu différente
     g = GAMMES[gam]; mesure = 4 * 60 / bpm; acc_d = mesure * 2

@@ -88,7 +88,12 @@ def objet(ep, src):
 def sequence(extrait, out):
     """Extrait traité (mp4) -> séquence JPG à 30 img/s, numérotée 0001.jpg…"""
     out.mkdir(parents=True, exist_ok=True)
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(extrait), '-vf', f'fps={FPS}', '-q:v', '3', str(out / '%04d.jpg')], check=True)
+    # les extraits récents sont commités sans grain (le grain, bruit pur, rendait un mp4 de 5 s lourd de 70 à 100 Mo) :
+    # on l'ajoute ici, comme pour les photos. Les anciens extraits (sans l'étiquette) l'ont déjà.
+    tag = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format_tags=comment', '-of', 'csv=p=0', str(extrait)],
+                         capture_output=True, text=True).stdout.strip()
+    vf = f'fps={FPS}' + (f',noise=alls={int(GRAIN * 60)}:allf=t' if tag == 'minutes13-sans-grain' else '')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(extrait), '-vf', vf, '-q:v', '3', str(out / '%04d.jpg')], check=True)
 
 
 def sequences(ep):
@@ -109,11 +114,12 @@ def video(ep, src, debut, duree, largeur=1920):
         shutil.rmtree(out)
     out.mkdir(parents=True)
     filtre = (f'fps={FPS},scale={largeur}:-2:flags=lanczos,format=gray,eq=contrast=1.25:brightness=-0.02,'
-              f'noise=alls={int(GRAIN * 60)}:allf=t,vignette=angle=PI/3.2:mode=forward,format=yuvj420p')
+              f'vignette=angle=PI/3.2:mode=forward,format=yuvj420p')   # grain ajouté par sequence()
     # l'extrait traité (léger, commité) sert à régénérer la séquence JPG sur GitHub Actions : traitement.py sequences
     ext = ep / 'medias' / 'videos' / 'extraits' / (src.stem + '.mp4'); ext.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(debut), '-t', str(duree), '-i', str(src), '-an', '-vf', filtre,
-                    '-c:v', 'libx264', '-crf', '14', '-preset', 'slow', '-pix_fmt', 'yuv420p', str(ext)], check=True)
+                    '-c:v', 'libx264', '-crf', '18', '-preset', 'slow', '-pix_fmt', 'yuv420p',
+                    '-metadata', 'comment=minutes13-sans-grain', str(ext)], check=True)
     sequence(ext, out)
     n = len(list(out.glob('*.jpg')))
     (out / 'info.json').write_text(json.dumps({'images': n, 'fps': FPS, 'debut_source_s': debut, 'duree_s': duree}))
