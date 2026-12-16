@@ -72,6 +72,20 @@
    "id": "fichier:File:Excelsior_-_Vincenzo_Peruggia_-_Vol_de_La_Joconde_-_Mona_Lisa.jpg",
    "nom": "excelsior-vincenzo-peruggia-vol-de-la-joconde-mona",
    "traitement": "photo"
+  },
+  {
+   "id": "commons:90126817",
+   "nom": "salle-joconde-2013",
+   "traitement": "video",
+   "debut": 5,
+   "duree": 5
+  },
+  {
+   "id": "commons:57231616",
+   "nom": "galerie-apollon-video",
+   "traitement": "video",
+   "debut": 20,
+   "duree": 5
   }
  ]
 }

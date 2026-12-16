@@ -979,6 +979,13 @@
      ]
     },
     {
+     "type": "video",
+     "mot": "Il porte un pantalon semblable",
+     "dossier": "videos/traitees/golden-gate-1936",
+     "legende": "Le Golden Gate en construction",
+     "date": "1936, archive"
+    },
+    {
      "mot": "Le corps n'est pas récupéré.",
      "type": "mot",
      "etiquette": "17 juillet 1962",
@@ -1004,6 +1011,13 @@
      "etiquette": "Au pied du Golden Gate",
      "texte": "Hypothermie",
      "note": "repris aussitôt"
+    },
+    {
+     "type": "video",
+     "mot": "Épuisé. En hypothermie.",
+     "dossier": "videos/traitees/golden-gate-2017",
+     "legende": "Le Golden Gate",
+     "date": "images récentes"
     },
     {
      "mot": "C'est le seul détenu connu",

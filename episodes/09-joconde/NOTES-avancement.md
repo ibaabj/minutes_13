@@ -13,3 +13,7 @@
 - [ ] I. Rendu
 - [ ] J. Publication
 - [ ] VALIDATION 3
+
+## Extraits vidéo — 16/12/2026
+- Ajoutés au storyboard à la demande « compiler avec videos » : salle-joconde-2013 (« Il en a fait la star du Louvre. »), galerie-apollon-video (« Mais c'est une autre pièce du dossier. »)
+- Images récentes légendées « images récentes » quand elles illustrent un moment passé ; aucune source TV, YouTube ou IA.

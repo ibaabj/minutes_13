@@ -1,15 +1,15 @@
 {
  "fps": 30,
- "total": 1733,
- "duree_s": 57.782,
- "source": "estimation",
+ "total": 1852,
+ "duree_s": 61.738,
+ "source": "voix (mots.json aligné)",
  "taille": "1080x1920",
  "scenes": [
   {
    "nom": "short",
    "fichier": "scenes/short.html",
    "de": 0,
-   "a": 1733,
+   "a": 1852,
    "chapitre": null,
    "titre": null,
    "debut_s": 0

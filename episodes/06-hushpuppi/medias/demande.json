@@ -64,6 +64,20 @@
    "id": "fichier:File:Los_Angeles_Federal_Courthouse_127_S_Broadway_dllu.jpg",
    "nom": "los-angeles-federal-courthouse-127-s-broadway-dllu",
    "traitement": "photo"
+  },
+  {
+   "id": "commons:75353889",
+   "nom": "dubai-skyline-2013",
+   "traitement": "video",
+   "debut": 5,
+   "duree": 5
+  },
+  {
+   "id": "commons:195023899",
+   "nom": "dubai-deira-rues",
+   "traitement": "video",
+   "debut": 30,
+   "duree": 5
   }
  ]
 }

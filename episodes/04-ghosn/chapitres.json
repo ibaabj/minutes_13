@@ -1,7 +1,7 @@
 {
  "fps": 30,
- "total": 28729,
- "duree_s": 957.627,
+ "total": 28790,
+ "duree_s": 959.666,
  "source": "voix (mots.json aligné)",
  "taille": "1920x1080",
  "scenes": [
@@ -18,7 +18,7 @@
    "nom": "ch1",
    "fichier": "scenes/ch1.html",
    "de": 85,
-   "a": 2281,
+   "a": 2280,
    "chapitre": 1,
    "titre": "Beyrouth, 30 décembre",
    "debut_s": 2.83
@@ -26,65 +26,65 @@
   {
    "nom": "ch2",
    "fichier": "scenes/ch2.html",
-   "de": 2281,
-   "a": 7313,
+   "de": 2280,
+   "a": 7314,
    "chapitre": 2,
    "titre": "Le cost killer",
-   "debut_s": 76.03
+   "debut_s": 76
   },
   {
    "nom": "ch3",
    "fichier": "scenes/ch3.html",
-   "de": 7313,
-   "a": 12677,
+   "de": 7314,
+   "a": 12675,
    "chapitre": 3,
    "titre": "Sous caution",
-   "debut_s": 243.77
+   "debut_s": 243.8
   },
   {
    "nom": "ch4",
    "fichier": "scenes/ch4.html",
-   "de": 12677,
-   "a": 16426,
+   "de": 12675,
+   "a": 16427,
    "chapitre": 4,
    "titre": "Le 29 décembre",
-   "debut_s": 422.57
+   "debut_s": 422.5
   },
   {
    "nom": "ch5",
    "fichier": "scenes/ch5.html",
-   "de": 16426,
-   "a": 20555,
+   "de": 16427,
+   "a": 20619,
    "chapitre": 5,
    "titre": "Les complices",
-   "debut_s": 547.53
+   "debut_s": 547.57
   },
   {
    "nom": "ch6",
    "fichier": "scenes/ch6.html",
-   "de": 20555,
-   "a": 25459,
+   "de": 20619,
+   "a": 25519,
    "chapitre": 6,
    "titre": "Pas de verdict",
-   "debut_s": 685.17
+   "debut_s": 687.3
   },
   {
    "nom": "ch7",
    "fichier": "scenes/ch7.html",
-   "de": 25459,
-   "a": 28508,
+   "de": 25519,
+   "a": 28541,
    "chapitre": 7,
    "titre": "La facture",
-   "debut_s": 848.63
+   "debut_s": 850.63
   },
   {
    "nom": "fin",
    "fichier": "scenes/fin.html",
-   "de": 28508,
-   "a": 28729,
+   "de": 28541,
+   "a": 28790,
    "chapitre": null,
    "titre": null,
-   "debut_s": 950.27
+   "debut_s": 951.37
   }
  ]
 }

@@ -1,15 +1,15 @@
 {
  "fps": 30,
- "total": 25682,
- "duree_s": 856.059,
- "source": "estimation",
+ "total": 27051,
+ "duree_s": 901.713,
+ "source": "voix (mots.json aligné)",
  "taille": "1920x1080",
  "scenes": [
   {
    "nom": "intro",
    "fichier": "scenes/intro.html",
    "de": 0,
-   "a": 90,
+   "a": 77,
    "chapitre": null,
    "titre": null,
    "debut_s": 0
@@ -17,74 +17,74 @@
   {
    "nom": "ch1",
    "fichier": "scenes/ch1.html",
-   "de": 90,
-   "a": 2036,
+   "de": 77,
+   "a": 2147,
    "chapitre": 1,
    "titre": "Un mur au Salon carré",
-   "debut_s": 3
+   "debut_s": 2.57
   },
   {
    "nom": "ch2",
    "fichier": "scenes/ch2.html",
-   "de": 2036,
-   "a": 5670,
+   "de": 2147,
+   "a": 5840,
    "chapitre": 2,
    "titre": "Un tableau, deux habitudes",
-   "debut_s": 67.87
+   "debut_s": 71.57
   },
   {
    "nom": "ch3",
    "fichier": "scenes/ch3.html",
-   "de": 5670,
-   "a": 9393,
+   "de": 5840,
+   "a": 9776,
    "chapitre": 3,
    "titre": "L'ancien vitrier",
-   "debut_s": 189
+   "debut_s": 194.67
   },
   {
    "nom": "ch4",
    "fichier": "scenes/ch4.html",
-   "de": 9393,
-   "a": 12768,
+   "de": 9776,
+   "a": 13224,
    "chapitre": 4,
    "titre": "Le lundi 21 août",
-   "debut_s": 313.1
+   "debut_s": 325.87
   },
   {
    "nom": "ch5",
    "fichier": "scenes/ch5.html",
-   "de": 12768,
-   "a": 17751,
+   "de": 13224,
+   "a": 18469,
    "chapitre": 5,
    "titre": "Une enquête dans tous les sens",
-   "debut_s": 425.6
+   "debut_s": 440.8
   },
   {
    "nom": "ch6",
    "fichier": "scenes/ch6.html",
-   "de": 17751,
-   "a": 22375,
+   "de": 18469,
+   "a": 23569,
    "chapitre": 6,
    "titre": "Florence, décembre 1913",
-   "debut_s": 591.7
+   "debut_s": 615.63
   },
   {
    "nom": "ch7",
    "fichier": "scenes/ch7.html",
-   "de": 22375,
-   "a": 25476,
+   "de": 23569,
+   "a": 26831,
    "chapitre": 7,
    "titre": "La star du Louvre",
-   "debut_s": 745.83
+   "debut_s": 785.63
   },
   {
    "nom": "fin",
    "fichier": "scenes/fin.html",
-   "de": 25476,
-   "a": 25682,
+   "de": 26831,
+   "a": 27051,
    "chapitre": null,
    "titre": null,
-   "debut_s": 849.2
+   "debut_s": 894.37
   }
  ]
 }

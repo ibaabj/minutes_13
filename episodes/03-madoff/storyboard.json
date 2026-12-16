@@ -17,6 +17,13 @@
      "lieu": "fête de fin d'année, Manhattan"
     },
     {
+     "type": "video",
+     "mot": "une société de Wall Street fête la fin de l'année",
+     "dossier": "videos/traitees/manhattan-matin",
+     "legende": "Manhattan",
+     "date": "images récentes"
+    },
+    {
      "mot": "Les employés sont là",
      "type": "D3",
      "icone": "calendrier",
@@ -925,6 +932,13 @@
      "source": "Selon la plainte, 10.12.2008",
      "citation": "Tout ça n'est qu'un grand mensonge. En gros, une pyramide de Ponzi géante.",
      "surligne": "une pyramide de Ponzi géante"
+    },
+    {
+     "type": "video",
+     "mot": "La gestion de fortune est une fraude.",
+     "dossier": "videos/traitees/manhattan-nuit",
+     "legende": "Manhattan, la nuit",
+     "date": "images récentes"
     },
     {
      "mot": "Et encore : « Je suis",

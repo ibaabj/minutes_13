@@ -16,3 +16,7 @@
 
 ## Voix — 16/12/2026
 - Fish Audio sautait deux fois de suite « Il est nigérian. » (morceau 9). Phrase reformulée sans changer le fait (F01) : « Ce Nigérian est né le 11 octobre 1982. » Seul ce morceau est régénéré.
+
+## Extraits vidéo — 16/12/2026
+- Ajoutés au storyboard à la demande « compiler avec videos » : dubai-skyline-2013 (« Puis vient Dubaï. »), dubai-deira-rues (« une opération qu'elle a baptisée »)
+- Images récentes légendées « images récentes » quand elles illustrent un moment passé ; aucune source TV, YouTube ou IA.

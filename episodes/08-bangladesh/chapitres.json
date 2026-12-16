@@ -1,15 +1,15 @@
 {
  "fps": 30,
- "total": 25931,
- "duree_s": 864.381,
- "source": "estimation",
+ "total": 28481,
+ "duree_s": 949.356,
+ "source": "voix (mots.json aligné)",
  "taille": "1920x1080",
  "scenes": [
   {
    "nom": "intro",
    "fichier": "scenes/intro.html",
    "de": 0,
-   "a": 90,
+   "a": 82,
    "chapitre": null,
    "titre": null,
    "debut_s": 0
@@ -17,74 +17,74 @@
   {
    "nom": "ch1",
    "fichier": "scenes/ch1.html",
-   "de": 90,
-   "a": 2173,
+   "de": 82,
+   "a": 2288,
    "chapitre": 1,
    "titre": "Un milliard en une nuit",
-   "debut_s": 3
+   "debut_s": 2.73
   },
   {
    "nom": "ch2",
    "fichier": "scenes/ch2.html",
-   "de": 2173,
-   "a": 4674,
+   "de": 2288,
+   "a": 4892,
    "chapitre": 2,
    "titre": "Le compte de New York",
-   "debut_s": 72.43
+   "debut_s": 76.27
   },
   {
    "nom": "ch3",
    "fichier": "scenes/ch3.html",
-   "de": 4674,
-   "a": 7935,
+   "de": 4892,
+   "a": 8368,
    "chapitre": 3,
    "titre": "Un an de préparation",
-   "debut_s": 155.8
+   "debut_s": 163.07
   },
   {
    "nom": "ch4",
    "fichier": "scenes/ch4.html",
-   "de": 7935,
-   "a": 11956,
+   "de": 8368,
+   "a": 12827,
    "chapitre": 4,
    "titre": "La nuit du casse",
-   "debut_s": 264.5
+   "debut_s": 278.93
   },
   {
    "nom": "ch5",
    "fichier": "scenes/ch5.html",
-   "de": 11956,
-   "a": 17053,
+   "de": 12827,
+   "a": 18538,
    "chapitre": 5,
    "titre": "Le week-end",
-   "debut_s": 398.53
+   "debut_s": 427.57
   },
   {
    "nom": "ch6",
    "fichier": "scenes/ch6.html",
-   "de": 17053,
-   "a": 22967,
+   "de": 18538,
+   "a": 25347,
    "chapitre": 6,
    "titre": "Qui a fait ça ?",
-   "debut_s": 568.43
+   "debut_s": 617.93
   },
   {
    "nom": "ch7",
    "fichier": "scenes/ch7.html",
-   "de": 22967,
-   "a": 25726,
+   "de": 25347,
+   "a": 28254,
    "chapitre": 7,
    "titre": "Les comptes",
-   "debut_s": 765.57
+   "debut_s": 844.9
   },
   {
    "nom": "fin",
    "fichier": "scenes/fin.html",
-   "de": 25726,
-   "a": 25931,
+   "de": 28254,
+   "a": 28481,
    "chapitre": null,
    "titre": null,
-   "debut_s": 857.53
+   "debut_s": 941.8
   }
  ]
 }

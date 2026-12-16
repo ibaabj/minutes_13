@@ -136,6 +136,13 @@
      "date": "Motijheel, Dacca"
     },
     {
+     "type": "video",
+     "mot": "dans le quartier d'affaires de Motijheel",
+     "dossier": "videos/traitees/dacca-croissance",
+     "legende": "Croissance de Dacca vue par satellite (NASA)",
+     "date": "archive, domaine public"
+    },
+    {
      "mot": "elle possède un compte en dollars",
      "type": "photo",
      "img": "images/traitees/2015-federal-reserve-bank-of-new-york-from-west.jpg",
@@ -217,6 +224,13 @@
      "heure": "Jeudi soir",
      "date": "Dacca part en week-end",
      "lieu": "New York travaille encore le vendredi"
+    },
+    {
+     "type": "video",
+     "mot": "Dacca vient à peine de revenir",
+     "dossier": "videos/traitees/dacca-rue",
+     "legende": "Une rue de Dacca",
+     "date": "images récentes"
     },
     {
      "mot": "Et aux Philippines, où une partie",

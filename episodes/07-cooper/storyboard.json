@@ -633,6 +633,13 @@
      "note": "nuit noire, pluie"
     },
     {
+     "type": "video",
+     "mot": "Les nuages cachent le sol.",
+     "dossier": "videos/traitees/pluie-satellite",
+     "legende": "Pluie et nuages vus par satellite (NOAA)",
+     "date": "image de 2021, illustration"
+    },
+    {
      "mot": "Et vers vingt heures treize,",
      "type": "heure",
      "heure": "20 h 13",
@@ -922,6 +929,13 @@
       "x": 50,
       "y": 50
      }
+    },
+    {
+     "type": "video",
+     "mot": "une quinzaine de kilomètres en aval de Vancouver",
+     "dossier": "videos/traitees/fleuve-columbia",
+     "legende": "Le fleuve Columbia",
+     "date": "images récentes"
     },
     {
      "mot": "Il creuse le sable pour",

@@ -1,15 +1,15 @@
 {
  "fps": 30,
- "total": 27901,
- "duree_s": 930.049,
- "source": "estimation",
+ "total": 31268,
+ "duree_s": 1042.278,
+ "source": "voix (mots.json aligné)",
  "taille": "1920x1080",
  "scenes": [
   {
    "nom": "intro",
    "fichier": "scenes/intro.html",
    "de": 0,
-   "a": 90,
+   "a": 74,
    "chapitre": null,
    "titre": null,
    "debut_s": 0
@@ -17,74 +17,74 @@
   {
    "nom": "ch1",
    "fichier": "scenes/ch1.html",
-   "de": 90,
-   "a": 2318,
+   "de": 74,
+   "a": 2606,
    "chapitre": 1,
    "titre": "Deux gâteaux",
-   "debut_s": 3
+   "debut_s": 2.47
   },
   {
    "nom": "ch2",
    "fichier": "scenes/ch2.html",
-   "de": 2318,
-   "a": 5586,
+   "de": 2606,
+   "a": 6513,
    "chapitre": 2,
    "titre": "Le catalogue",
-   "debut_s": 77.27
+   "debut_s": 86.87
   },
   {
    "nom": "ch3",
    "fichier": "scenes/ch3.html",
-   "de": 5586,
-   "a": 11592,
+   "de": 6513,
+   "a": 13061,
    "chapitre": 3,
    "titre": "L'argent des autres",
-   "debut_s": 186.2
+   "debut_s": 217.1
   },
   {
    "nom": "ch4",
    "fichier": "scenes/ch4.html",
-   "de": 11592,
-   "a": 15688,
+   "de": 13061,
+   "a": 17568,
    "chapitre": 4,
    "titre": "Fox Hunt 2",
-   "debut_s": 386.4
+   "debut_s": 435.37
   },
   {
    "nom": "ch5",
    "fichier": "scenes/ch5.html",
-   "de": 15688,
-   "a": 21789,
+   "de": 17568,
+   "a": 24669,
    "chapitre": 5,
    "titre": "Expulsé",
-   "debut_s": 522.93
+   "debut_s": 585.6
   },
   {
    "nom": "ch6",
    "fichier": "scenes/ch6.html",
-   "de": 21789,
-   "a": 25700,
+   "de": 24669,
+   "a": 28948,
    "chapitre": 6,
    "titre": "135 mois",
-   "debut_s": 726.3
+   "debut_s": 822.3
   },
   {
    "nom": "ch7",
    "fichier": "scenes/ch7.html",
-   "de": 25700,
-   "a": 27696,
+   "de": 28948,
+   "a": 31045,
    "chapitre": 7,
    "titre": "Internet n'oublie rien",
-   "debut_s": 856.67
+   "debut_s": 964.93
   },
   {
    "nom": "fin",
    "fichier": "scenes/fin.html",
-   "de": 27696,
-   "a": 27901,
+   "de": 31045,
+   "a": 31268,
    "chapitre": null,
    "titre": null,
-   "debut_s": 923.2
+   "debut_s": 1034.83
   }
  ]
 }

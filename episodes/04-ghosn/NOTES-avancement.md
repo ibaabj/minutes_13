@@ -16,3 +16,7 @@
 
 ## Correction du 16/12/2026 (règle 3)
 - La seconde phrase du juge (« Un an et demi a passé… », F39) n'a qu'une source, Al Jazeera (S05). Le script dit maintenant « Puis, selon Al Jazeera, il ajoute : … ». Seul ce morceau de voix est régénéré (outils/voix_publiee.py --retoucher) ; l'écran portait déjà « selon Al Jazeera ».
+
+## Extraits vidéo — 16/12/2026
+- Ajoutés au storyboard à la demande « compiler avec videos » : shibuya (« À Tokyo, son avocat japonais »)
+- Images récentes légendées « images récentes » quand elles illustrent un moment passé ; aucune source TV, YouTube ou IA.

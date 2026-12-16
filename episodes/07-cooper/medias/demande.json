@@ -90,6 +90,20 @@
    "id": "fichier:File:Db_Cooper_Vane.JPG",
    "nom": "db-cooper-vane",
    "traitement": "photo"
+  },
+  {
+   "id": "commons:164721544",
+   "nom": "pluie-satellite",
+   "traitement": "video",
+   "debut": 2,
+   "duree": 5
+  },
+  {
+   "id": "commons:151752602",
+   "nom": "fleuve-columbia",
+   "traitement": "video",
+   "debut": 5,
+   "duree": 5
   }
  ]
 }

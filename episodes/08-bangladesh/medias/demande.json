@@ -53,6 +53,30 @@
    "sources": "commons,archive",
    "type": "video",
    "n": 8
+  },
+  {
+   "q": "Dhaka",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 10
+  },
+  {
+   "q": "Manila Makati",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 10
+  },
+  {
+   "q": "Federal Reserve Bank of New York",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 10
+  },
+  {
+   "q": "Bangladesh Bank",
+   "sources": "commons,archive",
+   "type": "video",
+   "n": 10
   }
  ],
  "prendre": [
@@ -65,6 +89,20 @@
    "id": "fichier:File:2015_Federal_Reserve_Bank_of_New_York_from_west.jpg",
    "nom": "2015-federal-reserve-bank-of-new-york-from-west",
    "traitement": "photo"
+  },
+  {
+   "id": "commons:133652783",
+   "nom": "dacca-croissance",
+   "traitement": "video",
+   "debut": 2,
+   "duree": 5
+  },
+  {
+   "id": "commons:198644750",
+   "nom": "dacca-rue",
+   "traitement": "video",
+   "debut": 5,
+   "duree": 5
   }
  ]
 }

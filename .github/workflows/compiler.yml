@@ -116,6 +116,7 @@ jobs:
           python outils/relecture.py $EP --short
       - name: Scènes aux temps réels de la voix
         run: |
+          python outils/traitement.py sequences $EP     # extraits vidéo -> JPG : scenes.mjs compte leurs images
           node outils/scenes.mjs $EP --strict
           node outils/scenes.mjs $EP --short --strict
           python outils/metadonnees.py $EP

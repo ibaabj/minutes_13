@@ -90,6 +90,20 @@
    "id": "fichier:File:Alcatraz_Island_March_1962.jpg",
    "nom": "alcatraz-island-march-1962",
    "traitement": "photo"
+  },
+  {
+   "id": "commons:5219085",
+   "nom": "golden-gate-1936",
+   "traitement": "video",
+   "debut": 20,
+   "duree": 5
+  },
+  {
+   "id": "commons:60457739",
+   "nom": "golden-gate-2017",
+   "traitement": "video",
+   "debut": 5,
+   "duree": 5
   }
  ]
 }

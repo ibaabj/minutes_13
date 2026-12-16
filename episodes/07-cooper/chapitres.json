@@ -1,15 +1,15 @@
 {
  "fps": 30,
- "total": 25907,
- "duree_s": 863.551,
- "source": "estimation",
+ "total": 28985,
+ "duree_s": 966.153,
+ "source": "voix (mots.json aligné)",
  "taille": "1920x1080",
  "scenes": [
   {
    "nom": "intro",
    "fichier": "scenes/intro.html",
    "de": 0,
-   "a": 90,
+   "a": 86,
    "chapitre": null,
    "titre": null,
    "debut_s": 0
@@ -17,74 +17,74 @@
   {
    "nom": "ch1",
    "fichier": "scenes/ch1.html",
-   "de": 90,
-   "a": 2083,
+   "de": 86,
+   "a": 2273,
    "chapitre": 1,
    "titre": "La nuit du vol 305",
-   "debut_s": 3
+   "debut_s": 2.87
   },
   {
    "nom": "ch2",
    "fichier": "scenes/ch2.html",
-   "de": 2083,
-   "a": 5913,
+   "de": 2273,
+   "a": 6668,
    "chapitre": 2,
    "titre": "Un ciel sans contrôle",
-   "debut_s": 69.43
+   "debut_s": 75.77
   },
   {
    "nom": "ch3",
    "fichier": "scenes/ch3.html",
-   "de": 5913,
-   "a": 9403,
+   "de": 6668,
+   "a": 10365,
    "chapitre": 3,
    "titre": "Deux cent mille dollars",
-   "debut_s": 197.1
+   "debut_s": 222.27
   },
   {
    "nom": "ch4",
    "fichier": "scenes/ch4.html",
-   "de": 9403,
-   "a": 11930,
+   "de": 10365,
+   "a": 13016,
    "chapitre": 4,
    "titre": "Le saut",
-   "debut_s": 313.43
+   "debut_s": 345.5
   },
   {
    "nom": "ch5",
    "fichier": "scenes/ch5.html",
-   "de": 11930,
-   "a": 16552,
+   "de": 13016,
+   "a": 18395,
    "chapitre": 5,
    "titre": "NORJAK",
-   "debut_s": 397.67
+   "debut_s": 433.87
   },
   {
    "nom": "ch6",
    "fichier": "scenes/ch6.html",
-   "de": 16552,
-   "a": 22262,
+   "de": 18395,
+   "a": 24895,
    "chapitre": 6,
    "titre": "Aucun verdict",
-   "debut_s": 551.73
+   "debut_s": 613.17
   },
   {
    "nom": "ch7",
    "fichier": "scenes/ch7.html",
-   "de": 22262,
-   "a": 25701,
+   "de": 24895,
+   "a": 28749,
    "chapitre": 7,
    "titre": "Le verrou Cooper",
-   "debut_s": 742.07
+   "debut_s": 829.83
   },
   {
    "nom": "fin",
    "fichier": "scenes/fin.html",
-   "de": 25701,
-   "a": 25907,
+   "de": 28749,
+   "a": 28985,
    "chapitre": null,
    "titre": null,
-   "debut_s": 856.7
+   "debut_s": 958.3
   }
  ]
 }

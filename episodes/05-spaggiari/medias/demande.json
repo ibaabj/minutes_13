@@ -100,6 +100,20 @@
    "id": "fichier:File:Palais_de_Justice_Nice_facade_2026.JPG",
    "nom": "palais-de-justice-nice-facade-2026",
    "traitement": "photo"
+  },
+  {
+   "id": "commons:122756604",
+   "nom": "nice-port-lympia",
+   "traitement": "video",
+   "debut": 8,
+   "duree": 5
+  },
+  {
+   "id": "commons:52571887",
+   "nom": "nice-port",
+   "traitement": "video",
+   "debut": 5,
+   "duree": 5
   }
  ]
 }

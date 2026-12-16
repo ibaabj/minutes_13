@@ -89,6 +89,20 @@
    "id": "fichier:File:Butner.FCI.jpg",
    "nom": "butner-fci",
    "traitement": "photo"
+  },
+  {
+   "id": "commons:127741592",
+   "nom": "manhattan-matin",
+   "traitement": "video",
+   "debut": 10,
+   "duree": 5
+  },
+  {
+   "id": "commons:127757265",
+   "nom": "manhattan-nuit",
+   "traitement": "video",
+   "debut": 10,
+   "duree": 5
   }
  ]
 }

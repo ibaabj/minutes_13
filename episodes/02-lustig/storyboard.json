@@ -567,6 +567,13 @@
      ]
     },
     {
+     "type": "video",
+     "mot": "L'hôtel de Crillon, place de la Concorde",
+     "dossier": "videos/traitees/hotel-de-crillon-ai120357",
+     "legende": "Hôtel de Crillon",
+     "date": "archive"
+    },
+    {
      "mot": "Le Crillon, lui, est bien",
      "type": "frise",
      "titre": "Hôtel de Crillon",
@@ -1092,10 +1099,11 @@
      "legende": "en faux billets, 1930-1935, selon le procureur"
     },
     {
+     "type": "video",
      "mot": "Les billets ont même un",
-     "type": "mot",
-     "etiquette": "Surnom des billets",
-     "texte": "« L'argent de Lustig »"
+     "dossier": "videos/traitees/gov-archives-arc-13214",
+     "legende": "« Know Your Money », film du Trésor américain",
+     "date": "archive, domaine public"
     },
     {
      "mot": "Selon le Secret Service, quatre",

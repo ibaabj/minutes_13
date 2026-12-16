@@ -26,3 +26,7 @@ Transcription faster-whisper (small) : les 4 variantes donnent exactement la phr
 | [whispering] | 2,77 s | −29,4 dB | chuchotée : **gardée**, très rarement |
 
 Ces mesures disent si la balise change le rendu, pas si l'intention est réussie : à réécouter (fichiers dans la pré-version voix-r1).
+
+## Extraits vidéo — 16/12/2026
+- Ajoutés au storyboard à la demande « compiler avec videos » : seine-louvre-2022 (« Sauf que dehors »), galerie-apollon-video (« À l'intérieur, il y a des visiteurs »)
+- Images récentes légendées « images récentes » quand elles illustrent un moment passé ; aucune source TV, YouTube ou IA.

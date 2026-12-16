@@ -13,3 +13,7 @@
 - [ ] I. Rendu
 - [ ] J. Publication
 - [ ] VALIDATION 3
+
+## Extraits vidéo — 16/12/2026
+- Ajoutés au storyboard à la demande « compiler avec videos » : nice-port (« Nice. Lundi 19 juillet 1976 »), nice-port-lympia (« le président Valéry Giscard d'Estaing est en visite »)
+- Images récentes légendées « images récentes » quand elles illustrent un moment passé ; aucune source TV, YouTube ou IA.

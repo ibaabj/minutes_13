@@ -1,15 +1,15 @@
 {
  "fps": 30,
- "total": 28642,
- "duree_s": 954.746,
- "source": "estimation",
+ "total": 30755,
+ "duree_s": 1025.167,
+ "source": "voix (mots.json aligné)",
  "taille": "1920x1080",
  "scenes": [
   {
    "nom": "intro",
    "fichier": "scenes/intro.html",
    "de": 0,
-   "a": 90,
+   "a": 88,
    "chapitre": null,
    "titre": null,
    "debut_s": 0
@@ -17,74 +17,74 @@
   {
    "nom": "ch1",
    "fichier": "scenes/ch1.html",
-   "de": 90,
-   "a": 1935,
+   "de": 88,
+   "a": 2030,
    "chapitre": 1,
    "titre": "Un dimanche matin",
-   "debut_s": 3
+   "debut_s": 2.93
   },
   {
    "nom": "ch2",
    "fichier": "scenes/ch2.html",
-   "de": 1935,
-   "a": 7750,
+   "de": 2030,
+   "a": 8572,
    "chapitre": 2,
    "titre": "La galerie d'Apollon",
-   "debut_s": 64.5
+   "debut_s": 67.67
   },
   {
    "nom": "ch3",
    "fichier": "scenes/ch3.html",
-   "de": 7750,
-   "a": 12287,
+   "de": 8572,
+   "a": 13499,
    "chapitre": 3,
    "titre": "Le plan",
-   "debut_s": 258.33
+   "debut_s": 285.73
   },
   {
    "nom": "ch4",
    "fichier": "scenes/ch4.html",
-   "de": 12287,
-   "a": 17018,
+   "de": 13499,
+   "a": 18301,
    "chapitre": 4,
    "titre": "Huit minutes",
-   "debut_s": 409.57
+   "debut_s": 449.97
   },
   {
    "nom": "ch5",
    "fichier": "scenes/ch5.html",
-   "de": 17018,
-   "a": 22619,
+   "de": 18301,
+   "a": 24235,
    "chapitre": 5,
    "titre": "Les traces",
-   "debut_s": 567.27
+   "debut_s": 610.03
   },
   {
    "nom": "ch6",
    "fichier": "scenes/ch6.html",
-   "de": 22619,
-   "a": 25886,
+   "de": 24235,
+   "a": 27883,
    "chapitre": 6,
    "titre": "Le butin",
-   "debut_s": 753.97
+   "debut_s": 807.83
   },
   {
    "nom": "ch7",
    "fichier": "scenes/ch7.html",
-   "de": 25886,
-   "a": 28419,
+   "de": 27883,
+   "a": 30517,
    "chapitre": 7,
    "titre": "La facture",
-   "debut_s": 862.87
+   "debut_s": 929.43
   },
   {
    "nom": "fin",
    "fichier": "scenes/fin.html",
-   "de": 28419,
-   "a": 28642,
+   "de": 30517,
+   "a": 30755,
    "chapitre": null,
    "titre": null,
-   "debut_s": 947.3
+   "debut_s": 1017.23
   }
  ]
 }

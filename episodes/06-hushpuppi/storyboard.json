@@ -172,12 +172,11 @@
      "trajet": true
     },
     {
+     "type": "video",
      "mot": "Puis vient Dubaï.",
-     "type": "photo",
-     "img": "images/traitees/dubai-gold-souq-entrance-and-dubai-police-vehicle.jpg",
+     "dossier": "videos/traitees/dubai-skyline-2013",
      "legende": "Dubaï",
-     "date": "Deira, photo d'illustration",
-     "mouvement": "droite"
+     "date": "2013"
     },
     {
      "mot": "Le FBI a retrouvé le contrat",
@@ -595,12 +594,11 @@
    "humeur": "tension",
    "plans": [
     {
+     "type": "video",
      "mot": "une opération qu'elle a baptisée",
-     "type": "photo",
-     "img": "images/traitees/dubai-police-supercars-12382810395.jpg",
-     "legende": "Police de Dubaï",
-     "date": "photo d'illustration, 2014",
-     "mouvement": "gauche"
+     "dossier": "videos/traitees/dubai-deira-rues",
+     "legende": "Dubaï, quartier de Deira",
+     "date": "images récentes"
     },
     {
      "mot": "La chasse au renard, deuxième",

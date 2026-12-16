@@ -1359,6 +1359,13 @@
      "phrase": "Il voulait l'enlever au Louvre. Il en a fait la star du Louvre."
     },
     {
+     "type": "video",
+     "mot": "Il en a fait la star du Louvre.",
+     "dossier": "videos/traitees/salle-joconde-2013",
+     "legende": "La salle de la Joconde",
+     "date": "2013"
+    },
+    {
      "mot": "Pendant deux ans, le monde",
      "type": "photo",
      "img": "images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg",
@@ -1386,6 +1393,13 @@
      "heure": "2025",
      "date": "19 octobre 2025",
      "lieu": "le Louvre de nouveau cambriolé"
+    },
+    {
+     "type": "video",
+     "mot": "Mais c'est une autre pièce du dossier.",
+     "dossier": "videos/traitees/galerie-apollon-video",
+     "legende": "Galerie d'Apollon",
+     "date": "images récentes"
     }
    ]
   }

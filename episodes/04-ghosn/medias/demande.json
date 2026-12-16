@@ -90,6 +90,13 @@
    "id": "fichier:File:FlightCase.jpg",
    "nom": "flightcase",
    "traitement": "photo"
+  },
+  {
+   "id": "commons:8804999",
+   "nom": "shibuya",
+   "traitement": "video",
+   "debut": 5,
+   "duree": 5
   }
  ]
 }

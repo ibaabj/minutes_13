@@ -13,3 +13,7 @@
 - [ ] I. Rendu
 - [ ] J. Publication
 - [ ] VALIDATION 3
+
+## Extraits vidéo — 16/12/2026
+- Ajoutés au storyboard à la demande « compiler avec videos » : hotel-de-crillon-ai120357 (« L'hôtel de Crillon, place de la Concorde »), gov-archives-arc-13214 (« Les billets ont même un »)
+- Images récentes légendées « images récentes » quand elles illustrent un moment passé ; aucune source TV, YouTube ou IA.

@@ -949,11 +949,11 @@
      ]
     },
     {
+     "type": "video",
      "mot": "À Tokyo, son avocat japonais",
-     "type": "mot",
-     "etiquette": "Junichiro Hironaka, son avocat",
-     "texte": "« Abasourdi »",
-     "note": "il n'avait pas été prévenu"
+     "dossier": "videos/traitees/shibuya",
+     "legende": "Tokyo, carrefour de Shibuya",
+     "date": "images récentes"
     },
     {
      "mot": "En janvier 2020, toute l'équipe",

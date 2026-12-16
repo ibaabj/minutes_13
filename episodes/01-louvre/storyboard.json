@@ -41,11 +41,11 @@
      "date": "Léonard de Vinci"
     },
     {
+     "type": "video",
      "mot": "Sauf que dehors",
-     "type": "photo",
-     "img": "images/traitees/facade-louvre-seine.jpg",
-     "legende": "Le Louvre, côté Seine",
-     "mouvement": "avant"
+     "dossier": "videos/traitees/seine-louvre-2022",
+     "legende": "La Seine et le Louvre",
+     "date": "images de 2022"
     },
     {
      "mot": "Un camion avec une nacelle",
@@ -669,14 +669,11 @@
      "rouge": true
     },
     {
+     "type": "video",
      "mot": "À l'intérieur, il y a des visiteurs",
-     "type": "photo",
-     "img": "images/traitees/galerie-apollon.jpg",
-     "cadrage": {
-      "x": 50,
-      "y": 60
-     },
-     "mouvement": "gauche"
+     "dossier": "videos/traitees/galerie-apollon-video",
+     "legende": "Galerie d'Apollon",
+     "date": "images récentes"
     },
     {
      "mot": "Cinq sont dans la salle",
