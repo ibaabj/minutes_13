@@ -99,7 +99,7 @@ _7:15.4 → 9:45.6 · fond noir_
 | # | Début | Durée | Phrase | Ce qu'on voit | Caméra | Médias | Code |
 |---|---|---|---|---|---|---|---|
 | 1 | 7:15.4 | 4.9 s (2 plans) | Dubaï. Juin 2020. La police de Dubaï lance | Ouverture : « Chapitre 4 — Fox Hunt 2 », chronomètre, note « 25.06.2020 » | poussée lente + gros plan | — | D1 |
-| 2 | 7:20.2 | 3.8 s (2 plans) | une opération qu'elle a baptisée « Fox Hunt 2 ». | Extrait vidéo : Dubaï, quartier de Deira | poussée légère + gros plan | ✗ videos/traitees/dubai-deira-rues | Archive vidéo |
+| 2 | 7:20.2 | 3.8 s (2 plans) | une opération qu'elle a baptisée « Fox Hunt 2 ». | Extrait vidéo : Dubaï, la Creek | poussée légère + gros plan | ✗ videos/traitees/dubai-deira-rues | Archive vidéo |
 | 3 | 7:24.0 | 3.0 s | La chasse au renard, deuxième épisode. | Mot clé : « Fox Hunt 2 » + note « la chasse au renard » | poussée lente | — | Doc. mot clé |
 | 4 | 7:27.0 | 7.0 s (2 plans) | Car il y a eu un premier épisode : une opération du même nom, en février 2020, contre un autre groupe. | Frise : Février 2020 Fox Hunt, un autre groupe / Juin 2020 Fox Hunt 2 | panoramique latéral + gros plan | — | Doc. frise |
 | 5 | 7:34.0 | 3.2 s | Début juin, Ramon Abbas est arrêté. | Raccord : menottes — arrêté à Dubaï | bascule de point + geste | — | D3 |
