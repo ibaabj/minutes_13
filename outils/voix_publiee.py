@@ -65,27 +65,35 @@ def retouches(ep: Path) -> dict:
     if not f.exists():
         return {}
     r = json.loads(f.read_text(encoding='utf-8'))
-    return {k: sorted(set(r.get(k) or [])) for k in ('voix', 'voix-short') if r.get(k)}
+    out = {k: sorted(set(r.get(k) or [])) for k in ('voix', 'voix-short') if r.get(k)}
+    for k, ids in (r.get('egaliser') or {}).items():   # {"egaliser": {"voix": [46]}} : volume seulement, sans appel Fish
+        if ids:
+            out[f'egaliser:{k}'] = sorted(set(ids))
+    return out
 
 
 def retoucher(ep: Path, tag: str) -> int:
     """Régénère seulement les morceaux listés, les autres sont découpés dans la voix publiée."""
     a_faire = retouches(ep)
+    src = ep / 'voix' / 'source.json'
+    deja = json.loads(src.read_text(encoding='utf-8')).get('retouches', {}) if src.exists() else {}
     sauve = ep / 'voix' / '_retouche'; sauve.mkdir(exist_ok=True)
     texte = {'voix': 'script.txt', 'voix-short': 'short.txt'}
     # chaque voix est reconstruite : morceaux listés + morceaux dont le texte a changé régénérés, les autres découpés
     for nom in texte:
-        ids = a_faire.get(nom, [])
+        ids = sorted(set(a_faire.get(nom, [])) - set(deja.get(nom, [])))          # déjà régénérés : on garde la prise publiée
+        egal = sorted(set(a_faire.get(f'egaliser:{nom}', [])) - set(deja.get(f'egaliser:{nom}', [])))
         mp3, mj = ep / 'voix' / f'{nom}.mp3', ep / 'voix' / f'{nom}.morceaux.json'
         shutil.copy(mp3, sauve / f'{nom}.mp3'); shutil.copy(mj, sauve / f'{nom}.morceaux.json')
         M = json.loads(mj.read_text(encoding='utf-8'))
         cmd = [sys.executable, str(Path(__file__).parent / 'fish_tts.py'), str(ep / texte[nom]), '--out', str(mp3),
                '--avant', str(M.get('avant_s', 0)), '--apres', str(M.get('apres_s', 0)),
                '--reprendre-de', str(sauve / f'{nom}.mp3')] + (['--regenerer', ','.join(map(str, ids))] if ids else [])
+        if egal:
+            cmd += ['--egaliser', ','.join(map(str, egal))]
         print(' '.join(cmd[1:]), flush=True)
         if subprocess.run(cmd).returncode != 0:
             return 1
-    src = ep / 'voix' / 'source.json'
     s = json.loads(src.read_text(encoding='utf-8'))
     s.update({'release': tag, **origine(), 'empreinte': empreinte(ep), 'retouches': a_faire})
     if not origine():

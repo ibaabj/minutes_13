@@ -182,11 +182,27 @@ def sonie(f):
     return float(json.loads(r.stderr[r.stderr.rfind('{'):r.stderr.rfind('}') + 1])['input_i'])
 
 
-def ajuster_volume(f, gain_db):
+def ajuster_volume(f, gain_db, dest=None):
     tmp = f.with_name(f.stem + '_vol' + f.suffix)
+    codec = ['-c:a', 'pcm_s16le'] if f.suffix == '.wav' else ['-c:a', 'libmp3lame', '-b:a', '192k']
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(f), '-af', f'volume={gain_db:.2f}dB', '-ar', '44100',
-                    '-c:a', 'libmp3lame', '-b:a', '192k', str(tmp)], check=True)
-    tmp.replace(f)
+                    *codec, str(tmp)], check=True)
+    tmp.replace(dest or f)
+
+
+def caler_sur_voisins(fichiers, k, exclus, tmp=None):
+    """Ramène le morceau k à la sonie médiane de ses voisins (3 de chaque côté, hors morceaux régénérés)."""
+    v = sorted(sonie(fichiers[j]) for j in range(max(0, k - 3), min(len(fichiers), k + 4)) if j != k and j not in exclus)
+    if not v:
+        return 0.0
+    g = v[len(v) // 2] - sonie(fichiers[k])
+    if abs(g) > 0.3:
+        if tmp is not None:   # morceau pris du cache : copie ajustée, le cache reste intact
+            dest = tmp / f'cale_{k:03d}{fichiers[k].suffix}'
+            ajuster_volume(fichiers[k], g, dest=dest); fichiers[k] = dest
+        else:
+            ajuster_volume(fichiers[k], g)
+    return g
 
 
 def amorcer_cache(ancienne, morceaux_json, cache):
@@ -252,6 +268,7 @@ def main():
     ap.add_argument('--prononciation')
     ap.add_argument('--regenerer', default='', help='ids de morceaux à régénérer malgré le cache, ex. 4,7')
     ap.add_argument('--reprendre-de', help='voix déjà assemblée dont on découpe les morceaux (avec son .morceaux.json)')
+    ap.add_argument('--egaliser', default='', help='ids de morceaux à ramener au volume de leurs voisins, sans appel Fish')
     ap.add_argument('--decoupe', action='store_true', help='affiche le découpage sans appel réseau')
     ap.add_argument('--test-balises', help='phrase de test : génère 3 variantes avec balises')
     ap.add_argument('--balises', default='[softly],[whispering],[serious]')
@@ -296,7 +313,7 @@ def main():
         if not mj.exists():
             mj = sortie.with_suffix('.morceaux.json')
         amorcer_cache(anc, mj, cache)
-    fichiers, nouveaux = [], 0
+    fichiers, nouveaux, a_caler = [], 0, []
     for m in morceaux:
         h = empreinte(m['texte_envoye'], voix, modele)
         f = cache / f'{h}.mp3'
@@ -321,8 +338,18 @@ def main():
             print(f'  morceau {m["id"]} régénéré, volume ajusté de {g:+.1f} dB')
             if ancien.suffix == '.wav':
                 ancien.unlink()
+        elif a.reprendre_de:
+            a_caler.append(len(fichiers))   # texte nouveau : pas d'ancienne version, on se cale sur les voisins
         nouveaux += 1; fichiers.append(f)
         time.sleep(1.0)
+    for k in a_caler:
+        print(f'  morceau {morceaux[k]["id"]} (texte nouveau) calé sur ses voisins : {caler_sur_voisins(fichiers, k, set(a_caler)):+.1f} dB')
+    egal = {int(x) for x in a.egaliser.split(',') if x.strip()}
+    if egal:
+        tmp = sortie.parent / '_assemblage'; tmp.mkdir(exist_ok=True)
+        idx = [k for k, m in enumerate(morceaux) if m['id'] in egal]
+        for k in idx:
+            print(f'  morceau {morceaux[k]["id"]} égalisé sur ses voisins : {caler_sur_voisins(fichiers, k, set(idx), tmp):+.1f} dB')
     total = assembler(morceaux, fichiers, sortie, a.avant, a.apres)
     json.dump({'modele': modele, 'sortie': sortie.name, 'avant_s': a.avant, 'apres_s': a.apres, 'duree_s': round(duree(sortie), 3), 'morceaux': morceaux},
               open(sortie.with_suffix('.morceaux.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

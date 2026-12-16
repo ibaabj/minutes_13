@@ -1,4 +1,5 @@
 # Épisodes dont la voix off est à générer (un dossier par ligne). Modifier ce fichier et pousser lance .github/workflows/voix.yml.
 # Seuls les épisodes dont NOTES-avancement.md coche la VALIDATION 1 sont traités.
-# 2026-12-16 : 06-hushpuppi, morceau 9 reformulé (« Il est nigérian. » sauté deux fois)
+# 2026-12-16 : égalisation du volume (sans appel Fish) : 04/46 et 06/9
+04-ghosn
 06-hushpuppi

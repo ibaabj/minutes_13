@@ -3,5 +3,10 @@
   9
  ],
  "voix-short": [],
- "motif": "Réécoute du 16/12/2026 : « Il est nigérian. » sauté ; 2e passage : toujours sauté, phrase reformulée « Ce Nigérian est né le… » (même fait F01)"
+ "motif": "Réécoute du 16/12/2026 : « Il est nigérian. » sauté ; 2e passage : toujours sauté, phrase reformulée « Ce Nigérian est né le… » (même fait F01) ; volume du morceau 9 ramené à celui de ses voisins (sans appel Fish)",
+ "egaliser": {
+  "voix": [
+   9
+  ]
+ }
 }
