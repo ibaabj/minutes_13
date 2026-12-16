@@ -1,0 +1,1591 @@
+{
+ "episode": 6,
+ "titre": "Hushpuppi, la chute du roi d'Instagram",
+ "rubrique": "Cybercrime",
+ "_aide": "Chaque plan commence sur le mot « mot » (copié du script). Médias relatifs à medias/. Types : voir motion-studio/gabarits.js. Les chiffres affichés viennent tous du script (donc de faits.md).",
+ "chapitres": [
+  {
+   "titre": "Deux gâteaux",
+   "note": "11.10.2017",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "la photo d'un gâteau",
+     "type": "heure",
+     "heure": "2017",
+     "date": "11 octobre 2017",
+     "lieu": "un gâteau d'anniversaire"
+    },
+    {
+     "mot": "Dessus, on peut lire",
+     "type": "mot",
+     "etiquette": "Inscription sur le gâteau",
+     "texte": "Happy Birthday Ramon",
+     "note": "merci Gucci"
+    },
+    {
+     "mot": "Un an plus tard, le 12 octobre 2018",
+     "type": "heure",
+     "heure": "2018",
+     "date": "12 octobre 2018",
+     "lieu": "un autre gâteau — merci Fendi"
+    },
+    {
+     "mot": "Deux gâteaux. Deux grandes marques.",
+     "type": "D4",
+     "titre": "Pièces à conviction",
+     "objets": [
+      {
+       "icone": "document",
+       "nom": "Publication Instagram",
+       "date": "11 octobre 2017"
+      },
+      {
+       "icone": "document",
+       "nom": "Publication Instagram",
+       "date": "12 octobre 2018"
+      }
+     ]
+    },
+    {
+     "mot": "Car en juin 2020, un agent du FBI",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "un agent du FBI, juin 2020"
+    },
+    {
+     "mot": "Il s'en sert pour confirmer",
+     "type": "mot",
+     "etiquette": "Document judiciaire — juin 2020",
+     "texte": "Date de naissance",
+     "note": "confirmée"
+    },
+    {
+     "mot": "Cet homme a plus de deux millions d'abonnés",
+     "type": "chiffre",
+     "valeur": 2,
+     "prefixe": "+ de ",
+     "unite": "millions",
+     "legende": "d'abonnés sur Instagram"
+    },
+    {
+     "mot": "Sur Snapchat, il s'appelle lui-même",
+     "type": "mot",
+     "etiquette": "Snapchat — nom affiché",
+     "texte": "The Billionaire Gucci Master",
+     "note": "!!!"
+    },
+    {
+     "mot": "Le monde le connaît sous un autre nom",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Hushpuppi",
+     "statut": "Ramon Abbas — condamné en 2022"
+    },
+    {
+     "mot": "Moins d'un an plus tard",
+     "type": "D3",
+     "icone": "balance",
+     "legende": "il plaide coupable"
+    },
+    {
+     "mot": "Selon le parquet, de son propre aveu",
+     "type": "chiffre",
+     "valeur": 300,
+     "prefixe": "+ de ",
+     "unite": "millions $",
+     "legende": "conspiré à blanchir en 18 mois, de son propre aveu (parquet)"
+    },
+    {
+     "mot": "Ici Minutes 13",
+     "type": "mot",
+     "etiquette": "Minutes 13 — dossier n° 06",
+     "texte": "Hushpuppi",
+     "rouge": true
+    },
+    {
+     "mot": "Y compris à ceux qui",
+     "type": "C3",
+     "phrase": "Y compris à ceux qui le cherchaient."
+    }
+   ]
+  },
+  {
+   "titre": "Le catalogue",
+   "note": "11 octobre 1982",
+   "humeur": "calme",
+   "plans": [
+    {
+     "mot": "Il est né le 11 octobre 1982",
+     "type": "heure",
+     "heure": "1982",
+     "date": "11 octobre 1982",
+     "lieu": "passeports, visa américain de 2012"
+    },
+    {
+     "mot": "Le 11 octobre. Retenez-la.",
+     "type": "mot",
+     "etiquette": "Date de naissance",
+     "texte": "11 octobre",
+     "note": "retenez-la",
+     "rouge": true
+    },
+    {
+     "mot": "C'est lui-même qui le racontera",
+     "type": "D3",
+     "icone": "lettre",
+     "legende": "parti de rien, comme vendeur"
+    },
+    {
+     "mot": "Son parcours passe par la Malaisie.",
+     "type": "D6",
+     "titre": "Parcours",
+     "centre": [
+      55,
+      15
+     ],
+     "zoom": 700,
+     "pays": [
+      "Nigeria",
+      "Malaysia",
+      "United Arab Emirates"
+     ],
+     "points": [
+      {
+       "lon": 8.0,
+       "lat": 9.5,
+       "l": "Nigeria"
+      },
+      {
+       "lon": 101.7,
+       "lat": 3.1,
+       "l": "Malaisie"
+      },
+      {
+       "lon": 55.27,
+       "lat": 25.2,
+       "l": "Dubaï",
+       "rouge": true
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "Puis vient Dubaï.",
+     "type": "photo",
+     "img": "images/traitees/dubai-gold-souq-entrance-and-dubai-police-vehicle.jpg",
+     "legende": "Dubaï",
+     "date": "Deira, photo d'illustration",
+     "mouvement": "droite"
+    },
+    {
+     "mot": "Le FBI a retrouvé le contrat",
+     "type": "mot",
+     "etiquette": "Résidence, Dubaï",
+     "texte": "Palazzo Versace",
+     "note": "avril 2020 → mai 2021"
+    },
+    {
+     "mot": "Et, pour ceux qui auraient un doute",
+     "type": "D3",
+     "icone": "repere",
+     "legende": "publication géolocalisée"
+    },
+    {
+     "mot": "Sur Instagram, justement, il s'appelle",
+     "type": "mot",
+     "etiquette": "Instagram",
+     "texte": "hushpuppi",
+     "note": "« Ray Hushpuppi », « Hush »"
+    },
+    {
+     "mot": "Et ce qu'il y montre, c'est un catalogue",
+     "type": "D4",
+     "titre": "Le catalogue",
+     "objets": [
+      {
+       "icone": "gilet",
+       "nom": "Vêtements",
+       "date": "de créateurs"
+      },
+      {
+       "icone": "chrono",
+       "nom": "Montres",
+       "date": "de luxe"
+      },
+      {
+       "icone": "voiture",
+       "nom": "Voitures",
+       "date": "Rolls-Royce, Bentley, Ferrari"
+      },
+      {
+       "icone": "sac",
+       "nom": "Sacs",
+       "date": "Gucci, Chanel, Fendi"
+      }
+     ]
+    },
+    {
+     "mot": "Des jets privés.",
+     "type": "D3",
+     "icone": "avion",
+     "legende": "des jets privés"
+    },
+    {
+     "mot": "le compte compte plus de",
+     "type": "chiffre",
+     "valeur": 2,
+     "prefixe": "+ de ",
+     "unite": "millions",
+     "legende": "d'abonnés, selon le FBI (juin 2020)"
+    },
+    {
+     "mot": "Sur son profil, une seule ligne",
+     "type": "mot",
+     "etiquette": "Profil Instagram",
+     "texte": "Real estate developer",
+     "note": "promoteur immobilier"
+    },
+    {
+     "mot": "Son nom affiché, relevé noir",
+     "type": "D5",
+     "source": "Ce qu'a relevé le FBI, juin 2020",
+     "citation": "Son nom affiché, relevé noir sur blanc par le FBI, est « The Billionaire Gucci Master », suivi de trois points d'exclamation.",
+     "surligne": "The Billionaire Gucci Master",
+     "resume": true
+    },
+    {
+     "mot": "Le surnom fera le tour",
+     "type": "mot",
+     "etiquette": "Le surnom repris par",
+     "texte": "Forbes · Bloomberg · Fortune"
+    },
+    {
+     "mot": "Le problème, c'est que les",
+     "type": "C3",
+     "phrase": "Ils ne parlent pas d'immeubles."
+    },
+    {
+     "mot": "En revanche, ils parlent beaucoup d'argent.",
+     "type": "D3",
+     "icone": "billets",
+     "legende": "de l'argent qui n'était pas le sien"
+    }
+   ]
+  },
+  {
+   "titre": "L'argent des autres",
+   "note": "BEC",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "Et seulement ça.",
+     "type": "mot",
+     "etiquette": "Ce que la justice a établi",
+     "texte": "Seulement ça"
+    },
+    {
+     "mot": "Ramon Abbas a participé à",
+     "type": "D2",
+     "titre": "Selon la justice américaine",
+     "blocs": [
+      {
+       "t": "Crimes",
+       "s": "banques piratées, BEC",
+       "i": "ordinateur"
+      },
+      {
+       "t": "Argent volé",
+       "s": "des victimes",
+       "i": "billets"
+      },
+      {
+       "t": "Blanchiment",
+       "s": "association de malfaiteurs",
+       "i": "reseau"
+      }
+     ]
+    },
+    {
+     "mot": "des escroqueries dites",
+     "type": "mot",
+     "etiquette": "Courriel d'entreprise compromis",
+     "texte": "BEC",
+     "note": "en anglais"
+    },
+    {
+     "mot": "On ne vous expliquera pas",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "pas de méthode"
+    },
+    {
+     "mot": "Et ce n'est pas un",
+     "type": "C3",
+     "phrase": "Ce n'est pas un tutoriel."
+    },
+    {
+     "mot": "Ce qu'on peut raconter, ce sont",
+     "type": "D6",
+     "titre": "Les victimes citées par la justice",
+     "centre": [
+      -10,
+      40
+     ],
+     "zoom": 480,
+     "pays": [
+      "Qatar",
+      "United States of America",
+      "Malta",
+      "United Kingdom"
+     ],
+     "points": [
+      {
+       "lon": -74.0,
+       "lat": 40.7,
+       "l": "New York"
+      },
+      {
+       "lon": -1.5,
+       "lat": 52.5,
+       "l": "Royaume-Uni"
+      },
+      {
+       "lon": 14.4,
+       "lat": 35.9,
+       "l": "Malte"
+      },
+      {
+       "lon": 51.2,
+       "lat": 25.3,
+       "l": "Qatar",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Il veut construire une école",
+     "type": "mot",
+     "etiquette": "Victime n° 1 — Qatar",
+     "texte": "Une école internationale",
+     "note": "un homme d'affaires"
+    },
+    {
+     "mot": "il cherche un prêt de",
+     "type": "chiffre",
+     "valeur": 15,
+     "unite": "millions $",
+     "legende": "le prêt recherché"
+    },
+    {
+     "mot": "Selon l'acte d'accusation, Abbas et",
+     "type": "D2",
+     "titre": "L'affaire de l'école, selon l'acte d'accusation",
+     "blocs": [
+      {
+       "t": "Le prêt",
+       "s": "promis",
+       "i": "document"
+      },
+      {
+       "t": "Des « frais »",
+       "s": "réclamés",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "L'escroquerie porte, au total",
+     "type": "chiffre",
+     "valeur": 1.1,
+     "dec": 1,
+     "prefixe": "+ de ",
+     "unite": "million $",
+     "legende": "l'escroquerie, au total"
+    },
+    {
+     "mot": "L'école ne verra jamais",
+     "type": "D3",
+     "icone": "colonnes",
+     "legende": "le prêt ne viendra jamais"
+    },
+    {
+     "mot": "Selon la justice, avec cet argent",
+     "type": "chiffre",
+     "valeur": 230000,
+     "prefixe": "≈ ",
+     "unite": "$",
+     "legende": "une montre Richard Mille"
+    },
+    {
+     "mot": "Et il paie environ cinquante",
+     "type": "mot",
+     "etiquette": "Pour un passeport",
+     "texte": "Mariage blanc",
+     "note": "≈ 50 000 $"
+    },
+    {
+     "mot": "une petite fédération des Caraïbes",
+     "type": "D6",
+     "titre": "Passeport délivré en février 2020",
+     "centre": [
+      -66,
+      16
+     ],
+     "zoom": 2500,
+     "pays": [
+      "St. Kitts and Nevis"
+     ],
+     "points": [
+      {
+       "lon": -62.75,
+       "lat": 17.3,
+       "l": "Saint-Kitts-et-Nevis",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Résumons. Un homme veut construire",
+     "type": "D4",
+     "titre": "Résumons",
+     "objets": [
+      {
+       "icone": "colonnes",
+       "nom": "Une école",
+       "date": "le projet de la victime"
+      },
+      {
+       "icone": "chrono",
+       "nom": "Une montre",
+       "date": "≈ 230 000 $"
+      },
+      {
+       "icone": "document",
+       "nom": "Une nationalité",
+       "date": "≈ 50 000 $"
+      }
+     ]
+    },
+    {
+     "mot": "Deuxième victime : un cabinet",
+     "type": "heure",
+     "heure": "2019",
+     "date": "Octobre 2019",
+     "lieu": "un cabinet d'avocats de New York"
+    },
+    {
+     "mot": "lui fait virer environ neuf",
+     "type": "chiffre",
+     "valeur": 922857,
+     "unite": "$",
+     "legende": "viré par le cabinet new-yorkais"
+    },
+    {
+     "mot": "Le montant est connu au",
+     "type": "D3",
+     "icone": "balance",
+     "legende": "connu au dollar près"
+    },
+    {
+     "mot": "une banque de Malte",
+     "type": "mot",
+     "etiquette": "Dossier n° 3 — 2019",
+     "texte": "Une banque de Malte",
+     "note": "≈ 13 millions d'euros"
+    },
+    {
+     "mot": "Abbas, selon la justice américaine, fournit",
+     "type": "chiffre",
+     "valeur": 5,
+     "unite": "millions €",
+     "legende": "attendus sur chacun des deux comptes fournis par Abbas"
+    },
+    {
+     "mot": "Et ce vol-là, les États-Unis",
+     "type": "mot",
+     "etiquette": "Selon les États-Unis",
+     "texte": "Corée du Nord",
+     "note": "pirates inculpés séparément"
+    },
+    {
+     "mot": "Abbas, lui, n'est pas accusé",
+     "type": "D5",
+     "source": "Ce que lui reproche la justice américaine",
+     "citation": "Abbas, lui, n'est pas accusé d'avoir travaillé pour ce pays. Il est accusé d'avoir proposé de quoi faire disparaître l'argent.",
+     "surligne": "de quoi faire disparaître l'argent",
+     "resume": true
+    },
+    {
+     "mot": "Dans la plainte de 2020",
+     "type": "chiffre",
+     "valeur": 100,
+     "unite": "millions £",
+     "legende": "un projet de vol visant un club anglais (plainte de 2020)"
+    },
+    {
+     "mot": "Un projet. Pas un vol",
+     "type": "mot",
+     "etiquette": "Plainte de 2020",
+     "texte": "Un projet",
+     "note": "pas un vol réalisé"
+    },
+    {
+     "mot": "en mai 2019, Abbas a",
+     "type": "heure",
+     "heure": "2019",
+     "date": "Mai 2019",
+     "lieu": "un club de football britannique"
+    },
+    {
+     "mot": "Le club n'a jamais été",
+     "type": "D3",
+     "icone": "oeil",
+     "legende": "jamais nommé"
+    },
+    {
+     "mot": "Ici, il faut faire attention",
+     "type": "mot",
+     "etiquette": "Combien en tout ?",
+     "texte": "Trois chiffres",
+     "rouge": true
+    },
+    {
+     "mot": "Le premier : plus de",
+     "type": "chiffre",
+     "valeur": 300,
+     "prefixe": "+ de ",
+     "unite": "millions $",
+     "legende": "1 — conspiré à blanchir, de son propre aveu"
+    },
+    {
+     "mot": "Mais le parquet précise lui-même",
+     "type": "D5",
+     "source": "Parquet fédéral américain",
+     "citation": "Une grande partie de ces pertes visées ne s'est jamais produite.",
+     "surligne": "ne s'est jamais produite",
+     "resume": true
+    },
+    {
+     "mot": "Le deuxième : près de",
+     "type": "chiffre",
+     "valeur": 24,
+     "prefixe": "≈ ",
+     "unite": "millions $",
+     "legende": "2 — pertes des victimes (documents judiciaires, 2021)"
+    },
+    {
+     "mot": "Le troisième, on y viendra",
+     "type": "mot",
+     "etiquette": "Chiffre n° 3",
+     "texte": "Au verdict"
+    },
+    {
+     "mot": "Et pendant ce temps-là, sur",
+     "type": "D3",
+     "icone": "voiture",
+     "legende": "les Rolls-Royce défilent"
+    }
+   ]
+  },
+  {
+   "titre": "Fox Hunt 2",
+   "note": "25.06.2020",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "une opération qu'elle a baptisée",
+     "type": "photo",
+     "img": "images/traitees/dubai-police-supercars-12382810395.jpg",
+     "legende": "Police de Dubaï",
+     "date": "photo d'illustration, 2014",
+     "mouvement": "gauche"
+    },
+    {
+     "mot": "La chasse au renard, deuxième",
+     "type": "mot",
+     "etiquette": "Opération de la police de Dubaï",
+     "texte": "Fox Hunt 2",
+     "note": "la chasse au renard",
+     "rouge": true
+    },
+    {
+     "mot": "Car il y a eu",
+     "type": "frise",
+     "titre": "Police de Dubaï",
+     "evts": [
+      {
+       "t": "Février 2020",
+       "l": "Fox Hunt, un autre groupe"
+      },
+      {
+       "t": "Juin 2020",
+       "l": "Fox Hunt 2"
+      }
+     ]
+    },
+    {
+     "mot": "Début juin, Ramon Abbas est",
+     "type": "D3",
+     "icone": "menottes",
+     "legende": "arrêté à Dubaï"
+    },
+    {
+     "mot": "Le 10 juin selon le",
+     "type": "mot",
+     "etiquette": "Parquet de Dubaï · FBI",
+     "texte": "10 juin · 9 juin",
+     "note": "les deux versions existent"
+    },
+    {
+     "mot": "Il n'est pas seul.",
+     "type": "chiffre",
+     "valeur": 12,
+     "unite": "personnes",
+     "legende": "arrêtées à Dubaï"
+    },
+    {
+     "mot": "Parmi elles, un autre Nigérian",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 1,
+     "etiquette": "« Woodberry »",
+     "statut": "Olalekan Jacob Ponle — condamné en 2023"
+    },
+    {
+     "mot": "Le 25 juin 2020, la",
+     "type": "heure",
+     "heure": "25.06",
+     "date": "25 juin 2020",
+     "lieu": "la police de Dubaï annonce le coup de filet"
+    },
+    {
+     "mot": "Avec une vidéo. Et avec",
+     "type": "D3",
+     "icone": "camera",
+     "legende": "une vidéo, des chiffres"
+    },
+    {
+     "mot": "ils viennent tous de la",
+     "type": "mot",
+     "etiquette": "Source unique",
+     "texte": "Police de Dubaï",
+     "note": "aucun jugement ne les reprend"
+    },
+    {
+     "mot": "Selon la police de Dubaï, six",
+     "type": "chiffre",
+     "valeur": 6,
+     "unite": "équipes",
+     "legende": "descentes simultanées, selon la police de Dubaï"
+    },
+    {
+     "mot": "Elles ont saisi plus de",
+     "type": "chiffre",
+     "valeur": 150,
+     "prefixe": "+ de ",
+     "unite": "M de dirhams",
+     "legende": "en liquide (≈ 40 M$), selon la police"
+    },
+    {
+     "mot": "Treize voitures de luxe, d'une",
+     "type": "D4",
+     "titre": "Saisies, selon la police de Dubaï",
+     "objets": [
+      {
+       "icone": "voiture",
+       "nom": "13 voitures",
+       "date": "≈ 25 M de dirhams"
+      },
+      {
+       "icone": "ordinateur",
+       "nom": "21 ordinateurs"
+      },
+      {
+       "icone": "telephone",
+       "nom": "47 smartphones"
+      },
+      {
+       "icone": "cle",
+       "nom": "15 clés de mémoire",
+       "date": "+ 5 disques durs"
+      }
+     ]
+    },
+    {
+     "mot": "Et, toujours selon la police,",
+     "type": "chiffre",
+     "valeur": 119580,
+     "unite": "fichiers",
+     "legende": "« de fraude », selon la police de Dubaï"
+    },
+    {
+     "mot": "Avec les adresses d'un million",
+     "type": "chiffre",
+     "valeur": 1926400,
+     "unite": "adresses",
+     "legende": "de victimes, selon la police de Dubaï"
+    },
+    {
+     "mot": "Selon la police de Dubaï, le groupe",
+     "type": "D5",
+     "source": "Police de Dubaï, 25 juin 2020",
+     "citation": "Le groupe préparait des fraudes pour un milliard six cents millions de dirhams.",
+     "surligne": "un milliard six cents millions de dirhams",
+     "reference": "≈ 435 millions de dollars — accusation jamais jugée",
+     "resume": true
+    },
+    {
+     "mot": "C'est une accusation de la",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "jamais jugée"
+    },
+    {
+     "mot": "Un détail amusant, dans ce",
+     "type": "mot",
+     "etiquette": "Son nom",
+     "texte": "Ramon Olorunwa Abbas"
+    },
+    {
+     "mot": "Elle l'appelle « Raymond Igbalode",
+     "type": "D5",
+     "source": "Communiqué de la police de Dubaï, 25 juin 2020",
+     "citation": "Elle l'appelle « Raymond Igbalode Abbas ». Un autre nom.",
+     "surligne": "Raymond Igbalode Abbas",
+     "resume": true
+    },
+    {
+     "mot": "Quand on a plusieurs passeports",
+     "type": "D3",
+     "icone": "globe",
+     "legende": "plusieurs passeports"
+    },
+    {
+     "mot": "Mais le plus intéressant se",
+     "type": "heure",
+     "heure": "25.06",
+     "date": "25 juin 2020",
+     "lieu": "le même jour, à Los Angeles"
+    },
+    {
+     "mot": "le parquet fédéral de Los",
+     "type": "photo",
+     "img": "images/traitees/los-angeles-federal-courthouse-127-s-broadway-dllu.jpg",
+     "legende": "Justice fédérale",
+     "date": "Los Angeles",
+     "mouvement": "arriere",
+     "c2": true
+    },
+    {
+     "mot": "Pour association en vue de",
+     "type": "mot",
+     "etiquette": "Plainte pénale",
+     "texte": "Blanchiment d'argent",
+     "note": "association en vue de"
+    },
+    {
+     "mot": "Le même jour. Sur deux",
+     "type": "C3",
+     "phrase": "Le même jour. Sur deux continents."
+    },
+    {
+     "mot": "Pendant que Dubaï montre les",
+     "type": "D3",
+     "icone": "document",
+     "legende": "le dossier est prêt"
+    }
+   ]
+  },
+  {
+   "titre": "Expulsé",
+   "note": "2 juillet 2020",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "Pour la justice américaine, il",
+     "type": "mot",
+     "etiquette": "Pour la justice américaine",
+     "texte": "Expulsé",
+     "note": "pas extradé",
+     "rouge": true
+    },
+    {
+     "mot": "Le jeudi 2 juillet 2020,",
+     "type": "heure",
+     "heure": "2020",
+     "date": "Jeudi 2 juillet 2020",
+     "lieu": "arrivée à Chicago, au soir"
+    },
+    {
+     "mot": "Le lendemain, il comparaît devant",
+     "type": "D6",
+     "titre": "Dubaï → États-Unis, juillet 2020",
+     "centre": [
+      -30,
+      38
+     ],
+     "zoom": 330,
+     "pays": [
+      "United Arab Emirates",
+      "United States of America"
+     ],
+     "points": [
+      {
+       "lon": 55.27,
+       "lat": 25.2,
+       "l": "Dubaï"
+      },
+      {
+       "lon": -87.63,
+       "lat": 41.88,
+       "l": "Chicago"
+      },
+      {
+       "lon": -118.24,
+       "lat": 34.05,
+       "l": "Los Angeles",
+       "rouge": true,
+       "g": true
+      }
+     ],
+     "trajet": true,
+     "c4": {
+      "x": 50,
+      "y": 50
+     }
+    },
+    {
+     "mot": "Il a trente-sept ans.",
+     "type": "chiffre",
+     "valeur": 37,
+     "unite": "ans",
+     "legende": "en juillet 2020"
+    },
+    {
+     "mot": "La réponse commence dans le",
+     "type": "D2",
+     "titre": "Comment le FBI l'a trouvé",
+     "blocs": [
+      {
+       "t": "Un iPhone",
+       "s": "saisi avec un mandat",
+       "i": "telephone"
+      },
+      {
+       "t": "Un contact",
+       "s": "« Hushpuppi5 »",
+       "i": "reseau"
+      },
+      {
+       "t": "Instagram",
+       "s": "compte public",
+       "i": "loupe"
+      },
+      {
+       "t": "Données",
+       "s": "une adresse à Dubaï",
+       "i": "repere"
+      }
+     ]
+    },
+    {
+     "mot": "Dans ses contacts, les enquêteurs",
+     "type": "mot",
+     "etiquette": "Contact Snapchat",
+     "texte": "Hushpuppi5",
+     "note": "+ un numéro des Émirats"
+    },
+    {
+     "mot": "Hushpuppi. Le même nom que",
+     "type": "D3",
+     "icone": "reseau",
+     "legende": "le même nom que sur Instagram"
+    },
+    {
+     "mot": "À partir de là, le travail",
+     "type": "D3",
+     "icone": "oeil",
+     "legende": "comme n'importe quel abonné"
+    },
+    {
+     "mot": "Il consulte le compte Instagram",
+     "type": "frise",
+     "titre": "Le compte public consulté par le FBI",
+     "evts": [
+      {
+       "t": "Déc. 2019"
+      },
+      {
+       "t": "Avril 2020"
+      },
+      {
+       "t": "Juin 2020"
+      }
+     ]
+    },
+    {
+     "mot": "Il compare les photos du",
+     "type": "D4",
+     "titre": "Comparaison",
+     "objets": [
+      {
+       "icone": "camera",
+       "nom": "Photos du compte",
+       "date": "Instagram"
+      },
+      {
+       "icone": "document",
+       "nom": "Passeports",
+       "date": "Ramon Abbas"
+      }
+     ]
+    },
+    {
+     "mot": "C'est le même visage.",
+     "type": "D3",
+     "icone": "personne",
+     "legende": "le même visage"
+    },
+    {
+     "mot": "Instagram, Snapchat et Apple fournissent",
+     "type": "D4",
+     "titre": "Informations d'abonné",
+     "objets": [
+      {
+       "icone": "camera",
+       "nom": "Instagram"
+      },
+      {
+       "icone": "telephone",
+       "nom": "Snapchat"
+      },
+      {
+       "icone": "ordinateur",
+       "nom": "Apple"
+      }
+     ]
+    },
+    {
+     "mot": "Et elles donnent une adresse",
+     "type": "photo",
+     "img": "images/traitees/dubai-gold-souq-entrance-and-dubai-police-vehicle.jpg",
+     "legende": "Dubaï",
+     "date": "photo d'illustration",
+     "mouvement": "avant",
+     "mise": "tirage"
+    },
+    {
+     "mot": "Il reste un point à",
+     "type": "mot",
+     "etiquette": "Dernier point",
+     "texte": "Date de naissance"
+    },
+    {
+     "mot": "Et là, l'agent n'a même",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "pas besoin de chercher loin"
+    },
+    {
+     "mot": "Le 11 octobre 2017 :",
+     "type": "frise",
+     "titre": "Cités par le FBI",
+     "evts": [
+      {
+       "t": "11.10.2017",
+       "l": "« Happy Birthday Ramon », merci Gucci"
+      },
+      {
+       "t": "12.10.2018",
+       "l": "un autre gâteau, merci Fendi"
+      }
+     ]
+    },
+    {
+     "mot": "La date de naissance inscrite",
+     "type": "mot",
+     "etiquette": "Passeports",
+     "texte": "11 octobre",
+     "note": "elle est revenue",
+     "rouge": true
+    },
+    {
+     "mot": "L'homme qui se faisait appeler",
+     "type": "C3",
+     "phrase": "Il a fourni lui-même la preuve de son âge."
+    },
+    {
+     "mot": "L'enquête est menée par le",
+     "type": "mot",
+     "etiquette": "Enquête",
+     "texte": "FBI · Secret Service"
+    },
+    {
+     "mot": "Le FBI remercie publiquement les",
+     "type": "photo",
+     "img": "images/traitees/dubai-police-supercars-12382810395.jpg",
+     "legende": "Police de Dubaï",
+     "date": "photo d'illustration",
+     "mouvement": "droite",
+     "mise": "tirage"
+    },
+    {
+     "mot": "Le 20 avril 2021, Ramon",
+     "type": "D5",
+     "source": "Tribunal fédéral américain, 20 avril 2021",
+     "citation": "Ramon Abbas plaide coupable. Un seul chef d'accusation : association en vue de blanchiment d'argent.",
+     "surligne": "plaide coupable",
+     "resume": true
+    },
+    {
+     "mot": "Il risque jusqu'à vingt ans",
+     "type": "chiffre",
+     "valeur": 20,
+     "prefixe": "jusqu'à ",
+     "unite": "ans",
+     "legende": "de prison encourus"
+    },
+    {
+     "mot": "Et à ce moment-là, le",
+     "type": "D3",
+     "icone": "avion",
+     "legende": "direction le Nigeria"
+    },
+    {
+     "mot": "Car le 29 avril 2021,",
+     "type": "heure",
+     "heure": "2021",
+     "date": "29 avril 2021",
+     "lieu": "un grand jury inculpe six personnes"
+    },
+    {
+     "mot": "Quatre autres personnes, que nous",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 4,
+     "etiquette": "Quatre autres personnes",
+     "statut": "non nommées — aucune décision de justice"
+    },
+    {
+     "mot": "Et un haut gradé de",
+     "type": "mot",
+     "etiquette": "Police nigériane",
+     "texte": "Commissaire adjoint",
+     "note": "présumé innocent"
+    },
+    {
+     "mot": "Selon les documents américains, Abbas",
+     "type": "D2",
+     "titre": "Selon les documents américains (accusations)",
+     "blocs": [
+      {
+       "t": "Janvier 2020",
+       "s": "un complice arrêté au Nigeria",
+       "i": "menottes"
+      },
+      {
+       "t": "Un paiement",
+       "s": "à l'équipe du policier",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "Selon le FBI, Abbas a",
+     "type": "D5",
+     "source": "FBI",
+     "citation": "Selon le FBI, Abbas a reconnu ce paiement.",
+     "surligne": "a reconnu ce paiement",
+     "resume": true
+    },
+    {
+     "mot": "Abba Kyari, lui, nie toute",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Le policier nigérian",
+     "statut": "nie toute implication — jamais jugé, présumé innocent"
+    },
+    {
+     "mot": "À l'été 2021, il est",
+     "type": "frise",
+     "titre": "Le policier nigérian",
+     "evts": [
+      {
+       "t": "Été 2021",
+       "l": "suspendu de la police"
+      },
+      {
+       "t": "29.08.2022",
+       "l": "extradition rejetée à Abuja"
+      }
+     ]
+    },
+    {
+     "mot": "Et le 29 août 2022,",
+     "type": "D5",
+     "source": "Haute Cour fédérale d'Abuja, 29 août 2022",
+     "citation": "La Haute Cour fédérale d'Abuja la rejette.",
+     "surligne": "la rejette",
+     "resume": true
+    },
+    {
+     "mot": "La raison : il est",
+     "type": "mot",
+     "etiquette": "La raison",
+     "texte": "Une autre affaire",
+     "note": "sans lien avec Hushpuppi"
+    },
+    {
+     "mot": "En mars 2026, dans une",
+     "type": "heure",
+     "heure": "2026",
+     "date": "Mars 2026",
+     "lieu": "acquitté, dans une troisième affaire"
+    },
+    {
+     "mot": "Au moment où nous vérifions",
+     "type": "mot",
+     "etiquette": "Affaire américaine",
+     "texte": "Jamais jugé",
+     "note": "présumé innocent"
+    }
+   ]
+  },
+  {
+   "titre": "135 mois",
+   "note": "7.11.2022",
+   "humeur": "grave",
+   "plans": [
+    {
+     "mot": "Ramon Abbas écrit au juge.",
+     "type": "heure",
+     "heure": "2022",
+     "date": "Septembre 2022",
+     "lieu": "une lettre au juge, à la main"
+    },
+    {
+     "mot": "Dans cette lettre, il raconte",
+     "type": "D3",
+     "icone": "lettre",
+     "legende": "ses débuts de vendeur"
+    },
+    {
+     "mot": "Et il écrit une phrase",
+     "type": "D5",
+     "source": "Lettre de Ramon Abbas au juge, septembre 2022",
+     "citation": "il n'aurait « gagné que trois cent mille dollars »",
+     "surligne": "trois cent mille dollars",
+     "resume": true
+    },
+    {
+     "mot": "Trois cent mille dollars. Le",
+     "type": "chiffre",
+     "valeur": 300000,
+     "unite": "$",
+     "legende": "« gagnés », selon sa lettre"
+    },
+    {
+     "mot": "Le juge ne la garde",
+     "type": "mot",
+     "etiquette": "Décision du juge",
+     "texte": "Lettre retirée",
+     "note": "règles du tribunal"
+    },
+    {
+     "mot": "Le 7 novembre 2022, à",
+     "type": "photo",
+     "img": "images/traitees/los-angeles-federal-courthouse-127-s-broadway-dllu.jpg",
+     "legende": "Tribunal fédéral",
+     "date": "Los Angeles",
+     "mouvement": "droite",
+     "mise": "tirage"
+    },
+    {
+     "mot": "Ramon Abbas, quarante ans, est",
+     "type": "D5",
+     "source": "Juge Otis D. Wright II, Los Angeles, 7 novembre 2022",
+     "citation": "Ramon Abbas, quarante ans, est condamné à cent trente-cinq mois de prison.",
+     "surligne": "cent trente-cinq mois de prison",
+     "resume": true
+    },
+    {
+     "mot": "Onze ans et trois mois.",
+     "type": "chiffre",
+     "valeur": 135,
+     "unite": "mois",
+     "legende": "onze ans et trois mois de prison"
+    },
+    {
+     "mot": "Et voici le troisième chiffre",
+     "type": "mot",
+     "etiquette": "Chiffre n° 3",
+     "texte": "Restitution",
+     "rouge": true
+    },
+    {
+     "mot": "Le juge ordonne un million",
+     "type": "chiffre",
+     "valeur": 1732841,
+     "unite": "$",
+     "legende": "de restitution, à deux victimes"
+    },
+    {
+     "mot": "Neuf cent vingt-deux mille huit",
+     "type": "D4",
+     "titre": "Restitution ordonnée",
+     "objets": [
+      {
+       "icone": "balance",
+       "nom": "922 857 $",
+       "date": "cabinet d'avocats, New York"
+      },
+      {
+       "icone": "colonnes",
+       "nom": "809 983 $",
+       "date": "homme d'affaires qatari"
+      }
+     ]
+    },
+    {
+     "mot": "Huit cent neuf mille neuf",
+     "type": "D3",
+     "icone": "colonnes",
+     "legende": "il voulait construire une école"
+    },
+    {
+     "mot": "Ghaleb Alaumary, un Canadien de",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Ghaleb Alaumary",
+     "statut": "Mississauga, Ontario — plaide coupable en novembre 2020"
+    },
+    {
+     "mot": "Il est condamné à cent",
+     "type": "chiffre",
+     "valeur": 140,
+     "unite": "mois",
+     "legende": "de prison, et + de 30 M$ de restitution"
+    },
+    {
+     "mot": "Et Woodberry, arrêté avec Hushpuppi",
+     "type": "mot",
+     "etiquette": "Jugé à Chicago",
+     "texte": "« Woodberry »"
+    },
+    {
+     "mot": "Le 11 juillet 2023, il",
+     "type": "heure",
+     "heure": "2023",
+     "date": "11 juillet 2023",
+     "lieu": "100 mois de prison, à Chicago"
+    },
+    {
+     "mot": "Il doit rembourser environ huit",
+     "type": "chiffre",
+     "valeur": 8,
+     "prefixe": "≈ ",
+     "unite": "millions $",
+     "legende": "à rembourser à sept victimes, puis expulsion"
+    },
+    {
+     "mot": "Et aujourd'hui ? Au moment",
+     "type": "heure",
+     "heure": "2026",
+     "date": "Décembre 2026",
+     "lieu": "vérification du dossier"
+    },
+    {
+     "mot": "Ramon Abbas est détenu à",
+     "type": "D5",
+     "source": "Administration pénitentiaire américaine, décembre 2026",
+     "citation": "Ramon Abbas est détenu à la prison fédérale de Fort Dix, dans le New Jersey.",
+     "surligne": "Fort Dix",
+     "resume": true
+    },
+    {
+     "mot": "Selon l'administration pénitentiaire américaine, sa",
+     "type": "heure",
+     "heure": "2029",
+     "date": "Sortie prévue",
+     "lieu": "selon l'administration pénitentiaire"
+    },
+    {
+     "mot": "En février 2026, des publications",
+     "type": "mot",
+     "etiquette": "Publications virales, février 2026",
+     "texte": "« Libéré »"
+    },
+    {
+     "mot": "C'était faux. Il est toujours",
+     "type": "C3",
+     "phrase": "C'était faux. Il est toujours en prison."
+    },
+    {
+     "mot": "Pour une fois, une publication",
+     "type": "D3",
+     "icone": "telephone",
+     "legende": "pour une fois, pas de lui"
+    }
+   ]
+  },
+  {
+   "titre": "Internet n'oublie rien",
+   "note": "au dollar près",
+   "humeur": "ironie",
+   "plans": [
+    {
+     "mot": "Ses voitures. Ses montres. Ses",
+     "type": "D4",
+     "titre": "Fourni par l'intéressé",
+     "objets": [
+      {
+       "icone": "voiture",
+       "nom": "Ses voitures"
+      },
+      {
+       "icone": "chrono",
+       "nom": "Ses montres"
+      },
+      {
+       "icone": "sac",
+       "nom": "Ses sacs"
+      },
+      {
+       "icone": "avion",
+       "nom": "Ses jets"
+      },
+      {
+       "icone": "repere",
+       "nom": "Son adresse",
+       "date": "géolocalisée"
+      }
+     ]
+    },
+    {
+     "mot": "Ses gâteaux d'anniversaire, avec son",
+     "type": "mot",
+     "etiquette": "Ses gâteaux d'anniversaire",
+     "texte": "Happy Birthday Ramon",
+     "note": "merci la boutique"
+    },
+    {
+     "mot": "Il a choisi lui-même son",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 1,
+     "etiquette": "Hushpuppi",
+     "statut": "Ramon Abbas — condamné à 135 mois"
+    },
+    {
+     "mot": "Et c'est le FBI qui",
+     "type": "D5",
+     "source": "Plainte pénale, juin 2020",
+     "citation": "c'est le FBI qui l'a recopié, mot pour mot, dans une plainte pénale.",
+     "surligne": "mot pour mot",
+     "resume": true
+    },
+    {
+     "mot": "Le FBI n'a pas eu",
+     "type": "D3",
+     "icone": "voiture",
+     "legende": "pas besoin de le suivre"
+    },
+    {
+     "mot": "Il a suffi de regarder.",
+     "type": "C3",
+     "phrase": "Il a suffi de regarder."
+    },
+    {
+     "mot": "Il y a, dans cette",
+     "type": "D3",
+     "icone": "piece",
+     "legende": "une ironie presque comptable"
+    },
+    {
+     "mot": "Sur Instagram, il était milliardaire.",
+     "type": "frise",
+     "titre": "Trois versions",
+     "evts": [
+      {
+       "t": "Instagram",
+       "l": "milliardaire"
+      },
+      {
+       "t": "Devant le juge",
+       "l": "300 000 $ gagnés"
+      },
+      {
+       "t": "La justice",
+       "l": "au dollar près"
+      }
+     ]
+    },
+    {
+     "mot": "Et la justice, elle, a",
+     "type": "chiffre",
+     "valeur": 1732841,
+     "unite": "$",
+     "legende": "à rendre, au dollar près"
+    },
+    {
+     "mot": "Le plus triste, c'est qu'au",
+     "type": "mot",
+     "etiquette": "Au milieu des montres",
+     "texte": "Une école",
+     "note": "et un homme sans nom"
+    },
+    {
+     "mot": "Lui, on ne connaît même",
+     "type": "D3",
+     "icone": "colonnes",
+     "legende": "et c'est très bien ainsi"
+    },
+    {
+     "mot": "Ramon Abbas voulait qu'on le",
+     "type": "D3",
+     "icone": "oeil",
+     "legende": "un public qu'il n'avait pas prévu"
+    },
+    {
+     "mot": "Car Internet n'oublie rien.",
+     "type": "mot",
+     "etiquette": "Minutes 13 — dossier n° 06",
+     "texte": "Internet n'oublie rien",
+     "note": "le FBI non plus",
+     "rouge": true
+    }
+   ]
+  }
+ ],
+ "short": {
+  "humeur": "tension",
+  "plans": [
+   {
+    "mot": "Le FBI a confirmé son",
+    "type": "mot",
+    "etiquette": "Pièce à conviction",
+    "texte": "Un gâteau",
+    "note": "d'anniversaire",
+    "rouge": true
+   },
+   {
+    "mot": "Sur Instagram, il s'appelle Hushpuppi.",
+    "type": "C1",
+    "pose": "buste",
+    "nombre": 1,
+    "etiquette": "Hushpuppi",
+    "statut": "Ramon Abbas — condamné en 2022"
+   },
+   {
+    "mot": "Plus de deux millions d'abonnés.",
+    "type": "chiffre",
+    "valeur": 2,
+    "prefixe": "+ de ",
+    "unite": "millions",
+    "legende": "d'abonnés sur Instagram"
+   },
+   {
+    "mot": "Des Rolls-Royce, des montres de",
+    "type": "D4",
+    "objets": [
+     {
+      "icone": "voiture",
+      "nom": "Rolls-Royce"
+     },
+     {
+      "icone": "chrono",
+      "nom": "Montres de luxe"
+     },
+     {
+      "icone": "avion",
+      "nom": "Jets privés"
+     }
+    ]
+   },
+   {
+    "mot": "Officiellement, il est promoteur immobilier,",
+    "type": "mot",
+    "etiquette": "Officiellement",
+    "texte": "Promoteur immobilier",
+    "note": "à Dubaï"
+   },
+   {
+    "mot": "Sur Snapchat, il se fait",
+    "type": "D5",
+    "source": "Snapchat, nom affiché",
+    "citation": "Sur Snapchat, il se fait appeler « The Billionaire Gucci Master ».",
+    "surligne": "The Billionaire Gucci Master",
+    "resume": true
+   },
+   {
+    "mot": "Le 11 octobre 2017, il",
+    "type": "heure",
+    "heure": "2017",
+    "date": "11 octobre 2017",
+    "lieu": "« Happy Birthday Ramon »"
+   },
+   {
+    "mot": "Un an plus tard, un",
+    "type": "heure",
+    "heure": "2018",
+    "date": "Un an plus tard",
+    "lieu": "merci Fendi"
+   },
+   {
+    "mot": "Fin 2019, un agent du",
+    "type": "D3",
+    "icone": "loupe",
+    "legende": "un agent du FBI, fin 2019"
+   },
+   {
+    "mot": "Il compare ses photos à",
+    "type": "D4",
+    "titre": "Comparaison",
+    "objets": [
+     {
+      "icone": "camera",
+      "nom": "Photos du compte"
+     },
+     {
+      "icone": "document",
+      "nom": "Passeports"
+     }
+    ]
+   },
+   {
+    "mot": "Et la date de naissance",
+    "type": "mot",
+    "etiquette": "Date de naissance",
+    "texte": "11 octobre",
+    "rouge": true
+   },
+   {
+    "mot": "25 juin 2020. La police",
+    "type": "photo",
+    "img": "images/traitees/dubai-police-supercars-12382810395.jpg",
+    "legende": "Police de Dubaï",
+    "date": "photo d'illustration",
+    "mouvement": "gauche"
+   },
+   {
+    "mot": "La chasse au renard. Douze",
+    "type": "chiffre",
+    "valeur": 12,
+    "unite": "arrestations",
+    "legende": "opération « Fox Hunt 2 »"
+   },
+   {
+    "mot": "Et le même jour, à",
+    "type": "photo",
+    "img": "images/traitees/los-angeles-federal-courthouse-127-s-broadway-dllu.jpg",
+    "legende": "Tribunal fédéral",
+    "date": "Los Angeles",
+    "mouvement": "avant"
+   }
+  ]
+ }
+}
