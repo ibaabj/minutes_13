@@ -25,7 +25,7 @@ _0:03.0 → 1:09.1 · fond papier_
 | 7 | 0:23.0 | 7.4 s (3 plans) | Un an plus tôt, il dirigeait Renault, Nissan et Mitsubishi Motors. L'un des patrons les plus célèbres de la planète. | Mot clé : « Renault, Nissan, Mitsubishi » + note « l'un des patrons les plus célèbres » | poussée lente + gros plan | — | Doc. mot clé |
 | 8 | 0:30.4 | 8.6 s (3 plans) | Le lendemain, il publie un communiqué. Il dit qu'il n'a pas fui la justice. Il a fui, écrit-il, « l'injustice et la persécution politique ». | Document (Communiqué de Carlos Ghosn, Beyrouth) : « l'injustice et la persécution politique… », surligné « la persécution politique » | flou → net, très gros plan + gros plan | — | D5 |
 | 9 | 0:39.1 | 6.3 s (2 plans) | Comment un homme aussi surveillé a-t-il pu traverser le Japon, embarquer dans un avion et changer de continent ? | Raccord : avion — changer de continent | bascule de point + geste + gros plan | — | D3 |
-| 10 | 0:45.4 | 4.4 s (2 plans) | Selon la justice japonaise, la réponse tient dans une grande caisse noire. | Photo : Caisses de matériel audio | mouvement lent + gros plan | ✗ images/traitees/road-cases-for-backstage.jpg | Archive photo |
+| 10 | 0:45.4 | 4.4 s (2 plans) | Selon la justice japonaise, la réponse tient dans une grande caisse noire. | Photo : Caisses de matériel audio | mouvement lent + gros plan | ✔ images/traitees/road-cases-for-backstage.jpg | Archive photo |
 | 11 | 0:49.8 | 2.2 s | Une caisse de matériel audio. | Bande rouge : « Une caisse de matériel audio. » | poussée lente | — | C3 |
 | 12 | 0:52.0 | 4.8 s (2 plans) | Ici Minutes 13. Aujourd'hui, on ouvre le dossier de l'évasion de Carlos Ghosn. | Mot clé : « L'évasion de Carlos Ghosn » | poussée lente + gros plan | — | Doc. mot clé |
 | 13 | 0:56.8 | 6.7 s (2 plans) | Avec une précision qui compte : Carlos Ghosn n'a jamais été jugé au Japon. Il conteste toutes les accusations. | Raccord : balance — jamais jugé au Japon | bascule de point + geste + gros plan | — | D3 |
@@ -48,7 +48,7 @@ _1:09.1 → 3:32.1 · fond noir_
 | 9 | 1:38.9 | 2.3 s | Vingt et un mille emplois supprimés. | Chiffre : 21000 emplois supprimés — plan de relance | poussée lente | — | Doc. chiffre |
 | 10 | 1:41.1 | 3.3 s | On le surnomme « le cost killer », le tueur de coûts. | Mot clé : « « Cost killer » » + note « le tueur de coûts » | poussée lente | — | Doc. mot clé |
 | 11 | 1:44.4 | 5.8 s (2 plans) | Et ça marche : en 2003, Nissan figure parmi les constructeurs les plus rentables du monde. | Heure : 2003 (Nissan) — parmi les plus rentables du monde | poussée vers le cadran + gros plan | — | Doc. heure |
-| 12 | 1:50.3 | 2.4 s | Au Japon, Ghosn devient une célébrité. | Photo : Japon | mouvement lent | ✗ images/traitees/iss023-e-11255-view-of-earth.jpg | Archive photo |
+| 12 | 1:50.3 | 2.4 s | Au Japon, Ghosn devient une célébrité. | Photo : Japon | mouvement lent | ✔ images/traitees/iss023-e-11255-view-of-earth.jpg | Archive photo |
 | 13 | 1:52.7 | 3.7 s (2 plans) | En 2001, on lui consacre même une série de mangas. | Mot clé : « Série de mangas » + note « une célébrité » | poussée lente + gros plan | — | Doc. mot clé |
 | 14 | 1:56.3 | 8.9 s (3 plans) | En 2018, il est à la fois PDG de Renault, président de Nissan et président de Mitsubishi Motors. Trois géants de l'automobile. Un seul homme | Schéma « 2018 : un seul homme » : 01 Renault → 02 Nissan → 03 Mitsubishi Motors | poussée lente + gros plan | — | D2 |
 | 15 | 2:05.2 | 5.2 s (2 plans) | Et c'est justement la façon dont cet homme était payé qui va déclencher la suite. | Raccord : billets — la façon dont il était payé | bascule de point + geste + gros plan | — | D3 |
@@ -75,8 +75,8 @@ _3:32.1 → 6:18.8 · fond papier_
 |---|---|---|---|---|---|---|---|
 | 1 | 3:32.1 | 2.8 s | Au Japon, Ghosn passe environ cent trente | Ouverture : « Chapitre 3 — Sous caution », chronomètre, note « 108 jours » | poussée lente | — | D1 |
 | 2 | 3:34.9 | 2.1 s | jours en détention, en deux fois, | Chiffre : ≈ 130 jours — en détention, en deux fois | poussée lente | — | Doc. chiffre |
-| 3 | 3:37.0 | 1.9 s | au centre de détention de Tokyo, | Photo : Centre de détention de Tokyo | mouvement lent | ✗ images/traitees/tokyo-detention-house-jan-7-2020-various.jpg | Archive photo |
-| 4 | 3:38.9 | 3.9 s (2 plans) | dans le quartier de Kosuge, dans l'arrondissement de Katsushika. | Photo : Kosuge, Katsushika | mouvement lent + gros plan | ✗ images/traitees/tokyo-detention-center-1989-air.jpg | Archive photo |
+| 3 | 3:37.0 | 1.9 s | au centre de détention de Tokyo, | Photo : Centre de détention de Tokyo | mouvement lent | ✔ images/traitees/tokyo-detention-house-jan-7-2020-various.jpg | Archive photo |
+| 4 | 3:38.9 | 3.9 s (2 plans) | dans le quartier de Kosuge, dans l'arrondissement de Katsushika. | Photo : Kosuge, Katsushika | mouvement lent + gros plan | ✔ images/traitees/kosuge-prison-circa-1930.jpg | Archive photo |
 | 5 | 3:42.8 | 5.7 s (2 plans) | Le système japonais a ses règles. L'avocat n'assiste pas aux interrogatoires. Selon l'avocat de Ghosn, | Schéma « Le système japonais » : 01 Avocat → 02 Interrogatoires | poussée lente + gros plan | — | D2 |
 | 6 | 3:48.5 | 3.1 s | il est interrogé en moyenne sept heures par jour. | Chiffre : 7 heures par jour — en moyenne, selon son avocat | poussée lente | — | Doc. chiffre |
 | 7 | 3:51.6 | 8.4 s (3 plans) | Les autorités répondent que les interrogatoires sont filmés, et que le suspect a le droit de se taire. Et puis il y a ce chiffre. | Raccord : camera — interrogatoires filmés, selon les autorités | bascule de point + geste + gros plan | — | D3 |
@@ -84,7 +84,7 @@ _3:32.1 → 6:18.8 · fond papier_
 | 9 | 4:05.4 | 6.4 s (2 plans) | En partie, selon les spécialistes, parce que les procureurs ne poursuivent que les dossiers qu'ils pensent gagner. | Raccord : loupe — les dossiers qu'ils pensent gagner | bascule de point + geste + gros plan | — | D3 |
 | 10 | 4:11.8 | 3.9 s (2 plans) | Ghosn, lui, répète qu'il n'aura jamais de procès équitable. | Mot clé : « Pas de procès équitable » + note « il le répète » | poussée lente + gros plan | — | Doc. mot clé |
 | 11 | 4:15.7 | 4.0 s (2 plans) | Le 6 mars 2019, après cent huit jours, il sort sous caution. | Heure : 108 jours (6 mars 2019) — sortie sous caution | poussée vers le cadran + gros plan | — | Doc. heure |
-| 12 | 4:19.7 | 2.5 s | Et sa sortie fait le tour du monde. | Photo : La sortie | mouvement lent | ✗ images/traitees/tokyo-detention-house-jan-7-2020-various.jpg | Archive photo |
+| 12 | 4:19.7 | 2.5 s | Et sa sortie fait le tour du monde. | Photo : La sortie | mouvement lent | ✔ images/traitees/tokyo-detention-house-jan-7-2020-various.jpg | Archive photo |
 | 13 | 4:22.2 | 10.4 s (3 plans) | Casquette bleu clair, masque chirurgical, lunettes, gilet de travail. Le patron le plus célèbre du Japon quitte la prison déguisé en ouvrier | Inventaire : Casquette, Masque, lunettes, Gilet, Camionnette | panoramique latéral + gros plan | — | D4 |
 | 14 | 4:32.6 | 4.9 s (2 plans) | C'est son avocat, Takashi Takano, qui a eu l'idée, pour échapper aux journalistes. | Mot clé : « Takashi Takano » + note « pour échapper aux journalistes » | poussée lente + gros plan | — | Doc. mot clé |
 | 15 | 4:37.4 | 3.5 s | Deux jours plus tard, il présente publiquement ses excuses. | Raccord : lettre — deux jours plus tard : des excuses | bascule de point + geste | — | D3 |
@@ -114,7 +114,7 @@ _6:18.8 → 8:10.6 · fond noir_
 |---|---|---|---|---|---|---|---|
 | 1 | 6:18.8 | 4.4 s (2 plans) | Dimanche 29 décembre 2019. Ce matin-là, selon les procureurs, | Ouverture : « Chapitre 4 — Le 29 décembre », chronomètre, note « 29.12.2019 » | poussée lente + gros plan | — | D1 |
 | 2 | 6:23.2 | 2.2 s | un jet privé venu de Dubaï se pose | Raccord : avion — venu de Dubaï, selon les procureurs | bascule de point + geste | — | D3 |
-| 3 | 6:25.4 | 2.9 s | à l'aéroport international du Kansai, près d'Osaka. | Photo : Région du Kansai | mouvement lent | ✗ images/traitees/iss023-e-11255-view-of-earth.jpg | Archive photo |
+| 3 | 6:25.4 | 2.9 s | à l'aéroport international du Kansai, près d'Osaka. | Photo : Région du Kansai | mouvement lent | ✔ images/traitees/iss023-e-11255-view-of-earth.jpg | Archive photo |
 | 4 | 6:28.3 | 5.1 s (2 plans) | À bord, Michael Taylor et un autre homme. Ils se présentent comme des musiciens. | Silhouette (2) : Michael Taylor et un autre homme — se présentent comme des musiciens | poussée lente + gros plan | — | C1 |
 | 5 | 6:33.3 | 3.7 s (2 plans) | Avec eux, deux grandes caisses noires de matériel audio. | Inventaire : Caisse noire n° 1, Caisse noire n° 2 | panoramique latéral + gros plan | — | D4 |
 | 6 | 6:37.1 | 2.2 s | Vers quatorze heures trente, à Tokyo, | Heure : 14 h 30 (Dimanche 29 décembre 2019) — Tokyo | poussée vers le cadran | — | Doc. heure |
@@ -127,7 +127,7 @@ _6:18.8 → 8:10.6 · fond noir_
 | 13 | 7:02.4 | 5.2 s (2 plans) | Peter Taylor, lui, part de son côté vers l'aéroport et s'envole pour la Chine. | Mot clé : « Direction la Chine » + note « de son côté » | poussée lente + gros plan | — | Doc. mot clé |
 | 14 | 7:07.6 | 5.5 s (2 plans) | Vers vingt heures, le petit groupe entre dans un hôtel, près de l'aéroport du Kansai. | Heure : 20 h 00 (29.12.2019) — un hôtel près de l'aéroport du Kansai | poussée vers le cadran + gros plan | — | Doc. heure |
 | 15 | 7:13.1 | 4.9 s (2 plans) | Vers vingt-deux heures, deux hommes repartent vers l'aéroport. Avec les deux caisses. | Heure : 22 h 00 (29.12.2019) — deux hommes, deux caisses | poussée vers le cadran + gros plan | — | Doc. heure |
-| 16 | 7:18.0 | 4.4 s (2 plans) | Selon les procureurs, Carlos Ghosn est à l'intérieur de l'une d'elles. | Photo : Une caisse de matériel audio | mouvement lent + gros plan | ✗ images/traitees/flightcase.jpg | Archive photo |
+| 16 | 7:18.0 | 4.4 s (2 plans) | Selon les procureurs, Carlos Ghosn est à l'intérieur de l'une d'elles. | Photo : Une caisse de matériel audio | mouvement lent + gros plan | ✔ images/traitees/flightcase.jpg | Archive photo |
 | 17 | 7:22.4 | 2.6 s | Les caisses ne sont pas inspectées. | Bande rouge : « Les caisses ne sont pas inspectées. » | poussée lente | — | C3 |
 | 18 | 7:24.9 | 6.1 s (2 plans) | Vers vingt-trois heures dix, un jet privé décolle de l'aéroport du Kansai. Destination : Istanbul. | Heure : 23 h 10 (29.12.2019) — décollage, destination Istanbul | poussée vers le cadran + gros plan | — | Doc. heure |
 | 19 | 7:31.1 | 9.4 s (3 plans) | Tôt le lendemain matin, l'avion se pose à l'aéroport Atatürk d'Istanbul. Là, Ghosn passe dans un deuxième jet, de la même compagnie turque.  | Carte « 29 – 30 décembre 2019 » : Osaka, Kansai → Istanbul → Beyrouth ; zones : Lebanon | poussée vers les points + gros plan | — | D6 + C4 |
@@ -194,7 +194,7 @@ _10:14.4 → 12:39.5 · fond noir_
 | 22 | 12:11.5 | 5.5 s (2 plans) | Au Japon, Nissan lui réclame aussi dix milliards de yens au civil. Et au Liban ? | Chiffre : 10 milliards de yens — réclamés par Nissan, au civil | poussée lente + gros plan | — | Doc. chiffre |
 | 23 | 12:17.0 | 7.0 s (2 plans) | Le 9 janvier 2020, après l'avoir entendu sur la notice rouge, le parquet libanais lui interdit de quitter le territoire. | Carte « 9 janvier 2020 » : Beyrouth ; zones : Lebanon | poussée vers les points + gros plan | — | D6 + C4 |
 | 24 | 12:24.0 | 8.6 s (3 plans) | Selon ses avocats, l'interdiction s'appliquait toujours en 2023. En septembre 2026, des juristes français écrivaient qu'elle semblait toujou | Frise : 9.01.2020 parquet libanais / 2023 toujours, selon ses avocats / sept. 2026 semble en vigueur | panoramique latéral + gros plan | — | Doc. frise |
-| 25 | 12:32.6 | 6.9 s (2 plans) | L'homme qui a traversé le Japon dans une caisse ne peut donc plus, selon toute vraisemblance, quitter le Liban. | Photo : Une caisse de matériel audio | mouvement lent + gros plan | ✗ images/traitees/flightcase.jpg | Archive photo |
+| 25 | 12:32.6 | 6.9 s (2 plans) | L'homme qui a traversé le Japon dans une caisse ne peut donc plus, selon toute vraisemblance, quitter le Liban. | Photo : Une caisse de matériel audio | mouvement lent + gros plan | ✔ images/traitees/flightcase.jpg | Archive photo |
 
 ## Chapitre 7 — La facture  
 _12:39.5 → 14:14.3 · fond papier_
@@ -215,7 +215,7 @@ _12:39.5 → 14:14.3 · fond papier_
 | 12 | 13:35.6 | 6.7 s (2 plans) | Greg Kelly, qui est resté au Japon, a été jugé, et il a été acquitté pour sept années sur huit. | Chiffre : 7 années sur 8 — Greg Kelly, acquitté | poussée lente + gros plan | — | Doc. chiffre |
 | 13 | 13:42.3 | 7.2 s (2 plans) | Les deux pilotes turcs et le responsable de la compagnie ont été condamnés. Et les Taylor, le père et le fils, | Raccord : avion — pilotes et responsable : condamnés | bascule de point + geste + gros plan | — | D3 |
 | 14 | 13:49.5 | 6.7 s (2 plans) | ont passé plus de deux ans et demi en détention, en comptant les dix mois aux États-Unis avant leur extradition. | Chiffre : + de 2.5 ans — les Taylor, en détention (dont 10 mois aux États-Unis) | poussée lente + gros plan | — | Doc. chiffre |
-| 15 | 13:56.1 | 4.7 s (2 plans) | Pour avoir organisé l'évasion d'un homme qui, lui, n'a jamais été condamné. | Photo : Caisses de matériel audio | mouvement lent + gros plan | ✗ images/traitees/road-cases-for-backstage.jpg | Archive photo |
+| 15 | 13:56.1 | 4.7 s (2 plans) | Pour avoir organisé l'évasion d'un homme qui, lui, n'a jamais été condamné. | Photo : Caisses de matériel audio | mouvement lent + gros plan | ✔ images/traitees/road-cases-for-backstage.jpg | Archive photo |
 | 16 | 14:00.9 | 5.9 s (2 plans) | Dans cette affaire, on ne sait toujours pas si Carlos Ghosn a commis les faits qu'on lui reproche. | Mot clé : « On ne sait toujours pas » + note « présumé innocent » | poussée lente + gros plan | — | Doc. mot clé |
 | 17 | 14:06.8 | 7.5 s (3 plans) | Ce que l'on sait, c'est que l'évasion, elle, a bien eu une facture. Elle a simplement été envoyée à d'autres adresses. | Inventaire : Greg Kelly, Pilotes turcs, Les Taylor | panoramique latéral + gros plan | — | D4 |
 
@@ -232,14 +232,6 @@ _14:14.3 → 14:21.1 · fond papier_
 - Plans avec une touche collage (C1 à C4) : 17, soit **10.1 %** (limite : moins de 20 %).
 - Cercles rouges C4 : 2 (2 au plus par film).
 
-### Médias à trouver (5)
+### Médias à trouver (0)
 
-- `medias/images/traitees/road-cases-for-backstage.jpg`
-- `medias/images/traitees/iss023-e-11255-view-of-earth.jpg`
-- `medias/images/traitees/tokyo-detention-house-jan-7-2020-various.jpg`
-- `medias/images/traitees/tokyo-detention-center-1989-air.jpg`
-- `medias/images/traitees/flightcase.jpg`
-
-### Avertissements du générateur
-
-- 5 médias absents (repère « média à trouver » ou icône à la place)
+- aucun : tout est sur le disque
