@@ -1,8 +1,9 @@
 {
- "release": "voix-r1",
- "empreinte": "f31d6f6856aadeaf2bb12a3c17e4f8fa03a1bd7ef54f2d68aabbc792a6eb2096",
+ "release": "voix-r4",
+ "empreinte": "7ca79296f9e8f1ef81a587525e4f0eebaeca54542e086534bbdb94fc0e3ae55c",
  "fichiers": {
   "voix.mp3": "04-ghosn-voix.mp3",
   "voix-short.mp3": "04-ghosn-voix-short.mp3"
- }
+ },
+ "retouches": {}
 }

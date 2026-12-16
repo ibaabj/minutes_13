@@ -3,7 +3,7 @@
  "sortie": "voix-short.mp3",
  "avant_s": 0.0,
  "apres_s": 1.5,
- "duree_s": 58.023,
+ "duree_s": 58.022,
  "morceaux": [
   {
    "partie": 1,
@@ -35,7 +35,7 @@
    "silence_apres": 0.35,
    "id": 3,
    "cache": "3123bdee4c0851bc0534.mp3",
-   "debut_s": 23.061,
+   "debut_s": 23.06,
    "duree_s": 3.84
   },
   {
@@ -46,7 +46,7 @@
    "silence_apres": 0.35,
    "id": 4,
    "cache": "9b727dc91124dda7c69b.mp3",
-   "debut_s": 27.251,
+   "debut_s": 27.25,
    "duree_s": 11.598
   },
   {
@@ -57,7 +57,7 @@
    "silence_apres": 0.35,
    "id": 5,
    "cache": "2454a297fb932ae9600c.mp3",
-   "debut_s": 39.199,
+   "debut_s": 39.198,
    "duree_s": 4.728
   },
   {
@@ -68,7 +68,7 @@
    "silence_apres": 0.35,
    "id": 6,
    "cache": "f688ad701df9535094af.mp3",
-   "debut_s": 44.277,
+   "debut_s": 44.276,
    "duree_s": 4.415
   },
   {
@@ -79,7 +79,7 @@
    "silence_apres": 0.35,
    "id": 7,
    "cache": "480b6d9faf4a79da6f66.mp3",
-   "debut_s": 49.042,
+   "debut_s": 49.041,
    "duree_s": 4.963
   },
   {
@@ -90,7 +90,7 @@
    "silence_apres": 0.0,
    "id": 8,
    "cache": "9e388f37ed1d6e5fa9dc.mp3",
-   "debut_s": 54.355,
+   "debut_s": 54.354,
    "duree_s": 2.168
   }
  ]
