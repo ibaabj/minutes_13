@@ -1,0 +1,1581 @@
+{
+ "episode": 7,
+ "titre": "D.B. Cooper, l'homme qui a sauté avec la rançon",
+ "rubrique": "Mystères",
+ "_aide": "Chaque plan commence sur le mot « mot » (copié du script). Médias relatifs à medias/. Types : voir motion-studio/gabarits.js. Les chiffres affichés viennent tous du script (donc de faits.md).",
+ "chapitres": [
+  {
+   "titre": "La nuit du vol 305",
+   "note": "24.11.1971",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "Un Boeing 727 vole dans",
+     "type": "heure",
+     "heure": "1971",
+     "date": "Mercredi 24 novembre 1971",
+     "lieu": "veille de Thanksgiving, le soir"
+    },
+    {
+     "mot": "À trois mille mètres d'altitude",
+     "type": "chiffre",
+     "valeur": 3000,
+     "unite": "mètres",
+     "legende": "environ −7 °C, pluie et orage"
+    },
+    {
+     "mot": "À bord, il n'y a plus",
+     "type": "D2",
+     "titre": "À bord, plus de passagers",
+     "blocs": [
+      {
+       "t": "L'équipage",
+       "s": "poste de pilotage",
+       "i": "avion"
+      },
+      {
+       "t": "Une hôtesse",
+       "s": "restée à bord",
+       "i": "personne"
+      },
+      {
+       "t": "Un homme",
+       "s": "costume sombre",
+       "i": "personne"
+      }
+     ]
+    },
+    {
+     "mot": "Et un homme en costume",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 1,
+     "etiquette": "Suspect jamais identifié",
+     "statut": "costume sombre, imperméable, mocassins"
+    },
+    {
+     "mot": "Sur le dos, un parachute.",
+     "type": "D4",
+     "titre": "Ce qu'il emporte",
+     "objets": [
+      {
+       "icone": "parachute",
+       "nom": "Un parachute",
+       "date": "sur le dos"
+      },
+      {
+       "icone": "billets",
+       "nom": "≈ 9 kg de billets",
+       "date": "billets de 20 $"
+      }
+     ]
+    },
+    {
+     "mot": "Vers vingt heures treize, dans",
+     "type": "heure",
+     "heure": "20 h 13",
+     "date": "24.11.1971",
+     "lieu": "un mouvement à l'arrière"
+    },
+    {
+     "mot": "Quand l'avion se pose à Reno",
+     "type": "photo",
+     "img": "images/traitees/northwest-boeing-727-airstair-1975.jpg",
+     "legende": "Escalier arrière d'un 727 Northwest",
+     "date": "photo d'illustration, 1975",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "L'homme a disparu. L'argent aussi.",
+     "type": "C3",
+     "phrase": "L'homme a disparu. L'argent aussi."
+    },
+    {
+     "mot": "Il a enquêté pendant quarante-cinq",
+     "type": "chiffre",
+     "valeur": 45,
+     "unite": "ans",
+     "legende": "d'enquête du FBI"
+    },
+    {
+     "mot": "Et aujourd'hui encore, personne ne",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "identité inconnue"
+    },
+    {
+     "mot": "Ici Minutes 13. Aujourd'hui, on",
+     "type": "photo",
+     "img": "images/traitees/d-b-cooper-fbi-composite-a.jpg",
+     "legende": "Portrait-robot du FBI",
+     "date": "D.B. Cooper",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Un nom qui, pour commencer",
+     "type": "mot",
+     "etiquette": "Minutes 13 — dossier n° 07",
+     "texte": "D.B. Cooper",
+     "note": "même pas son nom",
+     "rouge": true
+    }
+   ]
+  },
+  {
+   "titre": "Un ciel sans contrôle",
+   "note": "1961-1972",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "Aux États-Unis, à la fin",
+     "type": "mot",
+     "etiquette": "États-Unis, fin des années 1960",
+     "texte": "Détournements",
+     "note": "presque banals"
+    },
+    {
+     "mot": "Au moins cent trente vols",
+     "type": "chiffre",
+     "valeur": 130,
+     "prefixe": "≥ ",
+     "unite": "vols",
+     "legende": "détournés en cinq ans, selon Brendan Koerner"
+    },
+    {
+     "mot": "Près de cent soixante entre",
+     "type": "chiffre",
+     "valeur": 160,
+     "prefixe": "≈ ",
+     "unite": "détournements",
+     "legende": "entre 1961 et 1972"
+    },
+    {
+     "mot": "À certains moments, selon un",
+     "type": "mot",
+     "etiquette": "Selon un expert cité par History",
+     "texte": "1 ou 2 par semaine"
+    },
+    {
+     "mot": "Le premier remonte au 1er",
+     "type": "D6",
+     "titre": "1er mai 1961",
+     "centre": [
+      -80.6,
+      24.0
+     ],
+     "zoom": 5000,
+     "pays": [
+      "Cuba"
+     ],
+     "points": [
+      {
+       "lon": -80.19,
+       "lat": 25.76,
+       "l": "Miami"
+      },
+      {
+       "lon": -82.38,
+       "lat": 23.13,
+       "l": "Cuba",
+       "rouge": true,
+       "g": true
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "Et en 1971, prendre l'avion",
+     "type": "heure",
+     "heure": "1971",
+     "date": "Prendre l'avion",
+     "lieu": "rien à voir avec aujourd'hui"
+    },
+    {
+     "mot": "On monte à bord avec",
+     "type": "D2",
+     "titre": "Embarquer en 1971",
+     "blocs": [
+      {
+       "t": "Un billet",
+       "s": "et on monte à bord",
+       "i": "document"
+      },
+      {
+       "t": "Bagages",
+       "s": "pas de contrôle obligatoire",
+       "i": "sac"
+      },
+      {
+       "t": "Identité",
+       "s": "rien à montrer",
+       "i": "personne"
+      }
+     ]
+    },
+    {
+     "mot": "En 1972 encore, on peut",
+     "type": "D3",
+     "icone": "porte",
+     "legende": "du trottoir à la porte d'embarquement"
+    },
+    {
+     "mot": "C'est dans ce monde-là qu'un",
+     "type": "mot",
+     "etiquette": "24 novembre 1971",
+     "texte": "Northwest Orient",
+     "note": "au comptoir"
+    },
+    {
+     "mot": "à l'aéroport international de Portland,",
+     "type": "D6",
+     "titre": "Portland, Oregon",
+     "centre": [
+      -122.2,
+      45.7
+     ],
+     "zoom": 6000,
+     "points": [
+      {
+       "lon": -122.5975,
+       "lat": 45.5887,
+       "l": "Aéroport de Portland",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Il achète un aller simple",
+     "type": "photo",
+     "img": "images/traitees/july-2016-d-b-cooper-plane-ticket-28379315406.jpg",
+     "legende": "Le billet « Dan Cooper »",
+     "date": "pièce du FBI",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Vingt dollars. Au nom de",
+     "type": "chiffre",
+     "valeur": 20,
+     "unite": "$",
+     "legende": "aller simple pour Seattle, en liquide"
+    },
+    {
+     "mot": "Le FBI pense que « Dan",
+     "type": "mot",
+     "etiquette": "Selon le FBI",
+     "texte": "« Dan Cooper »",
+     "note": "probablement un faux nom"
+    },
+    {
+     "mot": "Détail curieux : Dan Cooper,",
+     "type": "D2",
+     "titre": "Deux Dan Cooper",
+     "blocs": [
+      {
+       "t": "Le passager",
+       "s": "Portland-Seattle, 1971",
+       "i": "document"
+      },
+      {
+       "t": "Le héros de BD",
+       "s": "pilote d'essai, années 1950",
+       "i": "avion"
+      }
+     ]
+    },
+    {
+     "mot": "Un agent du FBI a",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "une hypothèse"
+    },
+    {
+     "mot": "Mais si c'est vrai, l'homme",
+     "type": "C3",
+     "phrase": "L'homme le plus recherché du ciel lisait des BD belges ?"
+    },
+    {
+     "mot": "Et « D.B. » ? Le",
+     "type": "mot",
+     "etiquette": "Les initiales",
+     "texte": "« D.B. » ?",
+     "note": "un mythe de presse"
+    },
+    {
+     "mot": "Deux versions circulent. En 2016,",
+     "type": "D2",
+     "titre": "D'où vient « D.B. » ?",
+     "blocs": [
+      {
+       "t": "Initiales mal notées",
+       "s": "James Long, 2016",
+       "i": "telephone"
+      },
+      {
+       "t": "Un homme vérifié",
+       "s": "selon un ex-agent du FBI",
+       "i": "loupe"
+      }
+     ]
+    },
+    {
+     "mot": "et que sa copie avait",
+     "type": "D3",
+     "icone": "lettre",
+     "legende": "une dépêche d'agence"
+    },
+    {
+     "mot": "Selon l'autre version, défendue dans",
+     "type": "mot",
+     "etiquette": "Autre version",
+     "texte": "Un homme « D.B. »",
+     "note": "mis hors de cause"
+    },
+    {
+     "mot": "Quoi qu'il en soit, le",
+     "type": "heure",
+     "heure": "D.B.",
+     "date": "Agences de presse",
+     "lieu": "le nom ne le quittera plus"
+    }
+   ]
+  },
+  {
+   "titre": "Deux cent mille dollars",
+   "note": "200 000 $",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "Portland-Seattle. Un vol court, dans",
+     "type": "D6",
+     "titre": "Vol 305",
+     "centre": [
+      -122.45,
+      46.52
+     ],
+     "zoom": 13000,
+     "points": [
+      {
+       "lon": -122.5975,
+       "lat": 45.5887,
+       "l": "Portland"
+      },
+      {
+       "lon": -122.3088,
+       "lat": 47.4502,
+       "l": "Seattle",
+       "rouge": true
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "Il décolle vers quinze heures.",
+     "type": "heure",
+     "heure": "15 h",
+     "date": "24.11.1971",
+     "lieu": "décollage de Portland"
+    },
+    {
+     "mot": "À bord, environ trente-six passagers",
+     "type": "chiffre",
+     "valeur": 36,
+     "prefixe": "≈ ",
+     "unite": "passagers",
+     "legende": "et six membres d'équipage"
+    },
+    {
+     "mot": "L'homme s'assoit au dernier rang.",
+     "type": "mot",
+     "etiquette": "Vol 305",
+     "texte": "Dernier rang"
+    },
+    {
+     "mot": "Selon les témoins, il a",
+     "type": "photo",
+     "img": "images/traitees/d-b-cooper-fbi-composite-a.jpg",
+     "c2": true,
+     "legende": "Portrait-robot du FBI",
+     "date": "d'après les témoins"
+    },
+    {
+     "mot": "Cheveux noirs, yeux bruns, teint",
+     "type": "mot",
+     "etiquette": "Signalement des témoins",
+     "texte": "≈ 1,80 m",
+     "note": "la quarantaine"
+    },
+    {
+     "mot": "Il commande un bourbon. Il",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Un passager ordinaire",
+     "statut": "un bourbon, des cigarettes Raleigh"
+    },
+    {
+     "mot": "Peu après le décollage, il",
+     "type": "D2",
+     "titre": "Le plan",
+     "blocs": [
+      {
+       "t": "Un mot",
+       "s": "tendu à une hôtesse",
+       "i": "lettre"
+      },
+      {
+       "t": "La menace",
+       "s": "dans sa mallette",
+       "i": "sac"
+      },
+      {
+       "t": "La rançon",
+       "s": "200 000 $",
+       "i": "billets"
+      },
+      {
+       "t": "Les parachutes",
+       "s": "quatre",
+       "i": "parachute"
+      }
+     ]
+    },
+    {
+     "mot": "Il y écrit qu'il a",
+     "type": "D3",
+     "icone": "lettre",
+     "legende": "un mot tendu à l'hôtesse"
+    },
+    {
+     "mot": "Le mot n'a jamais été",
+     "type": "mot",
+     "etiquette": "Pièce manquante",
+     "texte": "Le mot",
+     "note": "il l'a repris",
+     "rouge": true
+    },
+    {
+     "mot": "Il montre à l'hôtesse ce",
+     "type": "D3",
+     "icone": "sac",
+     "legende": "réel ? on ne l'a jamais su"
+    },
+    {
+     "mot": "Deux cent mille dollars, en",
+     "type": "chiffre",
+     "valeur": 200000,
+     "unite": "$",
+     "legende": "en billets de 20 $"
+    },
+    {
+     "mot": "Quatre parachutes : deux dorsaux,",
+     "type": "D4",
+     "titre": "Les exigences",
+     "objets": [
+      {
+       "icone": "billets",
+       "nom": "200 000 $",
+       "date": "billets de 20 $"
+      },
+      {
+       "icone": "parachute",
+       "nom": "2 dorsaux",
+       "date": "parachutes"
+      },
+      {
+       "icone": "parachute",
+       "nom": "2 ventraux",
+       "date": "parachutes"
+      },
+      {
+       "icone": "camion",
+       "nom": "Carburant",
+       "date": "prêt à Seattle"
+      }
+     ]
+    },
+    {
+     "mot": "Pendant que les autorités réunissent",
+     "type": "D3",
+     "icone": "avion",
+     "legende": "l'avion tourne au-dessus de Seattle"
+    },
+    {
+     "mot": "Les passagers ne savent rien.",
+     "type": "mot",
+     "etiquette": "Selon la chaîne History",
+     "texte": "« Problème mécanique »",
+     "note": "ils ne savent rien"
+    },
+    {
+     "mot": "La compagnie accepte de payer.",
+     "type": "chiffre",
+     "valeur": 10000,
+     "unite": "billets",
+     "legende": "de 20 $, Seattle First National"
+    },
+    {
+     "mot": "Mais ce que le pirate",
+     "type": "D3",
+     "icone": "camera",
+     "legende": "numéros relevés sur microfilm"
+    },
+    {
+     "mot": "Ils seront ensuite diffusés au",
+     "type": "mot",
+     "etiquette": "Numéros de série",
+     "texte": "Diffusés au public"
+    },
+    {
+     "mot": "Chaque billet de la rançon",
+     "type": "C3",
+     "phrase": "Chaque billet devient une pièce à conviction."
+    },
+    {
+     "mot": "Et il y a un autre",
+     "type": "D3",
+     "icone": "parachute",
+     "legende": "découvert plus tard"
+    },
+    {
+     "mot": "Un modèle d'entraînement, qui ne",
+     "type": "mot",
+     "etiquette": "Parmi les parachutes",
+     "texte": "Factice",
+     "note": "ne pouvait pas s'ouvrir",
+     "rouge": true
+    }
+   ]
+  },
+  {
+   "titre": "Le saut",
+   "note": "20 h 13",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "Il libère les passagers et",
+     "type": "D2",
+     "titre": "Seattle",
+     "blocs": [
+      {
+       "t": "Libérés",
+       "s": "passagers, deux hôtesses",
+       "i": "personne"
+      },
+      {
+       "t": "Gardés à bord",
+       "s": "pilotes et une hôtesse",
+       "i": "avion"
+      },
+      {
+       "t": "Reçus",
+       "s": "argent et parachutes",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "Puis il donne sa destination",
+     "type": "D6",
+     "titre": "Destination : Mexico",
+     "centre": [
+      -121.0,
+      43.6
+     ],
+     "zoom": 3800,
+     "points": [
+      {
+       "lon": -122.3088,
+       "lat": 47.4502,
+       "l": "Seattle"
+      },
+      {
+       "lon": -119.7681,
+       "lat": 39.4991,
+       "l": "Reno (escale)",
+       "rouge": true
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "Il impose aussi une route",
+     "type": "D3",
+     "icone": "avion",
+     "legende": "une route imposée"
+    },
+    {
+     "mot": "Vers dix-neuf heures quarante, l'avion",
+     "type": "heure",
+     "heure": "19 h 40",
+     "date": "24.11.1971",
+     "lieu": "l'avion redécolle"
+    },
+    {
+     "mot": "Deux minutes plus tard, un",
+     "type": "photo",
+     "img": "images/traitees/northwest-boeing-727-airstair-1975.jpg",
+     "legende": "L'escalier arrière",
+     "date": "Boeing 727 Northwest, 1975",
+     "mouvement": "gauche"
+    },
+    {
+     "mot": "Deux chasseurs F-106 de l'armée",
+     "type": "chiffre",
+     "valeur": 2,
+     "unite": "F-106",
+     "legende": "partis de la base de McChord"
+    },
+    {
+     "mot": "Ils ne le voient pas.",
+     "type": "mot",
+     "etiquette": "Escorte",
+     "texte": "Rien vu",
+     "note": "nuit noire, pluie"
+    },
+    {
+     "mot": "Et vers vingt heures treize,",
+     "type": "heure",
+     "heure": "20 h 13",
+     "date": "24.11.1971",
+     "lieu": "un changement de pression"
+    },
+    {
+     "mot": "C'est l'heure que les enquêteurs",
+     "type": "C3",
+     "phrase": "20 h 13 : l'heure retenue pour le saut."
+    },
+    {
+     "mot": "Quelque part au-dessus du sud-ouest",
+     "type": "D6",
+     "titre": "Sud-ouest de l'État de Washington",
+     "centre": [
+      -122.45,
+      46.5
+     ],
+     "zoom": 14000,
+     "points": [
+      {
+       "lon": -122.3088,
+       "lat": 47.4502,
+       "l": "Seattle"
+      },
+      {
+       "lon": -122.5975,
+       "lat": 45.5887,
+       "l": "Portland",
+       "g": true
+      },
+      {
+       "lon": -122.5,
+       "lat": 45.96,
+       "l": "Zone du saut supposée",
+       "rouge": true
+      }
+     ],
+     "c4": {
+      "x": 50,
+      "y": 50
+     }
+    },
+    {
+     "mot": "Il a sauté de nuit.",
+     "type": "mot",
+     "etiquette": "Tenue de saut",
+     "texte": "Mocassins",
+     "note": "et imperméable",
+     "rouge": true
+    },
+    {
+     "mot": "Quand le Boeing se pose",
+     "type": "mot",
+     "etiquette": "Reno, Nevada",
+     "texte": "Personne",
+     "note": "l'argent non plus"
+    },
+    {
+     "mot": "Il a laissé derrière lui",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "quelques souvenirs"
+    },
+    {
+     "mot": "Au moins un parachute inutilisé.",
+     "type": "D4",
+     "titre": "Laissé à bord",
+     "objets": [
+      {
+       "icone": "loupe",
+       "nom": "Des mégots",
+       "date": "dans l'avion"
+      },
+      {
+       "icone": "parachute",
+       "nom": "Un parachute",
+       "date": "inutilisé"
+      },
+      {
+       "icone": "document",
+       "nom": "Une cravate",
+       "date": "J.C. Penney, à clip"
+      }
+     ]
+    },
+    {
+     "mot": "Cette cravate va devenir la",
+     "type": "mot",
+     "etiquette": "Pièce à conviction",
+     "texte": "La cravate",
+     "note": "la plus célèbre"
+    }
+   ]
+  },
+  {
+   "titre": "NORJAK",
+   "note": "800 suspects",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "Le détournement de la Northwest.",
+     "type": "mot",
+     "etiquette": "Nom de code du FBI",
+     "texte": "NORJAK",
+     "note": "Northwest hijacking",
+     "rouge": true
+    },
+    {
+     "mot": "Les recherches commencent. Des fouilles",
+     "type": "D2",
+     "titre": "Les recherches",
+     "blocs": [
+      {
+       "t": "Au sol",
+       "s": "fouilles massives",
+       "i": "loupe"
+      },
+      {
+       "t": "En hélicoptère",
+       "s": "sud-ouest de Washington",
+       "i": "oeil"
+      },
+      {
+       "t": "Ariel",
+       "s": "notamment",
+       "i": "repere"
+      }
+     ]
+    },
+    {
+     "mot": "On ne trouve rien. Pas",
+     "type": "mot",
+     "etiquette": "Résultat des fouilles",
+     "texte": "Rien",
+     "note": "pas un billet"
+    },
+    {
+     "mot": "En cinq ans, le FBI",
+     "type": "chiffre",
+     "valeur": 800,
+     "prefixe": "+ de ",
+     "unite": "suspects",
+     "legende": "examinés en cinq ans"
+    },
+    {
+     "mot": "Il les écarte tous, sauf",
+     "type": "photo",
+     "img": "images/traitees/d-b-cooper-composite-sketch-b.jpg",
+     "mise": "tirage",
+     "legende": "Portrait-robot B du FBI",
+     "date": "un homme seul, selon le FBI"
+    },
+    {
+     "mot": "Et très vite, il y",
+     "type": "mot",
+     "etiquette": "Dès 1972",
+     "texte": "Les imitateurs",
+     "note": "rançon et parachutes"
+    },
+    {
+     "mot": "Le plus connu s'appelle Richard",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Richard McCoy",
+     "statut": "condamné pour son propre détournement, en 1972 — écarté par le FBI pour le vol 305"
+    },
+    {
+     "mot": "Le 7 avril 1972, il",
+     "type": "chiffre",
+     "valeur": 500000,
+     "unite": "$",
+     "legende": "7 avril 1972, un vol United Airlines"
+    },
+    {
+     "mot": "Lui est arrêté à Provo,",
+     "type": "mot",
+     "etiquette": "Provo, Utah",
+     "texte": "Arrêté"
+    },
+    {
+     "mot": "Condamné à quarante-cinq ans de",
+     "type": "D5",
+     "source": "Affaire Richard McCoy",
+     "citation": "Condamné à quarante-cinq ans de prison, il s'évade en 1974 du pénitencier de Lewisburg.",
+     "surligne": "quarante-cinq ans de prison",
+     "resume": true
+    },
+    {
+     "mot": "On a souvent dit que",
+     "type": "D2",
+     "titre": "McCoy, écarté par le FBI",
+     "blocs": [
+      {
+       "t": "Signalement",
+       "s": "ne correspond pas",
+       "i": "personne"
+      },
+      {
+       "t": "Thanksgiving",
+       "s": "en famille, dans l'Utah",
+       "i": "calendrier"
+      },
+      {
+       "t": "Vol 305",
+       "s": "jamais poursuivi",
+       "i": "balance"
+      }
+     ]
+    },
+    {
+     "mot": "Et il aurait passé Thanksgiving",
+     "type": "D3",
+     "icone": "calendrier",
+     "legende": "le lendemain du détournement"
+    },
+    {
+     "mot": "En 2024, ses enfants ont",
+     "type": "mot",
+     "etiquette": "Ses enfants, 2024",
+     "texte": "Non confirmé",
+     "note": "par le FBI"
+    },
+    {
+     "mot": "En novembre 1976, le délai",
+     "type": "heure",
+     "heure": "1976",
+     "date": "Novembre 1976",
+     "lieu": "fin du délai de prescription"
+    },
+    {
+     "mot": "Pour garder la porte ouverte,",
+     "type": "D5",
+     "source": "Grand jury fédéral de Portland, 1976",
+     "citation": "Un grand jury fédéral de Portland inculpe… un inconnu. « John Doe, alias Dan Cooper ». Pour piraterie aérienne.",
+     "surligne": "John Doe, alias Dan Cooper",
+     "resume": true
+    },
+    {
+     "mot": "C'est la seule poursuite jamais",
+     "type": "C3",
+     "phrase": "La seule poursuite : contre un homme sans visage."
+    },
+    {
+     "mot": "Et puis, le 10 février",
+     "type": "heure",
+     "heure": "1980",
+     "date": "10 février 1980",
+     "lieu": "un garçon de huit ans"
+    },
+    {
+     "mot": "sur Tena Bar, une plage",
+     "type": "D6",
+     "titre": "Fleuve Columbia, 1980",
+     "centre": [
+      -122.66,
+      45.75
+     ],
+     "zoom": 55000,
+     "points": [
+      {
+       "lon": -122.6784,
+       "lat": 45.5152,
+       "l": "Portland"
+      },
+      {
+       "lon": -122.6615,
+       "lat": 45.6387,
+       "l": "Vancouver"
+      },
+      {
+       "lon": -122.564,
+       "lat": 45.958,
+       "l": "Ariel"
+      },
+      {
+       "lon": -122.775,
+       "lat": 45.725,
+       "l": "Tena Bar",
+       "rouge": true,
+       "g": true
+      }
+     ],
+     "c4": {
+      "x": 50,
+      "y": 50
+     }
+    },
+    {
+     "mot": "Il creuse le sable pour",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "il creuse le sable"
+    },
+    {
+     "mot": "Et il tombe sur trois",
+     "type": "photo",
+     "img": "images/traitees/money-stolen-by-d-b-cooper.jpg",
+     "c2": true,
+     "legende": "Billets de la rançon",
+     "date": "retrouvés en 1980"
+    },
+    {
+     "mot": "Deux cent quatre-vingt-dix billets.",
+     "type": "chiffre",
+     "valeur": 290,
+     "unite": "billets",
+     "legende": "5 800 $, numéros de la rançon"
+    },
+    {
+     "mot": "Le 12 février, la famille",
+     "type": "mot",
+     "etiquette": "12 février 1980",
+     "texte": "FBI de Portland",
+     "note": "conférence de presse"
+    },
+    {
+     "mot": "Environ neuf mille sept cents",
+     "type": "D4",
+     "titre": "La rançon",
+     "objets": [
+      {
+       "icone": "billets",
+       "nom": "10 000 billets",
+       "date": "remis en 1971"
+      },
+      {
+       "icone": "loupe",
+       "nom": "290 billets",
+       "date": "retrouvés en 1980"
+      },
+      {
+       "icone": "billets",
+       "nom": "≈ 9 700 billets",
+       "date": "jamais refait surface"
+      }
+     ]
+    },
+    {
+     "mot": "Une rançon de dix mille",
+     "type": "mot",
+     "etiquette": "50 ans plus tard",
+     "texte": "Moins de 300",
+     "note": "au même endroit"
+    }
+   ]
+  },
+  {
+   "titre": "Aucun verdict",
+   "note": "2016",
+   "humeur": "grave",
+   "plans": [
+    {
+     "mot": "Mais il y a eu",
+     "type": "D3",
+     "icone": "balance",
+     "legende": "un procès, pour les billets"
+    },
+    {
+     "mot": "Le FBI, la famille Ingram,",
+     "type": "D2",
+     "titre": "À qui sont les billets ?",
+     "blocs": [
+      {
+       "t": "Le FBI",
+       "i": "loupe"
+      },
+      {
+       "t": "La famille Ingram",
+       "i": "personne"
+      },
+      {
+       "t": "La compagnie",
+       "i": "avion"
+      },
+      {
+       "t": "L'assureur",
+       "i": "document"
+      }
+     ]
+    },
+    {
+     "mot": "En 1986, un jugement tranche.",
+     "type": "D5",
+     "source": "Jugement de 1986",
+     "citation": "Une partie des billets reste au FBI, comme pièces à conviction. Le reste est partagé entre Brian Ingram et l'assureur.",
+     "surligne": "partagé entre Brian Ingram et l'assureur",
+     "resume": true
+    },
+    {
+     "mot": "Deux mille sept cent soixante",
+     "type": "chiffre",
+     "valeur": 2760,
+     "unite": "$",
+     "legende": "chacun"
+    },
+    {
+     "mot": "En juin 2008, Brian Ingram",
+     "type": "photo",
+     "img": "images/traitees/money-stolen-by-d-b-cooper.jpg",
+     "legende": "Billets de la rançon",
+     "date": "photo du FBI",
+     "mouvement": "droite"
+    },
+    {
+     "mot": "Pour environ trente-sept mille dollars.",
+     "type": "chiffre",
+     "valeur": 37000,
+     "prefixe": "≈ ",
+     "unite": "$",
+     "legende": "15 billets, enchères de Dallas, 2008"
+    },
+    {
+     "mot": "Le seul homme à avoir",
+     "type": "C3",
+     "phrase": "Le seul qui a fait fortune : un enfant."
+    },
+    {
+     "mot": "L'enquête, elle, continue. En 2001,",
+     "type": "frise",
+     "titre": "L'enquête continue",
+     "evts": [
+      {
+       "t": "2001",
+       "l": "ADN partiel"
+      },
+      {
+       "t": "2007",
+       "l": "relance du dossier"
+      },
+      {
+       "t": "2016",
+       "l": "moyens réaffectés"
+      },
+      {
+       "t": "2020",
+       "l": "les diatomées"
+      },
+      {
+       "t": "2025",
+       "l": "nouvelles pages"
+      }
+     ]
+    },
+    {
+     "mot": "Il sert à écarter certains",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "un ADN peut-être pas le sien"
+    },
+    {
+     "mot": "En 2007, le FBI relance",
+     "type": "photo",
+     "img": "images/traitees/db-cooper-wanted-poster.jpg",
+     "c2": true,
+     "legende": "Avis de recherche du FBI",
+     "date": "dossier NORJAK"
+    },
+    {
+     "mot": "Pour lui, le pirate n'était",
+     "type": "D2",
+     "titre": "La conclusion du FBI, 2007",
+     "blocs": [
+      {
+       "t": "Pas un expert",
+       "s": "du parachute",
+       "i": "parachute"
+      },
+      {
+       "t": "De nuit",
+       "s": "sous la pluie",
+       "i": "oeil"
+      },
+      {
+       "t": "En mocassins",
+       "s": "et imperméable",
+       "i": "personne"
+      },
+      {
+       "t": "Probablement",
+       "s": "mort cette nuit-là",
+       "i": "document"
+      }
+     ]
+    },
+    {
+     "mot": "L'agent Larry Carr, qui a",
+     "type": "D5",
+     "source": "Larry Carr, agent du FBI",
+     "citation": "S'il avait survécu, il en aurait parlé à quelqu'un.",
+     "surligne": "il en aurait parlé à quelqu'un",
+     "reference": "son raisonnement, en une phrase",
+     "resume": true
+    },
+    {
+     "mot": "Des scientifiques amateurs, regroupés autour",
+     "type": "chiffre",
+     "valeur": 100000,
+     "prefixe": "+ de ",
+     "unite": "particules",
+     "legende": "sur la cravate, dont du titane pur"
+    },
+    {
+     "mot": "Ils en tirent une hypothèse",
+     "type": "mot",
+     "etiquette": "Hypothèse, autour de Tom Kaye",
+     "texte": "Aéronautique ?",
+     "note": "rien de plus"
+    },
+    {
+     "mot": "En 2020, une étude de",
+     "type": "D3",
+     "icone": "document",
+     "legende": "Scientific Reports, 2020"
+    },
+    {
+     "mot": "Elle y trouve des diatomées,",
+     "type": "mot",
+     "etiquette": "Sur un billet de la plage",
+     "texte": "Diatomées",
+     "note": "printemps ou été"
+    },
+    {
+     "mot": "Conclusion : les billets sont",
+     "type": "D5",
+     "source": "Étude de Tom Kaye, Scientific Reports, 2020",
+     "citation": "Les billets sont entrés dans l'eau des mois après le détournement. Pas en novembre 1971.",
+     "surligne": "des mois après le détournement",
+     "resume": true
+    },
+    {
+     "mot": "Le 8 juillet 2016, le",
+     "type": "heure",
+     "heure": "2016",
+     "date": "8 juillet 2016",
+     "lieu": "FBI de Seattle"
+    },
+    {
+     "mot": "Après, selon lui, l'une des",
+     "type": "D5",
+     "source": "FBI de Seattle, 8 juillet 2016",
+     "citation": "L'une des enquêtes les plus longues et les plus exhaustives de notre histoire.",
+     "surligne": "les plus longues"
+    },
+    {
+     "mot": "Le dossier n'est pas formellement",
+     "type": "mot",
+     "etiquette": "Statut du dossier",
+     "texte": "Pas clos",
+     "note": "pièces au siège du FBI"
+    },
+    {
+     "mot": "Et le FBI demande toujours",
+     "type": "D4",
+     "titre": "Toujours recherché",
+     "objets": [
+      {
+       "icone": "parachute",
+       "nom": "Les parachutes",
+       "date": "toute preuve matérielle"
+      },
+      {
+       "icone": "billets",
+       "nom": "L'argent",
+       "date": "toute preuve matérielle"
+      }
+     ]
+    },
+    {
+     "mot": "Car tout le monde, ou",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 3,
+     "etiquette": "Suspects désignés",
+     "statut": "par des proches ou des auteurs — jamais poursuivis"
+    },
+    {
+     "mot": "L'ADN ne correspond pas à",
+     "type": "mot",
+     "etiquette": "2011 — ADN de la cravate",
+     "texte": "Ne correspond pas",
+     "note": "ne prouve rien"
+    },
+    {
+     "mot": "Un ancien employé de la",
+     "type": "D3",
+     "icone": "personne",
+     "legende": "ne correspond pas à la description"
+    },
+    {
+     "mot": "En 2016, un livre et",
+     "type": "heure",
+     "heure": "2016",
+     "date": "Un livre, un documentaire",
+     "lieu": "un ancien militaire accusé"
+    },
+    {
+     "mot": "Il n'a jamais été inculpé,",
+     "type": "mot",
+     "etiquette": "Ancien militaire",
+     "texte": "Jamais inculpé",
+     "note": "son avocat a toujours nié"
+    },
+    {
+     "mot": "Aucun de ces hommes n'a",
+     "type": "D3",
+     "icone": "balance",
+     "legende": "aucun n'a été poursuivi"
+    },
+    {
+     "mot": "En 2025, le FBI publie",
+     "type": "mot",
+     "etiquette": "FBI, 2025",
+     "texte": "Des centaines de pages",
+     "note": "encore"
+    },
+    {
+     "mot": "L'un était trop chauve. Un",
+     "type": "D2",
+     "titre": "Écartés, selon le dossier",
+     "blocs": [
+      {
+       "t": "Trop chauve",
+       "i": "personne"
+      },
+      {
+       "t": "Un ventre rond",
+       "i": "personne"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le verrou Cooper",
+   "note": "Cooper vane",
+   "humeur": "ironie",
+   "plans": [
+    {
+     "mot": "Il a changé les avions.",
+     "type": "D3",
+     "icone": "avion",
+     "legende": "il a changé les avions"
+    },
+    {
+     "mot": "Après les imitations de 1972,",
+     "type": "mot",
+     "etiquette": "Boeing 727, après 1972",
+     "texte": "Verrou mécanique",
+     "note": "l'escalier reste fermé"
+    },
+    {
+     "mot": "On l'appelle le « Cooper",
+     "type": "photo",
+     "img": "images/traitees/db-cooper-vane.jpg",
+     "legende": "Le « Cooper vane »",
+     "date": "le verrou Cooper",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Le 5 janvier 1973, la",
+     "type": "heure",
+     "heure": "1973",
+     "date": "5 janvier 1973",
+     "lieu": "bagages inspectés, détecteur de métaux"
+    },
+    {
+     "mot": "Pas à cause de Cooper",
+     "type": "mot",
+     "etiquette": "Pas seulement Cooper",
+     "texte": "Une vague",
+     "note": "de détournements"
+    },
+    {
+     "mot": "Mais chaque fois que tu",
+     "type": "D2",
+     "titre": "5 janvier 1973",
+     "blocs": [
+      {
+       "t": "Bagages à main",
+       "s": "tous inspectés",
+       "i": "sac"
+      },
+      {
+       "t": "Passagers",
+       "s": "détecteur de métaux",
+       "i": "personne"
+      }
+     ]
+    },
+    {
+     "mot": "En 1971, un homme pouvait",
+     "type": "photo",
+     "img": "images/traitees/july-2016-d-b-cooper-plane-ticket-28379315406.jpg",
+     "mise": "tirage",
+     "legende": "Billet « Dan Cooper »",
+     "date": "un faux nom, sans papiers"
+    },
+    {
+     "mot": "Un peu plus d'un an",
+     "type": "D3",
+     "icone": "porte",
+     "legende": "ce monde-là a disparu"
+    },
+    {
+     "mot": "Et puis il y a",
+     "type": "mot",
+     "etiquette": "Ariel, près de la zone du saut",
+     "texte": "La légende"
+    },
+    {
+     "mot": "une taverne a organisé chaque",
+     "type": "frise",
+     "titre": "Cooper Day et CooperCon",
+     "evts": [
+      {
+       "t": "1974",
+       "l": "premier Cooper Day"
+      },
+      {
+       "t": "2015",
+       "l": "dernier à la taverne"
+      },
+      {
+       "t": "2018",
+       "l": "CooperCon"
+      },
+      {
+       "t": "2021",
+       "l": "≈ 220 personnes"
+      }
+     ]
+    },
+    {
+     "mot": "Depuis 2018, des enquêteurs amateurs",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "des enquêteurs amateurs"
+    },
+    {
+     "mot": "Environ deux cent vingt personnes",
+     "type": "chiffre",
+     "valeur": 220,
+     "prefixe": "≈ ",
+     "unite": "personnes",
+     "legende": "à la CooperCon, en 2021"
+    },
+    {
+     "mot": "Cinquante ans plus tard, l'homme",
+     "type": "mot",
+     "etiquette": "50 ans plus tard",
+     "texte": "Un fan-club",
+     "rouge": true
+    },
+    {
+     "mot": "Les deux cent mille dollars",
+     "type": "chiffre",
+     "valeur": 200000,
+     "unite": "$",
+     "legende": "en 1971"
+    },
+    {
+     "mot": "vaudraient environ un million et",
+     "type": "chiffre",
+     "valeur": 1.5,
+     "dec": 1,
+     "prefixe": "≈ ",
+     "unite": "million de $",
+     "legende": "en dollars de 2024"
+    },
+    {
+     "mot": "Mais pas une fortune pour",
+     "type": "mot",
+     "etiquette": "Pour vivre caché",
+     "texte": "Pas une fortune"
+    },
+    {
+     "mot": "Alors, qui gagne à la",
+     "type": "photo",
+     "img": "images/traitees/d-b-cooper-composite-sketch-b.jpg",
+     "legende": "Portrait-robot B du FBI",
+     "date": "jamais identifié",
+     "mouvement": "arriere"
+    },
+    {
+     "mot": "Un homme saute dans la",
+     "type": "D2",
+     "titre": "Le bilan",
+     "blocs": [
+      {
+       "t": "Le saut",
+       "s": "de nuit, en mocassins",
+       "i": "parachute"
+      },
+      {
+       "t": "9 kg de billets",
+       "s": "numéros connus",
+       "i": "billets"
+      },
+      {
+       "t": "Dépensé",
+       "s": "presque rien",
+       "i": "piece"
+      }
+     ]
+    },
+    {
+     "mot": "D.B. Cooper est resté le",
+     "type": "mot",
+     "etiquette": "Aux États-Unis",
+     "texte": "Jamais résolu",
+     "note": "le seul de ce type",
+     "rouge": true
+    },
+    {
+     "mot": "Il a eu la célébrité.",
+     "type": "C3",
+     "phrase": "Il a eu la célébrité. Pas forcément le temps d'en profiter."
+    }
+   ]
+  }
+ ],
+ "short": {
+  "humeur": "tension",
+  "plans": [
+   {
+    "mot": "Il a sauté d'un avion",
+    "type": "photo",
+    "img": "images/traitees/d-b-cooper-fbi-composite-a.jpg",
+    "legende": "D.B. Cooper",
+    "date": "portrait-robot du FBI",
+    "mouvement": "avant"
+   },
+   {
+    "mot": "et on ne l'a jamais",
+    "type": "mot",
+    "etiquette": "Depuis 1971",
+    "texte": "Introuvable",
+    "rouge": true
+   },
+   {
+    "mot": "24 novembre 1971. Vol Portland-Seattle.",
+    "type": "heure",
+    "heure": "1971",
+    "date": "24 novembre 1971",
+    "lieu": "vol Portland-Seattle"
+   },
+   {
+    "mot": "Au dernier rang, un homme",
+    "type": "C1",
+    "pose": "buste",
+    "nombre": 1,
+    "etiquette": "Suspect jamais identifié",
+    "statut": "costume sombre, dernier rang"
+   },
+   {
+    "mot": "Puis il tend un mot",
+    "type": "D3",
+    "icone": "lettre",
+    "legende": "un mot à l'hôtesse"
+   },
+   {
+    "mot": "À Seattle, il obtient deux",
+    "type": "D4",
+    "titre": "À Seattle",
+    "objets": [
+     {
+      "icone": "billets",
+      "nom": "200 000 $",
+      "date": "billets de 20 $"
+     },
+     {
+      "icone": "parachute",
+      "nom": "Parachutes",
+      "date": "fournis"
+     }
+    ]
+   },
+   {
+    "mot": "Il libère les passagers. L'avion",
+    "type": "D3",
+    "icone": "avion",
+    "legende": "vers le Mexique"
+   },
+   {
+    "mot": "Quelque part au-dessus de l'État",
+    "type": "D6",
+    "titre": "État de Washington",
+    "centre": [
+     -122.45,
+     46.5
+    ],
+    "zoom": 14000,
+    "points": [
+     {
+      "lon": -122.3088,
+      "lat": 47.4502,
+      "l": "Seattle"
+     },
+     {
+      "lon": -122.5975,
+      "lat": 45.5887,
+      "l": "Portland",
+      "g": true
+     },
+     {
+      "lon": -122.5,
+      "lat": 45.96,
+      "l": "Zone du saut",
+      "rouge": true
+     }
+    ]
+   },
+   {
+    "mot": "l'escalier arrière s'ouvre.",
+    "type": "photo",
+    "img": "images/traitees/northwest-boeing-727-airstair-1975.jpg",
+    "legende": "Escalier arrière d'un 727",
+    "date": "Northwest, 1975",
+    "mouvement": "avant"
+   },
+   {
+    "mot": "Son billet était au nom",
+    "type": "photo",
+    "img": "images/traitees/july-2016-d-b-cooper-plane-ticket-28379315406.jpg",
+    "mise": "tirage",
+    "legende": "Billet « Dan Cooper »",
+    "date": "pièce du FBI"
+   },
+   {
+    "mot": "Le FBI a enquêté quarante-cinq",
+    "type": "chiffre",
+    "valeur": 45,
+    "unite": "ans",
+    "legende": "d'enquête du FBI"
+   },
+   {
+    "mot": "Et neuf ans plus tard,",
+    "type": "C3",
+    "phrase": "Un enfant de huit ans creuse le sable…"
+   }
+  ]
+ }
+}

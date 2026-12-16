@@ -1,0 +1,1698 @@
+{
+ "episode": 2,
+ "titre": "Victor Lustig, l'homme qui a « vendu » la tour Eiffel",
+ "rubrique": "Arnaques",
+ "_aide": "Chaque plan commence sur le mot « mot » (copié du script). Médias relatifs à medias/. Types : voir motion-studio/gabarits.js. Les chiffres affichés viennent tous du script (donc de faits.md).",
+ "chapitres": [
+  {
+   "titre": "Une réunion discrète",
+   "note": "Paris, 1925",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "Ton métier : acheter du métal",
+     "type": "mot",
+     "etiquette": "Paris, 1925",
+     "texte": "Ferrailleur",
+     "note": "le métal, au poids"
+    },
+    {
+     "mot": "Un jour, on t'invite dans",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 3,
+     "etiquette": "Des ferrailleurs",
+     "statut": "invités dans un grand hôtel"
+    },
+    {
+     "mot": "En face de toi, un",
+     "type": "D3",
+     "icone": "personne",
+     "legende": "un homme élégant"
+    },
+    {
+     "mot": "Il se présente comme un",
+     "type": "mot",
+     "etiquette": "Il se présente comme",
+     "texte": "Haut fonctionnaire",
+     "note": "Postes et Télégraphes"
+    },
+    {
+     "mot": "L'État a pris une décision",
+     "type": "photo",
+     "img": "images/traitees/eiffeltoren-bij-nacht-met-het-woord-citroen-in-de-.jpg",
+     "legende": "La tour Eiffel",
+     "date": "vers 1925",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Plus de sept mille tonnes",
+     "type": "chiffre",
+     "valeur": 7000,
+     "prefixe": "+ de ",
+     "unite": "tonnes de fer",
+     "legende": "vendues comme ferraille ?"
+    },
+    {
+     "mot": "Et toi, tu fais partie",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "dans la confidence"
+    },
+    {
+     "mot": "Le problème, c'est que l'homme",
+     "type": "mot",
+     "etiquette": "Haut fonctionnaire ?",
+     "texte": "Non.",
+     "note": "et la tour n'est pas à lui",
+     "rouge": true
+    },
+    {
+     "mot": "Cet homme, c'est Victor Lustig.",
+     "type": "photo",
+     "img": "images/traitees/victor-lustig-doj-boi-fbi-identification-1931.jpg",
+     "mise": "tirage",
+     "legende": "Victor Lustig",
+     "date": "fiche d'identification, 1931"
+    },
+    {
+     "mot": "Et cette scène est l'une",
+     "type": "D3",
+     "icone": "tableau",
+     "legende": "l'une des arnaques les plus célèbres"
+    },
+    {
+     "mot": "On la raconte dans des",
+     "type": "D4",
+     "titre": "Une arnaque célèbre",
+     "objets": [
+      {
+       "icone": "document",
+       "nom": "Livres",
+       "date": "depuis 60 ans"
+      },
+      {
+       "icone": "lettre",
+       "nom": "Articles",
+       "date": "partout"
+      },
+      {
+       "icone": "camera",
+       "nom": "Films",
+       "date": "et sketchs"
+      }
+     ]
+    },
+    {
+     "mot": "Sauf qu'en ouvrant le dossier",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "on tombe sur un os"
+    },
+    {
+     "mot": "Cette vente de la tour Eiffel",
+     "type": "C3",
+     "phrase": "Aucune archive ne la prouve."
+    },
+    {
+     "mot": "Ce qu'on peut prouver, en",
+     "type": "mot",
+     "etiquette": "Ce qu'on peut prouver",
+     "texte": "Tout le reste",
+     "note": "presque aussi fou"
+    },
+    {
+     "mot": "Ici Minutes 13",
+     "type": "mot",
+     "etiquette": "Minutes 13 — dossier n° 02",
+     "texte": "La tour « vendue »",
+     "rouge": true
+    },
+    {
+     "mot": "Et on va trier.",
+     "type": "D2",
+     "titre": "Le tri",
+     "blocs": [
+      {
+       "t": "La légende",
+       "s": "d'un côté",
+       "i": "lettre"
+      },
+      {
+       "t": "Les preuves",
+       "s": "de l'autre",
+       "i": "balance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La tour et le comte",
+   "note": "1889",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "La tour Eiffel est construite",
+     "type": "heure",
+     "heure": "1889",
+     "date": "construite de 1887 à 1889",
+     "lieu": "Exposition universelle de Paris"
+    },
+    {
+     "mot": "À l'époque, elle est très",
+     "type": "mot",
+     "etiquette": "En 1889",
+     "texte": "Très critiquée",
+     "note": "surnoms peu flatteurs"
+    },
+    {
+     "mot": "Surtout, elle n'est pas faite",
+     "type": "chiffre",
+     "valeur": 20,
+     "unite": "ans",
+     "legende": "la concession de départ"
+    },
+    {
+     "mot": "Fin 1909, la tour doit",
+     "type": "D3",
+     "icone": "calendrier",
+     "legende": "fin 1909 : démontage prévu"
+    },
+    {
+     "mot": "Ce qui la sauve, c'est",
+     "type": "D2",
+     "titre": "Ce qui la sauve",
+     "blocs": [
+      {
+       "t": "La radio",
+       "s": "télégraphie militaire",
+       "i": "reseau"
+      },
+      {
+       "t": "Les antennes",
+       "s": "la rendent utile",
+       "i": "repere"
+      }
+     ]
+    },
+    {
+     "mot": "Gustave Eiffel obtient une prolongation",
+     "type": "chiffre",
+     "valeur": 70,
+     "unite": "ans",
+     "legende": "de prolongation, à partir de 1910"
+    },
+    {
+     "mot": "Faisons les comptes.",
+     "type": "frise",
+     "titre": "Faisons les comptes",
+     "evts": [
+      {
+       "t": "1910",
+       "l": "prolongation"
+      },
+      {
+       "t": "déc. 1923",
+       "l": "mort de Gustave Eiffel"
+      },
+      {
+       "t": "1925",
+       "l": "la tour a 36 ans"
+      },
+      {
+       "t": "1980",
+       "l": "fin de la concession"
+      }
+     ]
+    },
+    {
+     "mot": "La charpente pèse plus de",
+     "type": "chiffre",
+     "valeur": 7000,
+     "prefixe": "+ de ",
+     "unite": "tonnes",
+     "legende": "de fer : la charpente"
+    },
+    {
+     "mot": "Et tous les sept ans",
+     "type": "D4",
+     "titre": "Entretien",
+     "objets": [
+      {
+       "icone": "calendrier",
+       "nom": "Tous les 7 ans",
+       "date": "environ"
+      },
+      {
+       "icone": "echelle",
+       "nom": "À la main",
+       "date": "repeinte"
+      },
+      {
+       "icone": "bidon",
+       "nom": "≈ 60 tonnes",
+       "date": "de peinture"
+      }
+     ]
+    },
+    {
+     "mot": "Une ferraille géante, donc.",
+     "type": "mot",
+     "etiquette": "Une ferraille géante",
+     "texte": "Sous contrat",
+     "note": "protégée jusqu'en 1980"
+    },
+    {
+     "mot": "Le 4 juillet 1925, la",
+     "type": "heure",
+     "heure": "1925",
+     "date": "4 juillet 1925",
+     "lieu": "la tour s'allume"
+    },
+    {
+     "mot": "En lettres lumineuses : CITROËN.",
+     "type": "photo",
+     "img": "images/traitees/eiffeltoren-bij-nacht-met-het-woord-citroen-in-de-.jpg",
+     "legende": "« Les Illuminations de la Tour Eiffel »",
+     "date": "carte photo, vers 1925",
+     "mouvement": "arriere"
+    },
+    {
+     "mot": "Une enseigne géante, réalisée par",
+     "type": "frise",
+     "titre": "L'enseigne Citroën",
+     "evts": [
+      {
+       "t": "1925",
+       "l": "allumée par Jacopozzi"
+      },
+      {
+       "t": "1934",
+       "l": "fin de l'enseigne"
+      }
+     ]
+    },
+    {
+     "mot": "Autrement dit, l'année où on",
+     "type": "C3",
+     "phrase": "Ferraille ? Panneau publicitaire."
+    },
+    {
+     "mot": "On a connu des monuments",
+     "type": "D3",
+     "icone": "colonnes",
+     "legende": "des monuments plus menacés"
+    },
+    {
+     "mot": "Victor Lustig naît vers 1890",
+     "type": "photo",
+     "img": "images/traitees/victor-lustig-doj-boi-fbi-identification-1931.jpg",
+     "legende": "Victor Lustig",
+     "date": "né vers 1890",
+     "mouvement": "droite"
+    },
+    {
+     "mot": "La région appartient alors à",
+     "type": "D6",
+     "titre": "Bohême",
+     "centre": [
+      15.4,
+      49.8
+     ],
+     "zoom": 4200,
+     "pays": [
+      "Czechia"
+     ],
+     "points": [
+      {
+       "lon": 15.7233,
+       "lat": 50.5407,
+       "l": "Hostinné",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Son dossier de détenu donne",
+     "type": "D2",
+     "titre": "Date de naissance",
+     "blocs": [
+      {
+       "t": "4 janvier 1890",
+       "s": "dossier de détenu",
+       "i": "document"
+      },
+      {
+       "t": "1889",
+       "s": "selon le Secret Service",
+       "i": "loupe"
+      }
+     ]
+    },
+    {
+     "mot": "Avec Lustig, même la date",
+     "type": "mot",
+     "etiquette": "Date de naissance",
+     "texte": "Plusieurs versions"
+    },
+    {
+     "mot": "Six, parfaitement, selon le Secret",
+     "type": "chiffre",
+     "valeur": 6,
+     "unite": "langues",
+     "legende": "selon le Secret Service (5 selon d'autres)"
+    },
+    {
+     "mot": "Il se fait appeler",
+     "type": "mot",
+     "etiquette": "Il se fait appeler",
+     "texte": "« Le comte »",
+     "note": "aristocrate ou banquier"
+    },
+    {
+     "mot": "Le principal, aux États-Unis :",
+     "type": "mot",
+     "etiquette": "Faux nom principal",
+     "texte": "Robert V. Miller"
+    },
+    {
+     "mot": "Le Secret Service en listait",
+     "type": "D4",
+     "titre": "Faux noms, selon le Secret Service",
+     "objets": [
+      {
+       "icone": "grille",
+       "nom": "Une quinzaine",
+       "date": "ville par ville"
+      },
+      {
+       "icone": "document",
+       "nom": "+ 80",
+       "date": "autres"
+      }
+     ]
+    },
+    {
+     "mot": "Selon ses biographes, il fait",
+     "type": "D3",
+     "icone": "bateau",
+     "legende": "triche aux cartes, avant 1914"
+    },
+    {
+     "mot": "Aux États-Unis, il a une",
+     "type": "D2",
+     "titre": "La « machine »",
+     "blocs": [
+      {
+       "t": "Une petite boîte",
+       "s": "« fabrique des billets »",
+       "i": "coffre"
+      },
+      {
+       "t": "Vendue",
+       "s": "à de riches victimes",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "Cinq mille dollars à une",
+     "type": "chiffre",
+     "valeur": 5000,
+     "unite": "$",
+     "legende": "une jeune héritière, selon le Secret Service"
+    },
+    {
+     "mot": "Cent mille dollars à un",
+     "type": "D6",
+     "titre": "États-Unis",
+     "centre": [
+      -108,
+      33
+     ],
+     "zoom": 2200,
+     "points": [
+      {
+       "lon": -118.2437,
+       "lat": 34.0522,
+       "l": "Los Angeles : 100 000 $"
+      },
+      {
+       "lon": -100.8968,
+       "lat": 29.3627,
+       "l": "Del Rio, Texas",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Comment marche la machine ?",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "pas de mode d'emploi"
+    },
+    {
+     "mot": "Mais le Secret Service l'a",
+     "type": "D5",
+     "source": "Secret Service, série de l'Evening Star, 1936",
+     "citation": "La machine ne marchait que quand le comte s'en occupait.",
+     "surligne": "quand le comte s'en occupait",
+     "resume": true
+    },
+    {
+     "mot": "Lustig est arrêté des dizaines",
+     "type": "chiffre",
+     "valeur": 38,
+     "unite": "arrestations",
+     "legende": "selon l'Associated Press, 1935"
+    },
+    {
+     "mot": "Et à chaque fois, ou",
+     "type": "mot",
+     "etiquette": "Condamnations",
+     "texte": "Presque aucune",
+     "note": "il ressort à chaque fois"
+    }
+   ]
+  },
+  {
+   "titre": "La légende",
+   "note": "1961",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "Tout ce qui suit vient",
+     "type": "mot",
+     "etiquette": "Attention",
+     "texte": "Un récit",
+     "note": "pas une archive",
+     "rouge": true
+    },
+    {
+     "mot": "Le plus ancien qu'on ait",
+     "type": "heure",
+     "heure": "1961",
+     "date": "le plus ancien récit trouvé",
+     "lieu": "« The Man Who Sold the Eiffel Tower »"
+    },
+    {
+     "mot": "Il est raconté par un",
+     "type": "D2",
+     "titre": "Le livre de 1961",
+     "blocs": [
+      {
+       "t": "James F. Johnson",
+       "s": "ancien agent du Secret Service",
+       "i": "personne"
+      },
+      {
+       "t": "Floyd Miller",
+       "s": "l'écrit avec lui",
+       "i": "document"
+      }
+     ]
+    },
+    {
+     "mot": "Depuis, l'histoire a été reprise",
+     "type": "D3",
+     "icone": "reseau",
+     "legende": "reprise partout, avec des variantes"
+    },
+    {
+     "mot": "Selon le récit, Lustig lit",
+     "type": "mot",
+     "etiquette": "Selon le récit",
+     "texte": "Un article",
+     "note": "le coût d'entretien"
+    },
+    {
+     "mot": "Il se fait passer pour",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Le faux fonctionnaire",
+     "statut": "« directeur général adjoint », Postes et Télégraphes — selon le récit"
+    },
+    {
+     "mot": "Il convoque cinq ou six",
+     "type": "chiffre",
+     "valeur": 6,
+     "prefixe": "5 ou ",
+     "unite": "ferrailleurs",
+     "legende": "les versions hésitent"
+    },
+    {
+     "mot": "Le rendez-vous a lieu dans",
+     "type": "D6",
+     "titre": "Paris, selon le récit",
+     "centre": [
+      2.308,
+      48.8635
+     ],
+     "zoom": 900000,
+     "points": [
+      {
+       "lon": 2.2945,
+       "lat": 48.8584,
+       "l": "Tour Eiffel",
+       "g": true
+      },
+      {
+       "lon": 2.3212,
+       "lat": 48.8677,
+       "l": "Hôtel de Crillon",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Le Crillon, lui, est bien",
+     "type": "frise",
+     "titre": "Hôtel de Crillon",
+     "evts": [
+      {
+       "t": "XVIIIe s.",
+       "l": "le bâtiment"
+      },
+      {
+       "t": "1909",
+       "l": "devient un hôtel"
+      },
+      {
+       "t": "1925",
+       "l": "le rendez-vous, selon le récit"
+      }
+     ]
+    },
+    {
+     "mot": "Pour quelqu'un qui veut avoir",
+     "type": "D3",
+     "icone": "colonnes",
+     "legende": "l'air officiel"
+    },
+    {
+     "mot": "Selon le récit, le faux fonctionnaire",
+     "type": "D2",
+     "titre": "Selon le récit",
+     "blocs": [
+      {
+       "t": "Le secret",
+       "s": "secret d'État",
+       "i": "cadenas"
+      },
+      {
+       "t": "Le démontage",
+       "s": "décidé par « l'État »",
+       "i": "colonnes"
+      },
+      {
+       "t": "La vente",
+       "s": "comme ferraille",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "Le secret, c'est la pièce",
+     "type": "mot",
+     "etiquette": "La pièce maîtresse",
+     "texte": "Le secret",
+     "note": "on n'en parle à personne"
+    },
+    {
+     "mot": "Et surtout, on ne va",
+     "type": "D3",
+     "icone": "telephone",
+     "legende": "on ne vérifie pas auprès du ministère"
+    },
+    {
+     "mot": "Parmi les ferrailleurs, il y",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "« André Poisson »",
+     "statut": "existence non établie : aucune trace indépendante"
+    },
+    {
+     "mot": "Aucun article, aucune plainte, aucune",
+     "type": "D4",
+     "titre": "André Poisson : le dossier",
+     "objets": [
+      {
+       "icone": "lettre",
+       "nom": "Article",
+       "date": "aucun"
+      },
+      {
+       "icone": "document",
+       "nom": "Plainte",
+       "date": "aucune"
+      },
+      {
+       "icone": "loupe",
+       "nom": "Trace",
+       "date": "aucune"
+      }
+     ]
+    },
+    {
+     "mot": "Vient alors le détail le",
+     "type": "D2",
+     "titre": "Le détail célèbre",
+     "blocs": [
+      {
+       "t": "Le prix",
+       "s": "de la tour",
+       "i": "billets"
+      },
+      {
+       "t": "Le pot-de-vin",
+       "s": "en plus",
+       "i": "lettre"
+      }
+     ]
+    },
+    {
+     "mot": "C'est ce pot-de-vin qui",
+     "type": "C3",
+     "phrase": "Le pot-de-vin le rassure."
+    },
+    {
+     "mot": "Un fonctionnaire qui réclame un",
+     "type": "D3",
+     "icone": "lettre",
+     "legende": "un dessous-de-table, comme un vrai"
+    },
+    {
+     "mot": "Combien ? Là, les versions",
+     "type": "D2",
+     "titre": "Combien ?",
+     "blocs": [
+      {
+       "t": "70 000 francs",
+       "s": "la plus répandue",
+       "i": "billets"
+      },
+      {
+       "t": "70 000 dollars",
+       "s": "une autre",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "Un contrat d'un million deux",
+     "type": "chiffre",
+     "valeur": 1200000,
+     "unite": "francs",
+     "legende": "+ le pot-de-vin, dans une troisième version"
+    },
+    {
+     "mot": "Quand une histoire a autant",
+     "type": "D3",
+     "icone": "globe",
+     "legende": "une histoire qui a beaucoup voyagé"
+    }
+   ]
+  },
+  {
+   "titre": "Deux fois ?",
+   "note": "« deux fois » ?",
+   "humeur": "ironie",
+   "plans": [
+    {
+     "mot": "Direction l'Autriche. Vienne, selon",
+     "type": "D6",
+     "titre": "Selon le récit",
+     "centre": [
+      9.4,
+      48.9
+     ],
+     "zoom": 2600,
+     "pays": [
+      "Austria"
+     ],
+     "trajet": true,
+     "points": [
+      {
+       "lon": 2.3522,
+       "lat": 48.8566,
+       "l": "Paris"
+      },
+      {
+       "lon": 16.3738,
+       "lat": 48.2082,
+       "l": "Vienne",
+       "rouge": true,
+       "g": true
+      }
+     ]
+    },
+    {
+     "mot": "Et Poisson ? Toujours selon",
+     "type": "mot",
+     "etiquette": "Selon le récit",
+     "texte": "Trop honte",
+     "note": "il ne porte pas plainte"
+    },
+    {
+     "mot": "C'est le cœur de la",
+     "type": "D2",
+     "titre": "Le cœur de la légende",
+     "blocs": [
+      {
+       "t": "Pas de plainte",
+       "i": "document"
+      },
+      {
+       "t": "Pas d'enquête",
+       "i": "loupe"
+      },
+      {
+       "t": "Pas d'archives",
+       "i": "coffre"
+      }
+     ]
+    },
+    {
+     "mot": "Vu de l'extérieur, un crime",
+     "type": "D3",
+     "icone": "oeil",
+     "legende": "crime parfait ou histoire inventée ?"
+    },
+    {
+     "mot": "Selon le récit, quelques mois",
+     "type": "frise",
+     "titre": "Selon le récit",
+     "evts": [
+      {
+       "t": "1925",
+       "l": "première « vente »"
+      },
+      {
+       "t": "+ quelques mois",
+       "l": "il revient à Paris"
+      },
+      {
+       "t": "échec",
+       "l": "la cible prévient la police"
+      }
+     ]
+    },
+    {
+     "mot": "Mais cette fois, la cible",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 1,
+     "etiquette": "La deuxième cible",
+     "statut": "se méfie et prévient la police"
+    },
+    {
+     "mot": "Voilà pourquoi on lit partout",
+     "type": "mot",
+     "etiquette": "On lit partout",
+     "texte": "« Deux fois »"
+    },
+    {
+     "mot": "L'homme qui a vendu la",
+     "type": "chiffre",
+     "de": 2,
+     "valeur": 1,
+     "prefixe": "au mieux ",
+     "unite": "vente",
+     "legende": "la deuxième échoue"
+    },
+    {
+     "mot": "Et au pire, zéro.",
+     "type": "chiffre",
+     "de": 1,
+     "valeur": 0,
+     "prefixe": "au pire ",
+     "unite": "vente",
+     "legende": "le problème reste entier"
+    },
+    {
+     "mot": "Nous avons lu la presse",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "la presse américaine de l'époque"
+    },
+    {
+     "mot": "son arrestation à Paris en",
+     "type": "D4",
+     "titre": "Presse américaine sur Lustig",
+     "objets": [
+      {
+       "icone": "lettre",
+       "nom": "Arrêté à Paris",
+       "date": "1929"
+      },
+      {
+       "icone": "menottes",
+       "nom": "Capturé",
+       "date": "1935"
+      },
+      {
+       "icone": "echelle",
+       "nom": "Évadé",
+       "date": "1935"
+      },
+      {
+       "icone": "balance",
+       "nom": "Condamné",
+       "date": "1935"
+      },
+      {
+       "icone": "document",
+       "nom": "Mort annoncée",
+       "date": "1949"
+      }
+     ]
+    },
+    {
+     "mot": "Dans aucun, la tour Eiffel",
+     "type": "C3",
+     "phrase": "La tour Eiffel ? Pas une ligne."
+    },
+    {
+     "mot": "Nous n'avons pas pu consulter",
+     "type": "mot",
+     "etiquette": "Presse française de 1925",
+     "texte": "Non consultée",
+     "note": "limite de notre enquête"
+    },
+    {
+     "mot": "Et dans les sources que",
+     "type": "D2",
+     "titre": "Sur cette vente",
+     "blocs": [
+      {
+       "t": "Plainte",
+       "s": "aucune citée",
+       "i": "document"
+      },
+      {
+       "t": "Procès",
+       "s": "aucun",
+       "i": "balance"
+      },
+      {
+       "t": "Article d'époque",
+       "s": "aucun",
+       "i": "lettre"
+      }
+     ]
+    },
+    {
+     "mot": "Ça ne prouve pas que",
+     "type": "mot",
+     "etiquette": "Faux ? Pas prouvé.",
+     "texte": "Vrai ? Pas prouvable."
+    },
+    {
+     "mot": "En 1964, Claude Chabrol en",
+     "type": "heure",
+     "heure": "1964",
+     "date": "un sketch de Claude Chabrol",
+     "lieu": "« Les Plus Belles Escroqueries du monde »"
+    },
+    {
+     "mot": "Alors quittons la légende.",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "on ouvre les archives"
+    }
+   ]
+  },
+  {
+   "titre": "Les archives",
+   "note": "10.05.1935",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "Ce sont des dépêches d'agence.",
+     "type": "heure",
+     "heure": "1929",
+     "date": "juillet 1929 — Paris",
+     "lieu": "des dépêches d'agence"
+    },
+    {
+     "mot": "Lustig, trente-neuf ans, et un",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 2,
+     "etiquette": "Lustig et un complice",
+     "statut": "arrêtés à Paris, hôtel des Champs-Élysées"
+    },
+    {
+     "mot": "La police française travaille avec",
+     "type": "D2",
+     "titre": "Juillet 1929",
+     "blocs": [
+      {
+       "t": "Police française",
+       "i": "drapeau"
+      },
+      {
+       "t": "Secret Service",
+       "i": "loupe"
+      },
+      {
+       "t": "Faux titres",
+       "s": "selon les dépêches",
+       "i": "document"
+      }
+     ]
+    },
+    {
+     "mot": "Et la presse ajoute un",
+     "type": "mot",
+     "etiquette": "Selon la presse",
+     "texte": "Hommes de Capone ?"
+    },
+    {
+     "mot": "Le New York Times titre",
+     "type": "D3",
+     "icone": "lettre",
+     "legende": "le « Who's Who » de la pègre ne les connaît pas"
+    },
+    {
+     "mot": "Et selon le Mob Museum",
+     "type": "D5",
+     "source": "Jake Guzik, selon le Mob Museum",
+     "citation": "Jamais entendu parler d'eux.",
+     "surligne": "Jamais entendu parler",
+     "resume": true
+    },
+    {
+     "mot": "Se faire renier par la",
+     "type": "mot",
+     "etiquette": "Pègre de Chicago",
+     "texte": "Renié",
+     "note": "un coup dur"
+    },
+    {
+     "mot": "Il existe une autre histoire",
+     "type": "mot",
+     "etiquette": "Une autre histoire",
+     "texte": "Al Capone",
+     "note": "selon le livre de 1961"
+    },
+    {
+     "mot": "On raconte que Lustig l'aurait",
+     "type": "D2",
+     "titre": "Selon le livre de 1961",
+     "blocs": [
+      {
+       "t": "50 000 $",
+       "s": "confiés par Capone",
+       "i": "billets"
+      },
+      {
+       "t": "2 mois",
+       "s": "gardés intacts",
+       "i": "coffre"
+      },
+      {
+       "t": "Rendus",
+       "s": "« l'affaire a échoué »",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "Et que Capone lui aurait",
+     "type": "D3",
+     "icone": "piece",
+     "legende": "une récompense, selon la légende"
+    },
+    {
+     "mot": "Un escroc récompensé pour avoir",
+     "type": "mot",
+     "etiquette": "Un escroc récompensé",
+     "texte": "Trop beau ?"
+    },
+    {
+     "mot": "Aucune source d'époque ne la",
+     "type": "mot",
+     "etiquette": "Source d'époque",
+     "texte": "Aucune",
+     "note": "elle aussi date de 1961",
+     "rouge": true
+    },
+    {
+     "mot": "Ce qui est prouvé, en",
+     "type": "heure",
+     "heure": "1930",
+     "date": "début des années 1930",
+     "lieu": "la fausse monnaie"
+    },
+    {
+     "mot": "Il s'associe avec William Watts",
+     "type": "mot",
+     "etiquette": "Le graveur",
+     "texte": "William Watts",
+     "note": "pharmacien du Nebraska"
+    },
+    {
+     "mot": "Watts fabrique les plaques et",
+     "type": "D2",
+     "titre": "Le réseau",
+     "blocs": [
+      {
+       "t": "William Watts",
+       "s": "plaques et billets",
+       "i": "usine"
+      },
+      {
+       "t": "Lustig",
+       "s": "organise la distribution",
+       "i": "reseau"
+      },
+      {
+       "t": "Les passeurs",
+       "s": "écoulent les billets",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "Selon le Secret Service, il",
+     "type": "D3",
+     "icone": "billets",
+     "legende": "pas un dollar écoulé lui-même"
+    },
+    {
+     "mot": "Entre 1930 et 1935, selon",
+     "type": "chiffre",
+     "valeur": 2340000,
+     "prefixe": "≥ ",
+     "unite": "$",
+     "legende": "en faux billets, 1930-1935, selon le procureur"
+    },
+    {
+     "mot": "Les billets ont même un",
+     "type": "mot",
+     "etiquette": "Surnom des billets",
+     "texte": "« L'argent de Lustig »"
+    },
+    {
+     "mot": "Selon le Secret Service, quatre",
+     "type": "chiffre",
+     "valeur": 410,
+     "unite": "passeurs arrêtés",
+     "legende": "plus de 200 condamnés, selon le Secret Service"
+    },
+    {
+     "mot": "Le 10 mai 1935, à",
+     "type": "heure",
+     "heure": "1935",
+     "date": "10 mai 1935 — New York",
+     "lieu": "le Secret Service arrête Lustig"
+    },
+    {
+     "mot": "Sur lui, une clé.",
+     "type": "D3",
+     "icone": "cle",
+     "legende": "un casier de consigne, métro Times Square"
+    },
+    {
+     "mot": "À l'intérieur : une cinquantaine de",
+     "type": "D4",
+     "titre": "Le casier de Times Square",
+     "objets": [
+      {
+       "icone": "billets",
+       "nom": "≈ 50 000 $",
+       "date": "en faux billets"
+      },
+      {
+       "icone": "document",
+       "nom": "Plaques",
+       "date": "d'impression"
+      }
+     ]
+    },
+    {
+     "mot": "L'Associated Press le présente comme",
+     "type": "D5",
+     "source": "Associated Press, mai 1935",
+     "citation": "Le faux-monnayeur le plus notoire de ces dernières années.",
+     "surligne": "le plus notoire",
+     "resume": true
+    },
+    {
+     "mot": "Pourtant, il ne fait de",
+     "type": "chiffre",
+     "valeur": 4,
+     "prefixe": "3 ou ",
+     "unite": "ans",
+     "legende": "de fausse monnaie seulement"
+    },
+    {
+     "mot": "Pour la Justice américaine, c'est",
+     "type": "mot",
+     "etiquette": "Selon la Justice américaine",
+     "texte": "Parmi les plus habiles",
+     "note": "un débutant doué"
+    },
+    {
+     "mot": "En attendant son procès, Lustig",
+     "type": "D3",
+     "icone": "grille",
+     "legende": "Federal House of Detention, Manhattan"
+    },
+    {
+     "mot": "Le 1er septembre 1935, il",
+     "type": "heure",
+     "heure": "1935",
+     "date": "1er septembre 1935",
+     "lieu": "en plein jour, il s'évade"
+    },
+    {
+     "mot": "Il se fait passer pour un laveur",
+     "type": "D3",
+     "icone": "echelle",
+     "legende": "en laveur de vitres, devant des passants"
+    },
+    {
+     "mot": "Le comte a toujours eu",
+     "type": "C3",
+     "phrase": "Le sens de la mise en scène."
+    },
+    {
+     "mot": "Sa liberté dure vingt-sept jours.",
+     "type": "chiffre",
+     "valeur": 27,
+     "unite": "jours",
+     "legende": "de liberté"
+    },
+    {
+     "mot": "Le 18 septembre, son graveur",
+     "type": "frise",
+     "titre": "Septembre 1935",
+     "evts": [
+      {
+       "t": "1er",
+       "l": "évasion"
+      },
+      {
+       "t": "18",
+       "l": "Watts arrêté, New Jersey"
+      },
+      {
+       "t": "28",
+       "l": "Lustig repris"
+      }
+     ]
+    },
+    {
+     "mot": "Et le 28 septembre, Lustig",
+     "type": "D6",
+     "titre": "28 septembre 1935",
+     "centre": [
+      -77.0,
+      40.6
+     ],
+     "zoom": 5200,
+     "trajet": true,
+     "points": [
+      {
+       "lon": -74.006,
+       "lat": 40.7128,
+       "l": "New York",
+       "g": true
+      },
+      {
+       "lon": -79.9959,
+       "lat": 40.4406,
+       "l": "Pittsburgh",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Fin de la cavale.",
+     "type": "D3",
+     "icone": "menottes",
+     "legende": "fin de la cavale"
+    }
+   ]
+  },
+  {
+   "titre": "Le Rocher",
+   "note": "n° 300",
+   "humeur": "grave",
+   "plans": [
+    {
+     "mot": "Victor Lustig plaide coupable.",
+     "type": "photo",
+     "img": "images/traitees/victor-lustig-doj-boi-fbi-identification-1931.jpg",
+     "c2": true,
+     "legende": "Victor Lustig",
+     "date": "plaide coupable, 9 décembre 1935"
+    },
+    {
+     "mot": "Le juge Alfred C. Coxe",
+     "type": "D5",
+     "source": "Tribunal fédéral de New York, 9 décembre 1935",
+     "citation": "Le juge Alfred C. Coxe le condamne à vingt ans de prison et mille dollars d'amende.",
+     "surligne": "vingt ans de prison",
+     "resume": true
+    },
+    {
+     "mot": "William Watts, lui, prend dix",
+     "type": "chiffre",
+     "valeur": 10,
+     "unite": "ans",
+     "legende": "pour William Watts, le graveur"
+    },
+    {
+     "mot": "Après une quarantaine d'arrestations, le",
+     "type": "D2",
+     "titre": "Le compte",
+     "blocs": [
+      {
+       "t": "≈ 40",
+       "s": "arrestations",
+       "i": "menottes"
+      },
+      {
+       "t": "1",
+       "s": "vraie peine",
+       "i": "balance"
+      }
+     ]
+    },
+    {
+     "mot": "Il est envoyé à Alcatraz.",
+     "type": "D6",
+     "titre": "Alcatraz, « le Rocher »",
+     "centre": [
+      -122.418,
+      37.8
+     ],
+     "zoom": 300000,
+     "points": [
+      {
+       "lon": -122.4194,
+       "lat": 37.7749,
+       "l": "San Francisco",
+       "g": true
+      },
+      {
+       "lon": -122.423,
+       "lat": 37.8267,
+       "l": "Alcatraz",
+       "rouge": true
+      }
+     ],
+     "c4": {
+      "x": 50,
+      "y": 50
+     }
+    },
+    {
+     "mot": "Il y porte le matricule",
+     "type": "chiffre",
+     "valeur": 300,
+     "prefixe": "n° ",
+     "unite": "",
+     "legende": "au nom de Robert V. Miller"
+    },
+    {
+     "mot": "En 1936, l'Evening Star, un",
+     "type": "D3",
+     "icone": "lettre",
+     "legende": "Evening Star : une série sur le Secret Service"
+    },
+    {
+     "mot": "Le comte y purge ses",
+     "type": "mot",
+     "etiquette": "Evening Star, 1936",
+     "texte": "« Sur le Rocher »",
+     "note": "pour vingt ans"
+    },
+    {
+     "mot": "Il y est encore en",
+     "type": "frise",
+     "titre": "Robert V. Miller",
+     "evts": [
+      {
+       "t": "1936",
+       "l": "Alcatraz"
+      },
+      {
+       "t": "1939",
+       "l": "toujours là"
+      },
+      {
+       "t": "fin 1946",
+       "l": "Springfield, Missouri"
+      }
+     ]
+    },
+    {
+     "mot": "Il y meurt le 11",
+     "type": "heure",
+     "heure": "1947",
+     "date": "11 mars 1947 — Springfield",
+     "lieu": "mort à 57 ans"
+    },
+    {
+     "mot": "D'une pneumonie, causée par une",
+     "type": "mot",
+     "etiquette": "Cause du décès",
+     "texte": "Pneumonie",
+     "note": "après une paralysie"
+    },
+    {
+     "mot": "Et même mort, le comte",
+     "type": "D3",
+     "icone": "document",
+     "legende": "décès non rendu public"
+    },
+    {
+     "mot": "Il faut attendre le 30",
+     "type": "chiffre",
+     "valeur": 2,
+     "prefixe": "+ de ",
+     "unite": "ans",
+     "legende": "avant l'annonce, le 30 août 1949"
+    },
+    {
+     "mot": "Son frère Emil, arrêté lui",
+     "type": "mot",
+     "etiquette": "Audience, août 1949",
+     "texte": "Son frère parle",
+     "note": "les autorités confirment"
+    },
+    {
+     "mot": "L'avis de décès n'avait jamais",
+     "type": "D3",
+     "icone": "lettre",
+     "legende": "avis de décès jamais publié"
+    },
+    {
+     "mot": "Ses faux billets, eux, lui",
+     "type": "D3",
+     "icone": "billets",
+     "legende": "« l'argent de Lustig » réapparaît en 1949"
+    },
+    {
+     "mot": "Reste un dernier document.",
+     "type": "D4",
+     "titre": "Dernier document",
+     "objets": [
+      {
+       "icone": "document",
+       "nom": "Certificat de décès",
+       "date": "1947"
+      },
+      {
+       "icone": "personne",
+       "nom": "Robert V. Miller",
+       "date": "le nom inscrit"
+      }
+     ]
+    },
+    {
+     "mot": "À la ligne « profession », on",
+     "type": "D5",
+     "source": "Certificat de décès de Robert V. Miller, 1947",
+     "citation": "Usual occupation : Apprentice Salesman & Counterfeiter",
+     "surligne": "Apprentice Salesman & Counterfeiter",
+     "reference": "apprenti vendeur et faux-monnayeur"
+    },
+    {
+     "mot": "Apprenti vendeur. Et faux-monnayeur.",
+     "type": "C3",
+     "phrase": "Apprenti vendeur. Et faux-monnayeur."
+    },
+    {
+     "mot": "Pour l'homme qui aurait vendu",
+     "type": "mot",
+     "etiquette": "Profession",
+     "texte": "Apprenti",
+     "note": "quelle modestie",
+     "rouge": true
+    }
+   ]
+  },
+  {
+   "titre": "Les commandements",
+   "note": "1993",
+   "humeur": "ironie",
+   "plans": [
+    {
+     "mot": "Rien ne prouve qu'il l'ait",
+     "type": "mot",
+     "etiquette": "Attribués à Lustig",
+     "texte": "Dix commandements",
+     "note": "sans preuve"
+    },
+    {
+     "mot": "La plus ancienne trace que",
+     "type": "heure",
+     "heure": "1993",
+     "date": "plus ancienne trace trouvée",
+     "lieu": "rien ne prouve qu'il les ait écrits"
+    },
+    {
+     "mot": "Sois un auditeur patient.",
+     "type": "D5",
+     "source": "« Dix commandements » attribués à Lustig",
+     "citation": "Sois un auditeur patient. N'aie jamais l'air de t'ennuyer. Ne te vante jamais. Ne sois jamais ivre.",
+     "surligne": "Sois un auditeur patient.",
+     "resume": true
+    },
+    {
+     "mot": "Écouter. S'intéresser. Rester modeste.",
+     "type": "D2",
+     "titre": "Les qualités",
+     "blocs": [
+      {
+       "t": "Écouter",
+       "i": "oeil"
+      },
+      {
+       "t": "S'intéresser",
+       "i": "loupe"
+      },
+      {
+       "t": "Rester modeste",
+       "i": "personne"
+      },
+      {
+       "t": "Tête froide",
+       "i": "balance"
+      }
+     ]
+    },
+    {
+     "mot": "Ce ne sont pas des",
+     "type": "mot",
+     "etiquette": "Pas des techniques de voleur",
+     "texte": "Gens de confiance"
+    },
+    {
+     "mot": "un escroc ne ressemble pas",
+     "type": "C3",
+     "phrase": "Il ressemble à quelqu'un qui t'écoute."
+    },
+    {
+     "mot": "Quant à la tour Eiffel,",
+     "type": "photo",
+     "img": "images/traitees/eiffeltoren-bij-nacht-met-het-woord-citroen-in-de-.jpg",
+     "mise": "tirage",
+     "legende": "La tour Eiffel",
+     "date": "toujours là"
+    },
+    {
+     "mot": "Elle a survécu à sa",
+     "type": "D2",
+     "titre": "Elle a survécu",
+     "blocs": [
+      {
+       "t": "Sa concession",
+       "s": "de vingt ans",
+       "i": "document"
+      },
+      {
+       "t": "Ses critiques",
+       "i": "lettre"
+      },
+      {
+       "t": "Un faux fonctionnaire",
+       "s": "peut-être",
+       "i": "personne"
+      }
+     ]
+    },
+    {
+     "mot": "Lustig, lui, est mort sous",
+     "type": "D3",
+     "icone": "document",
+     "legende": "mort sous un faux nom"
+    },
+    {
+     "mot": "A-t-il vendu la tour",
+     "type": "D2",
+     "titre": "Le tri",
+     "blocs": [
+      {
+       "t": "La tour Eiffel",
+       "s": "peut-être",
+       "i": "colonnes"
+      },
+      {
+       "t": "Faux dollars",
+       "s": "prouvé",
+       "i": "billets"
+      },
+      {
+       "t": "La facture",
+       "s": "vingt ans",
+       "i": "balance"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "humeur": "tension",
+  "plans": [
+   {
+    "mot": "Comment vendre la tour Eiffel",
+    "type": "photo",
+    "img": "images/traitees/eiffeltoren-bij-nacht-met-het-woord-citroen-in-de-.jpg",
+    "legende": "La tour Eiffel",
+    "date": "vers 1925",
+    "mouvement": "avant"
+   },
+   {
+    "mot": "Paris, 1925. Selon la légende,",
+    "type": "heure",
+    "heure": "1925",
+    "date": "Paris",
+    "lieu": "selon la légende"
+   },
+   {
+    "mot": "un homme élégant se présente",
+    "type": "C1",
+    "pose": "debout",
+    "nombre": 1,
+    "etiquette": "Faux fonctionnaire",
+    "statut": "ministère des Postes, selon la légende"
+   },
+   {
+    "mot": "Il réunit des ferrailleurs dans",
+    "type": "D6",
+    "titre": "Paris, 1925",
+    "centre": [
+     2.308,
+     48.8635
+    ],
+    "zoom": 900000,
+    "points": [
+     {
+      "lon": 2.2945,
+      "lat": 48.8584,
+      "l": "Tour Eiffel"
+     },
+     {
+      "lon": 2.3212,
+      "lat": 48.8677,
+      "l": "Un palace",
+      "rouge": true
+     }
+    ]
+   },
+   {
+    "mot": "Et il leur confie un",
+    "type": "D3",
+    "icone": "cadenas",
+    "legende": "un secret d'État"
+   },
+   {
+    "mot": "la tour Eiffel va être",
+    "type": "mot",
+    "etiquette": "Secret d'État",
+    "texte": "Démontée",
+    "note": "vendue comme ferraille"
+   },
+   {
+    "mot": "L'un d'eux paie.",
+    "type": "D4",
+    "titre": "Selon la légende",
+    "objets": [
+     {
+      "icone": "billets",
+      "nom": "Le prix",
+      "date": "payé"
+     },
+     {
+      "icone": "lettre",
+      "nom": "Un pot-de-vin",
+      "date": "en plus"
+     }
+    ]
+   },
+   {
+    "mot": "Et la victime, honteuse, ne",
+    "type": "mot",
+    "etiquette": "La victime",
+    "texte": "Pas de plainte",
+    "note": "trop honteuse"
+   },
+   {
+    "mot": "Cet homme, c'est Victor Lustig.",
+    "type": "photo",
+    "img": "images/traitees/victor-lustig-doj-boi-fbi-identification-1931.jpg",
+    "mise": "tirage",
+    "legende": "Victor Lustig",
+    "date": "fiche d'identification, 1931"
+   },
+   {
+    "mot": "Un vrai escroc, arrêté des",
+    "type": "chiffre",
+    "valeur": 38,
+    "unite": "arrestations",
+    "legende": "selon l'Associated Press, 1935"
+   },
+   {
+    "mot": "Dans la presse américaine de",
+    "type": "D4",
+    "titre": "Presse américaine",
+    "objets": [
+     {
+      "icone": "menottes",
+      "nom": "Arrestations"
+     },
+     {
+      "icone": "echelle",
+      "nom": "Évasion"
+     },
+     {
+      "icone": "balance",
+      "nom": "Condamnation"
+     }
+    ]
+   },
+   {
+    "mot": "Et la tour Eiffel… pas",
+    "type": "C3",
+    "phrase": "La tour Eiffel ? Pas une ligne."
+   },
+   {
+    "mot": "Alors, a-t-il vraiment vendu",
+    "type": "mot",
+    "etiquette": "Le dossier Lustig",
+    "texte": "Vrai ou légende ?",
+    "rouge": true
+   }
+  ]
+ }
+}

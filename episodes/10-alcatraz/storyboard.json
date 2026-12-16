@@ -1,0 +1,1653 @@
+{
+ "episode": 10,
+ "titre": "L'évasion d'Alcatraz",
+ "rubrique": "Évasions",
+ "_aide": "Chaque plan commence sur le mot « mot » (copié du script). Médias relatifs à medias/. Types : voir motion-studio/gabarits.js. Les chiffres affichés viennent tous du script (donc de faits.md).",
+ "chapitres": [
+  {
+   "titre": "Le compte du matin",
+   "note": "12.06.1962",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "Île d'Alcatraz, dans la baie",
+     "type": "photo",
+     "img": "images/traitees/alcatraz-island-march-1962.jpg",
+     "legende": "Île d'Alcatraz",
+     "date": "baie de San Francisco",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Comme chaque matin, les gardiens",
+     "type": "heure",
+     "heure": "7 h 15",
+     "date": "Mardi 12 juin 1962",
+     "lieu": "le compte des détenus"
+    },
+    {
+     "mot": "Selon l'Associated Press, le bloc",
+     "type": "chiffre",
+     "valeur": 269,
+     "unite": "détenus",
+     "legende": "dans le bloc cellulaire, selon l'AP"
+    },
+    {
+     "mot": "Dans trois cellules voisines, trois",
+     "type": "mot",
+     "etiquette": "Trois cellules voisines",
+     "texte": "Trois dormeurs",
+     "note": "la tête sur l'oreiller"
+    },
+    {
+     "mot": "Un gardien passe la main",
+     "type": "D3",
+     "icone": "grille",
+     "legende": "la main à travers les barreaux"
+    },
+    {
+     "mot": "Et la tête roule par",
+     "type": "photo",
+     "img": "images/traitees/dummy-head-made-by-frank-morris-to-facilitate-his-.jpg",
+     "legende": "Tête factice",
+     "date": "Alcatraz, 12 juin 1962",
+     "mouvement": "avant",
+     "c4": {
+      "x": 50,
+      "y": 45
+     }
+    },
+    {
+     "mot": "C'est une tête factice. Peinte,",
+     "type": "mot",
+     "etiquette": "Pièce à conviction n° 1",
+     "texte": "Tête factice",
+     "note": "peinte, vrais cheveux"
+    },
+    {
+     "mot": "Dans les deux autres lits",
+     "type": "chiffre",
+     "valeur": 3,
+     "unite": "têtes factices",
+     "legende": "dans trois lits"
+    },
+    {
+     "mot": "Frank Morris, John Anglin et",
+     "type": "photo",
+     "img": "images/traitees/frank-morris.jpg",
+     "mise": "tirage",
+     "legende": "Frank Morris",
+     "date": "disparu le 12 juin 1962"
+    },
+    {
+     "mot": "Depuis, on ne les a",
+     "type": "C3",
+     "phrase": "Jamais retrouvés. Ni vivants, ni morts."
+    },
+    {
+     "mot": "Deux jours plus tard, les actualités",
+     "type": "D5",
+     "source": "Actualités filmées américaines, deux jours plus tard",
+     "citation": "The spoon proves mightier than the bars.",
+     "surligne": "mightier than the bars",
+     "reference": "La cuillère s'est montrée plus forte que les barreaux."
+    },
+    {
+     "mot": "Ici Minutes 13. Aujourd'hui, on",
+     "type": "mot",
+     "etiquette": "Minutes 13 — dossier n° 10",
+     "texte": "L'évasion d'Alcatraz",
+     "rouge": true
+    },
+    {
+     "mot": "Un dossier que la police",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "toujours pas refermé"
+    }
+   ]
+  },
+  {
+   "titre": "Le Rocher",
+   "note": "1934",
+   "humeur": "calme",
+   "plans": [
+    {
+     "mot": "la baie de San Francisco",
+     "type": "D6",
+     "titre": "Baie de San Francisco",
+     "centre": [
+      -122.44,
+      37.83
+     ],
+     "zoom": 250000,
+     "points": [
+      {
+       "lon": -122.423,
+       "lat": 37.8267,
+       "l": "Alcatraz",
+       "rouge": true
+      },
+      {
+       "lon": -122.4194,
+       "lat": 37.807,
+       "l": "San Francisco"
+      },
+      {
+       "lon": -122.4783,
+       "lat": 37.8199,
+       "l": "Golden Gate"
+      }
+     ]
+    },
+    {
+     "mot": "Puis, à partir de 1934,",
+     "type": "frise",
+     "titre": "Alcatraz",
+     "evts": [
+      {
+       "t": "1933",
+       "l": "prison militaire"
+      },
+      {
+       "t": "1934",
+       "l": "pénitencier fédéral"
+      },
+      {
+       "t": "1963",
+       "l": "fermeture"
+      }
+     ]
+    },
+    {
+     "mot": "On l'appelle The Rock",
+     "type": "mot",
+     "etiquette": "Surnom",
+     "texte": "The Rock",
+     "note": "le Rocher"
+    },
+    {
+     "mot": "Elle compte trois cent trente-six places",
+     "type": "chiffre",
+     "valeur": 336,
+     "unite": "places",
+     "legende": "jamais toutes occupées"
+    },
+    {
+     "mot": "Moins de un pour cent",
+     "type": "chiffre",
+     "valeur": 1,
+     "prefixe": "< ",
+     "unite": "%",
+     "legende": "des détenus fédéraux du pays"
+    },
+    {
+     "mot": "Parmi ses pensionnaires célèbres",
+     "type": "D4",
+     "titre": "Pensionnaires célèbres",
+     "objets": [
+      {
+       "icone": "personne",
+       "nom": "Al Capone",
+       "date": ""
+      },
+      {
+       "icone": "personne",
+       "nom": "Alvin Karpis",
+       "date": ""
+      },
+      {
+       "icone": "personne",
+       "nom": "Robert Stroud",
+       "date": "« l'homme aux oiseaux »"
+      }
+     ]
+    },
+    {
+     "mot": "Et un certain Robert V. Miller",
+     "type": "mot",
+     "etiquette": "Matricule 300",
+     "texte": "Robert V. Miller",
+     "note": "alias Victor Lustig"
+    },
+    {
+     "mot": "L'homme qui aurait vendu la",
+     "type": "D3",
+     "icone": "billets",
+     "legende": "la tour Eiffel « vendue » — épisode 2"
+    },
+    {
+     "mot": "En 1959, un détenu y",
+     "type": "chiffre",
+     "valeur": 10,
+     "prefixe": "+ de ",
+     "unite": "$ par jour",
+     "legende": "par détenu à Alcatraz, 1959"
+    },
+    {
+     "mot": "contre trois dollars à Atlanta",
+     "type": "D6",
+     "titre": "Coût d'un détenu par jour, 1959",
+     "centre": [
+      -98,
+      37.5
+     ],
+     "zoom": 1000,
+     "pays": [
+      "United States of America"
+     ],
+     "points": [
+      {
+       "lon": -122.423,
+       "lat": 37.827,
+       "l": "Alcatraz : + de 10 $",
+       "rouge": true
+      },
+      {
+       "lon": -84.39,
+       "lat": 33.75,
+       "l": "Atlanta : 3 $"
+      }
+     ]
+    },
+    {
+     "mot": "Elle arrive par bateau",
+     "type": "chiffre",
+     "valeur": 1000000,
+     "prefixe": "≈ ",
+     "unite": "gallons",
+     "legende": "d'eau douce par semaine, par bateau"
+    },
+    {
+     "mot": "Et en 1962, l'île s'use.",
+     "type": "photo",
+     "img": "images/traitees/alcatraz-island-march-1962.jpg",
+     "c2": true,
+     "legende": "Alcatraz",
+     "date": "en 1962",
+     "mouvement": "droite"
+    },
+    {
+     "mot": "Certains bâtiments datent de 1907.",
+     "type": "mot",
+     "etiquette": "L'air marin ronge tout",
+     "texte": "1907",
+     "note": "remise en état : des millions"
+    },
+    {
+     "mot": "Mais pour un détenu, l'essentiel",
+     "type": "C3",
+     "phrase": "L'essentiel est dans l'eau."
+    },
+    {
+     "mot": "Pour rejoindre San Francisco à la nage",
+     "type": "D6",
+     "titre": "Au moins 2 km à la nage",
+     "centre": [
+      -122.421,
+      37.817
+     ],
+     "zoom": 600000,
+     "points": [
+      {
+       "lon": -122.423,
+       "lat": 37.8267,
+       "l": "Alcatraz",
+       "rouge": true
+      },
+      {
+       "lon": -122.4194,
+       "lat": 37.807,
+       "l": "San Francisco"
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "Dans une eau qui tourne",
+     "type": "chiffre",
+     "valeur": 13,
+     "de": 10,
+     "prefixe": "10 à ",
+     "unite": "°C",
+     "legende": "l'eau de la baie, en moyenne"
+    },
+    {
+     "mot": "En 1962, l'agence AP le",
+     "type": "D5",
+     "source": "Associated Press, 1962",
+     "citation": "Dans toutes les directions, environ trois kilomètres d'eau balayée par les marées.",
+     "surligne": "balayée par les marées",
+     "resume": true
+    },
+    {
+     "mot": "Le bilan officiel de la prison",
+     "type": "chiffre",
+     "valeur": 14,
+     "unite": "tentatives d'évasion",
+     "legende": "36 hommes, bilan officiel"
+    },
+    {
+     "mot": "Et cinq disparus et présumés",
+     "type": "mot",
+     "etiquette": "Bilan officiel",
+     "texte": "5 disparus",
+     "note": "présumés noyés",
+     "rouge": true
+    },
+    {
+     "mot": "Au moment de l'évasion de",
+     "type": "chiffre",
+     "valeur": 11,
+     "unite": "tentatives",
+     "legende": "35 hommes, selon l'AP en 1962"
+    },
+    {
+     "mot": "Officiellement, personne n'a jamais réussi",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "officiellement"
+    }
+   ]
+  },
+  {
+   "titre": "Quatre hommes",
+   "note": "≈ 6 mois",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "arrive à Alcatraz en janvier 1960.",
+     "type": "photo",
+     "img": "images/traitees/frank-morris.jpg",
+     "c2": true,
+     "legende": "Frank Lee Morris",
+     "date": "matricule 1441"
+    },
+    {
+     "mot": "Il a trente-cinq ans en",
+     "type": "frise",
+     "titre": "Frank Lee Morris",
+     "evts": [
+      {
+       "t": "13 ans",
+       "l": "premier délit"
+      },
+      {
+       "t": "1960",
+       "l": "arrive à Alcatraz"
+      },
+      {
+       "t": "1962",
+       "l": "35 ans"
+      }
+     ]
+    },
+    {
+     "mot": "Ensuite : stupéfiants, vol à main",
+     "type": "mot",
+     "etiquette": "Casier",
+     "texte": "Évasions",
+     "note": "stupéfiants, vol à main armée"
+    },
+    {
+     "mot": "Selon le directeur de la prison,",
+     "type": "chiffre",
+     "valeur": 132,
+     "unite": "de QI",
+     "legende": "selon le directeur ; 133 selon le FBI"
+    },
+    {
+     "mot": "La presse de 1962 le",
+     "type": "mot",
+     "etiquette": "Presse de 1962",
+     "texte": "Le chef",
+     "note": "Frank Morris"
+    },
+    {
+     "mot": "John et Clarence Anglin sont frères.",
+     "type": "photo",
+     "img": "images/traitees/wantedjohnanglin.jpg",
+     "legende": "John Anglin",
+     "date": "matricule 1476",
+     "mouvement": "gauche"
+    },
+    {
+     "mot": "Trente-deux et trente et un",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Clarence Anglin",
+     "statut": "condamné — matricule 1485"
+    },
+    {
+     "mot": "Ils viennent d'une famille nombreuse",
+     "type": "D6",
+     "titre": "Les frères Anglin",
+     "centre": [
+      -84.3,
+      30.8
+     ],
+     "zoom": 3500,
+     "pays": [
+      "United States of America"
+     ],
+     "points": [
+      {
+       "lon": -83.5,
+       "lat": 32.6,
+       "l": "Géorgie"
+      },
+      {
+       "lon": -81.8,
+       "lat": 28.4,
+       "l": "Floride"
+      },
+      {
+       "lon": -85.11,
+       "lat": 31.29,
+       "l": "Bank of Columbia, Alabama",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "En janvier 1958, avec un",
+     "type": "heure",
+     "heure": "1958",
+     "date": "Janvier 1958",
+     "lieu": "braquage de la Bank of Columbia"
+    },
+    {
+     "mot": "Et ils connaissaient déjà Morris.",
+     "type": "D3",
+     "icone": "reseau",
+     "legende": "croisés au pénitencier d'Atlanta"
+    },
+    {
+     "mot": "Le quatrième s'appelle Allen West.",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Allen West",
+     "statut": "condamné — 2e séjour à Alcatraz"
+    },
+    {
+     "mot": "Vols de voitures, cambriolage, port",
+     "type": "D4",
+     "titre": "Allen West, le casier",
+     "objets": [
+      {
+       "icone": "voiture",
+       "nom": "Vols de voitures",
+       "date": ""
+      },
+      {
+       "icone": "porte",
+       "nom": "Cambriolage",
+       "date": ""
+      },
+      {
+       "icone": "cle",
+       "nom": "Évasions",
+       "date": ""
+      }
+     ]
+    },
+    {
+     "mot": "Les quatre hommes occupent des cellules",
+     "type": "chiffre",
+     "valeur": 4,
+     "unite": "hommes",
+     "legende": "dans des cellules voisines"
+    },
+    {
+     "mot": "Et ils vont préparer leur sortie",
+     "type": "chiffre",
+     "valeur": 6,
+     "prefixe": "≈ ",
+     "unite": "mois",
+     "legende": "selon le FBI ; ≈ 3 selon History"
+    },
+    {
+     "mot": "Dans les deux cas, des",
+     "type": "D3",
+     "icone": "oeil",
+     "legende": "sous le nez des gardiens"
+    },
+    {
+     "mot": "Ce qui suit, nous le",
+     "type": "C3",
+     "phrase": "Ce n'est pas un mode d'emploi."
+    },
+    {
+     "mot": "Au fond de chaque cellule",
+     "type": "D2",
+     "titre": "Le plan, à grands traits",
+     "blocs": [
+      {
+       "t": "Les cellules",
+       "s": "grilles agrandies",
+       "i": "grille"
+      },
+      {
+       "t": "Le couloir",
+       "s": "non gardé",
+       "i": "tunnel"
+      },
+      {
+       "t": "Le haut du bloc",
+       "s": "un atelier",
+       "i": "echelle"
+      },
+      {
+       "t": "La baie",
+       "s": "un radeau",
+       "i": "bateau"
+      }
+     ]
+    },
+    {
+     "mot": "Les détenus agrandissent ces ouvertures.",
+     "type": "photo",
+     "img": "images/traitees/alcatraz-cell-vent.jpg",
+     "legende": "Grille d'aération",
+     "date": "au fond d'une cellule",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Le 12 juin 1962, l'agence",
+     "type": "D5",
+     "source": "Associated Press, 12 juin 1962",
+     "citation": "Une cuillère aiguisée a servi d'outil",
+     "surligne": "cuillère aiguisée",
+     "resume": true
+    },
+    {
+     "mot": "Ils utilisent aussi une perceuse",
+     "type": "mot",
+     "etiquette": "Outil bricolé",
+     "texte": "Perceuse",
+     "note": "moteur d'aspirateur"
+    },
+    {
+     "mot": "ils cachent les trous derrière",
+     "type": "D3",
+     "icone": "tableau",
+     "legende": "faux panneaux en carton peint"
+    },
+    {
+     "mot": "Derrière les cellules court un couloir",
+     "type": "photo",
+     "img": "images/traitees/alcatraz-escape-utility-corridor.jpg",
+     "legende": "Couloir technique",
+     "date": "derrière les cellules",
+     "mouvement": "gauche"
+    },
+    {
+     "mot": "Et ils y installent un atelier",
+     "type": "mot",
+     "etiquette": "En haut du bloc cellulaire",
+     "texte": "Atelier clandestin"
+    },
+    {
+     "mot": "D'abord, les têtes factices. Elles",
+     "type": "photo",
+     "img": "images/traitees/dummy-head-made-by-frank-morris-to-facilitate-his-.jpg",
+     "c2": true,
+     "legende": "Tête factice",
+     "date": "vrais cheveux du salon de coiffure"
+    },
+    {
+     "mot": "Pour les matériaux, les sources divergent",
+     "type": "mot",
+     "etiquette": "Selon les sources",
+     "texte": "Papier mâché ?",
+     "note": "plâtre, papier, savon, ciment"
+    },
+    {
+     "mot": "Ensuite, le bateau. Avec plus",
+     "type": "chiffre",
+     "valeur": 50,
+     "prefixe": "+ de ",
+     "unite": "imperméables",
+     "legende": "volés ou donnés"
+    },
+    {
+     "mot": "ils fabriquent un radeau d'environ",
+     "type": "D4",
+     "titre": "L'atelier du toit",
+     "objets": [
+      {
+       "icone": "bateau",
+       "nom": "Radeau",
+       "date": "≈ 4 m de long"
+      },
+      {
+       "icone": "gilet",
+       "nom": "Gilets de sauvetage",
+       "date": "en imperméables"
+      }
+     ]
+    },
+    {
+     "mot": "Un article du magazine Popular Mechanics",
+     "type": "mot",
+     "etiquette": "Le modèle",
+     "texte": "Popular Mechanics",
+     "note": "un article du magazine"
+    },
+    {
+     "mot": "Un radeau d'imperméables. Pour traverser",
+     "type": "photo",
+     "img": "images/traitees/alcatraz-island-march-1962.jpg",
+     "legende": "Le Rocher",
+     "date": "baie de San Francisco",
+     "mouvement": "arriere"
+    },
+    {
+     "mot": "Officiellement, le Rocher n'avait jamais",
+     "type": "D3",
+     "icone": "porte",
+     "legende": "jamais personne"
+    }
+   ]
+  },
+  {
+   "titre": "La nuit du 11 juin",
+   "note": "21 h 30",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "Dernier contrôle de la soirée.",
+     "type": "heure",
+     "heure": "21 h 30",
+     "date": "Lundi 11 juin 1962",
+     "lieu": "dernier contrôle"
+    },
+    {
+     "mot": "Les contrôles suivants ont lieu",
+     "type": "D3",
+     "icone": "chrono",
+     "legende": "un contrôle par heure"
+    },
+    {
+     "mot": "À chaque passage, les gardiens",
+     "type": "mot",
+     "etiquette": "À chaque passage",
+     "texte": "Rien d'anormal",
+     "note": "des silhouettes endormies"
+    },
+    {
+     "mot": "Pendant ce temps, Morris et",
+     "type": "D2",
+     "titre": "La nuit, à grands traits",
+     "blocs": [
+      {
+       "t": "Le couloir",
+       "s": "technique",
+       "i": "tunnel"
+      },
+      {
+       "t": "Le toit",
+       "s": "traversé",
+       "i": "echelle"
+      },
+      {
+       "t": "La clôture",
+       "s": "franchie",
+       "i": "grille"
+      },
+      {
+       "t": "La rive",
+       "s": "le radeau à l'eau",
+       "i": "bateau"
+      }
+     ]
+    },
+    {
+     "mot": "Ils descendent ensuite un tuyau",
+     "type": "chiffre",
+     "valeur": 15,
+     "prefixe": "≈ ",
+     "unite": "mètres",
+     "legende": "de tuyau jusqu'en bas"
+    },
+    {
+     "mot": "Là, ils mettent le radeau",
+     "type": "D3",
+     "icone": "bateau",
+     "legende": "le radeau à l'eau"
+    },
+    {
+     "mot": "Et Allen West",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 1,
+     "etiquette": "Allen West",
+     "statut": "bloqué dans sa cellule"
+    },
+    {
+     "mot": "Quand il atteint enfin le toit,",
+     "type": "mot",
+     "etiquette": "Sur le toit",
+     "texte": "Seul",
+     "note": "les trois autres sont partis",
+     "rouge": true
+    },
+    {
+     "mot": "Et le lendemain, il deviendra",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "le principal témoin"
+    },
+    {
+     "mot": "Car West parle. Il raconte",
+     "type": "mot",
+     "etiquette": "Allen West",
+     "texte": "Le cerveau ?",
+     "note": "selon lui"
+    },
+    {
+     "mot": "La prison, elle, voyait plutôt",
+     "type": "photo",
+     "img": "images/traitees/frank-morris.jpg",
+     "legende": "Frank Morris",
+     "date": "le chef, selon la prison",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "La question du vrai cerveau",
+     "type": "C3",
+     "phrase": "Le vrai cerveau ? Jamais tranché."
+    },
+    {
+     "mot": "Selon lui, l'idée était simple",
+     "type": "D6",
+     "titre": "Le plan, selon West",
+     "centre": [
+      -122.44,
+      37.85
+     ],
+     "zoom": 400000,
+     "points": [
+      {
+       "lon": -122.423,
+       "lat": 37.8267,
+       "l": "Alcatraz",
+       "rouge": true
+      },
+      {
+       "lon": -122.4326,
+       "lat": 37.8609,
+       "l": "Angel Island"
+      },
+      {
+       "lon": -122.4567,
+       "lat": 37.8735,
+       "l": "Comté de Marin"
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "Là, voler une voiture et",
+     "type": "D4",
+     "titre": "Selon West, ensuite",
+     "objets": [
+      {
+       "icone": "voiture",
+       "nom": "Une voiture",
+       "date": "à voler"
+      },
+      {
+       "icone": "sac",
+       "nom": "Des vêtements",
+       "date": "à voler"
+      }
+     ]
+    },
+    {
+     "mot": "Mais dans les jours qui suivent,",
+     "type": "chiffre",
+     "valeur": 0,
+     "unite": "vol signalé",
+     "legende": "dans le comté de Marin"
+    },
+    {
+     "mot": "Et un rapport du FBI",
+     "type": "D5",
+     "source": "Rapport du FBI",
+     "citation": "aucune preuve que les évadés aient jamais atteint cette île",
+     "surligne": "aucune preuve"
+    },
+    {
+     "mot": "Le plan s'arrête là. Au",
+     "type": "mot",
+     "etiquette": "Nuit du 11 au 12 juin",
+     "texte": "Au bord de l'eau"
+    }
+   ]
+  },
+  {
+   "titre": "La chasse à l'homme",
+   "note": "14 juin",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "La tête qui roule.",
+     "type": "heure",
+     "heure": "7 h 15",
+     "date": "Mardi 12 juin",
+     "lieu": "l'alerte"
+    },
+    {
+     "mot": "Commence alors une vaste chasse",
+     "type": "D6",
+     "titre": "Californie du Nord",
+     "centre": [
+      -121.6,
+      38.6
+     ],
+     "zoom": 5000,
+     "pays": [
+      "United States of America"
+     ],
+     "points": [
+      {
+       "lon": -122.423,
+       "lat": 37.8267,
+       "l": "Alcatraz",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Des bateaux, un hélicoptère, la",
+     "type": "mot",
+     "etiquette": "Chasse à l'homme",
+     "texte": "Bateaux, hélicoptère",
+     "note": "et la police"
+    },
+    {
+     "mot": "Dans les jours qui suivent, la",
+     "type": "D4",
+     "titre": "Ce que la baie rend",
+     "objets": [
+      {
+       "icone": "bateau",
+       "nom": "Pagaies",
+       "date": "une ou deux"
+      },
+      {
+       "icone": "gilet",
+       "nom": "Gilets de sauvetage",
+       "date": "deux"
+      }
+     ]
+    },
+    {
+     "mot": "Et le jeudi 14 juin,",
+     "type": "heure",
+     "heure": "14 juin",
+     "date": "Jeudi 14 juin",
+     "lieu": "un sachet étanche dans la baie"
+    },
+    {
+     "mot": "Dedans : des noms, des",
+     "type": "D4",
+     "titre": "Dans le sachet",
+     "objets": [
+      {
+       "icone": "document",
+       "nom": "Des noms",
+       "date": ""
+      },
+      {
+       "icone": "lettre",
+       "nom": "Des adresses",
+       "date": ""
+      },
+      {
+       "icone": "camera",
+       "nom": "Des photos",
+       "date": "de proches"
+      }
+     ]
+    },
+    {
+     "mot": "Pour le directeur des prisons fédérales,",
+     "type": "mot",
+     "etiquette": "Directeur des prisons fédérales",
+     "texte": "James V. Bennett"
+    },
+    {
+     "mot": "Des évadés n'auraient pas abandonné",
+     "type": "D5",
+     "source": "James V. Bennett, directeur des prisons fédérales",
+     "citation": "Des évadés n'auraient pas abandonné les adresses de leurs contacts, « sauf s'ils se noyaient ».",
+     "surligne": "sauf s'ils se noyaient",
+     "resume": true
+    },
+    {
+     "mot": "Le même jour, son adjoint,",
+     "type": "D5",
+     "source": "Fred Wilkinson, adjoint",
+     "citation": "Ce sont des êtres humains. Il leur faut à manger, des vêtements, un abri.",
+     "surligne": "à manger, des vêtements, un abri"
+    },
+    {
+     "mot": "Le 18 juin, une carte",
+     "type": "D3",
+     "icone": "lettre",
+     "legende": "une carte postale, le 18 juin"
+    },
+    {
+     "mot": "Le FBI l'examine, et conclut",
+     "type": "mot",
+     "etiquette": "Analyse du FBI",
+     "texte": "Canular",
+     "note": "signature de Clarence imitée",
+     "rouge": true
+    },
+    {
+     "mot": "Puis, le 17 juillet 1962,",
+     "type": "heure",
+     "heure": "17 juillet",
+     "date": "17 juillet 1962",
+     "lieu": "un cargo norvégien"
+    },
+    {
+     "mot": "au large du Golden Gate.",
+     "type": "D6",
+     "titre": "Au large du Golden Gate",
+     "centre": [
+      -122.45,
+      37.823
+     ],
+     "zoom": 350000,
+     "points": [
+      {
+       "lon": -122.423,
+       "lat": 37.8267,
+       "l": "Alcatraz"
+      },
+      {
+       "lon": -122.4783,
+       "lat": 37.8199,
+       "l": "Golden Gate",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Le corps n'est pas récupéré.",
+     "type": "mot",
+     "etiquette": "17 juillet 1962",
+     "texte": "Jamais identifié"
+    },
+    {
+     "mot": "L'enquête tourne en rond. Et",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "l'enquête tourne en rond"
+    },
+    {
+     "mot": "Le 16 décembre 1962, un",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 1,
+     "etiquette": "John Paul Scott",
+     "statut": "détenu, 16 décembre 1962"
+    },
+    {
+     "mot": "Lui atteint la côte, au",
+     "type": "mot",
+     "etiquette": "Au pied du Golden Gate",
+     "texte": "Hypothermie",
+     "note": "repris aussitôt"
+    },
+    {
+     "mot": "C'est le seul détenu connu",
+     "type": "chiffre",
+     "valeur": 1,
+     "unite": "seul détenu",
+     "legende": "connu pour avoir rejoint la terre à la nage"
+    },
+    {
+     "mot": "En juillet 1962, l'Associated Press annonce",
+     "type": "mot",
+     "etiquette": "AP, juillet 1962",
+     "texte": "Fermer Alcatraz",
+     "note": "Robert Kennedy, ministre de la Justice"
+    },
+    {
+     "mot": "Le directeur des prisons fédérales avance",
+     "type": "chiffre",
+     "valeur": 13,
+     "unite": "$ par jour",
+     "legende": "par détenu, selon le directeur"
+    },
+    {
+     "mot": "Selon le Bureau des prisons,",
+     "type": "D3",
+     "icone": "calendrier",
+     "legende": "décidé avant ou accéléré ?"
+    },
+    {
+     "mot": "Le 21 mars 1963, le",
+     "type": "heure",
+     "heure": "1963",
+     "date": "21 mars 1963",
+     "lieu": "le pénitencier ferme"
+    },
+    {
+     "mot": "Le Rocher n'aura pas survécu",
+     "type": "C3",
+     "phrase": "Le Rocher n'aura pas survécu un an à la cuillère."
+    }
+   ]
+  },
+  {
+   "titre": "Pas de procès",
+   "note": "31.12.1979",
+   "humeur": "grave",
+   "plans": [
+    {
+     "mot": "Et pour cause : pour juger",
+     "type": "D3",
+     "icone": "balance",
+     "legende": "pas de procès"
+    },
+    {
+     "mot": "Morris et les frères Anglin",
+     "type": "photo",
+     "img": "images/traitees/wantedjohnanglin.jpg",
+     "legende": "Avis de recherche",
+     "date": "John Anglin",
+     "mouvement": "droite"
+    },
+    {
+     "mot": "Jamais arrêtés. Jamais jugés pour",
+     "type": "mot",
+     "etiquette": "Pour l'évasion",
+     "texte": "Jamais jugés"
+    },
+    {
+     "mot": "Le 31 décembre 1979, le",
+     "type": "heure",
+     "heure": "1979",
+     "date": "31 décembre 1979",
+     "lieu": "le FBI clôt son enquête"
+    },
+    {
+     "mot": "Sa conclusion : les trois hommes",
+     "type": "D5",
+     "source": "FBI, 31 décembre 1979",
+     "citation": "Les trois hommes se sont probablement noyés dans la baie.",
+     "surligne": "probablement",
+     "resume": true
+    },
+    {
+     "mot": "Aucun corps n'a jamais été identifié.",
+     "type": "chiffre",
+     "valeur": 0,
+     "unite": "corps identifié",
+     "legende": "aucun, jamais"
+    },
+    {
+     "mot": "Le dossier est transmis au",
+     "type": "D3",
+     "icone": "document",
+     "legende": "transmis aux U.S. Marshals"
+    },
+    {
+     "mot": "L'AP, en 2012, situera",
+     "type": "mot",
+     "etiquette": "Selon l'AP, en 2012",
+     "texte": "1978 ?",
+     "note": "le passage de relais"
+    },
+    {
+     "mot": "Peu importe l'année : le",
+     "type": "D3",
+     "icone": "cle",
+     "legende": "personne n'a fermé la porte"
+    },
+    {
+     "mot": "Les Marshals, eux, n'ont jamais",
+     "type": "mot",
+     "etiquette": "U.S. Marshals",
+     "texte": "Dossier ouvert",
+     "rouge": true
+    },
+    {
+     "mot": "Les mandats d'arrêt restent actifs.",
+     "type": "D3",
+     "icone": "document",
+     "legende": "mandats et avis de recherche actifs"
+    },
+    {
+     "mot": "Ils diffusent des portraits vieillis",
+     "type": "frise",
+     "titre": "Portraits vieillis",
+     "evts": [
+      {
+       "t": "2012",
+       "l": "premiers portraits"
+      },
+      {
+       "t": "≈ 2014",
+       "l": "nouvelle série"
+      },
+      {
+       "t": "2022",
+       "l": "60 ans de l'évasion"
+      }
+     ]
+    },
+    {
+     "mot": "L'enquêteur chargé du dossier à",
+     "type": "mot",
+     "etiquette": "Enquêteur depuis 2003",
+     "texte": "Michael Dyke",
+     "note": "encore en vie ?"
+    },
+    {
+     "mot": "Leur règle : chercher chaque homme",
+     "type": "chiffre",
+     "valeur": 100,
+     "unite": "ans",
+     "legende": "ou 99, selon les déclarations"
+    },
+    {
+     "mot": "S'ils vivaient encore, les trois",
+     "type": "mot",
+     "etiquette": "S'ils vivaient encore",
+     "texte": "95 à 100 ans"
+    },
+    {
+     "mot": "Et de temps en temps,",
+     "type": "D3",
+     "icone": "oeil",
+     "legende": "le dossier se réveille"
+    },
+    {
+     "mot": "En 2013, un commissariat de",
+     "type": "frise",
+     "titre": "La lettre",
+     "evts": [
+      {
+       "t": "2013",
+       "l": "reçue à San Francisco"
+      },
+      {
+       "t": "2018",
+       "l": "révélée par CBS"
+      }
+     ]
+    },
+    {
+     "mot": "Je m'appelle John Anglin. Je",
+     "type": "D5",
+     "source": "Lettre signée « John Anglin », 2013",
+     "citation": "Je m'appelle John Anglin. Je me suis évadé d'Alcatraz en juin 1962 avec mon frère Clarence et Frank Morris.",
+     "surligne": "Je m'appelle John Anglin",
+     "reference": "authenticité non établie"
+    },
+    {
+     "mot": "J'ai quatre-vingt-trois ans et",
+     "type": "chiffre",
+     "valeur": 83,
+     "unite": "ans",
+     "legende": "selon la lettre"
+    },
+    {
+     "mot": "Oui, on s'en est tous",
+     "type": "D5",
+     "source": "Lettre signée « John Anglin », 2013",
+     "citation": "Oui, on s'en est tous sortis cette nuit-là, mais de justesse !",
+     "surligne": "tous sortis",
+     "reference": "authenticité non établie"
+    },
+    {
+     "mot": "Selon la lettre, Morris serait",
+     "type": "mot",
+     "etiquette": "Selon la lettre",
+     "texte": "Morris : 2008",
+     "note": "Clarence, trois ans plus tard"
+    },
+    {
+     "mot": "Le laboratoire du FBI examine",
+     "type": "D4",
+     "titre": "Laboratoire du FBI",
+     "objets": [
+      {
+       "icone": "loupe",
+       "nom": "Empreintes",
+       "date": ""
+      },
+      {
+       "icone": "reseau",
+       "nom": "ADN",
+       "date": ""
+      },
+      {
+       "icone": "document",
+       "nom": "Écriture",
+       "date": ""
+      }
+     ]
+    },
+    {
+     "mot": "Résultats : non concluants. Les",
+     "type": "mot",
+     "etiquette": "Résultats",
+     "texte": "Non concluants",
+     "note": "piste sans fondement",
+     "rouge": true
+    },
+    {
+     "mot": "En 2015, dans un documentaire,",
+     "type": "heure",
+     "heure": "2015",
+     "date": "un documentaire",
+     "lieu": "une photo présentée par la famille"
+    },
+    {
+     "mot": "Elle montrerait les deux frères",
+     "type": "mot",
+     "etiquette": "Photo, 1975 ?",
+     "texte": "Brésil",
+     "note": "selon la famille"
+    },
+    {
+     "mot": "Les Marshals disent qu'elle ne",
+     "type": "D3",
+     "icone": "camera",
+     "legende": "photo invérifiable"
+    },
+    {
+     "mot": "Une lettre non concluante. Une",
+     "type": "C3",
+     "phrase": "Des allégations. Pas des preuves."
+    },
+    {
+     "mot": "En 2014, une étude de",
+     "type": "D6",
+     "titre": "Université de technologie de Delft",
+     "centre": [
+      5.3,
+      52.2
+     ],
+     "zoom": 6000,
+     "pays": [
+      "Netherlands"
+     ],
+     "points": [
+      {
+       "lon": 4.3571,
+       "lat": 52.0116,
+       "l": "Delft, 2014",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Sa conclusion : les évadés auraient",
+     "type": "heure",
+     "heure": "23 h – minuit",
+     "date": "départ possible",
+     "lieu": "selon l'étude de Delft"
+    },
+    {
+     "mot": "Personne ne sait à quelle heure",
+     "type": "D3",
+     "icone": "chrono",
+     "legende": "heure de départ inconnue"
+    },
+    {
+     "mot": "Entre-temps, Hollywood a tranché à",
+     "type": "mot",
+     "etiquette": "Cinéma, 1979",
+     "texte": "L'Évadé d'Alcatraz",
+     "note": "Clint Eastwood joue Morris"
+    }
+   ]
+  },
+  {
+   "titre": "Le Rocher, aujourd'hui",
+   "note": "152 M$",
+   "humeur": "ironie",
+   "plans": [
+    {
+     "mot": "Depuis 1973, l'île est gérée",
+     "type": "frise",
+     "titre": "Alcatraz",
+     "evts": [
+      {
+       "t": "1963",
+       "l": "fermeture"
+      },
+      {
+       "t": "1973",
+       "l": "parcs nationaux"
+      },
+      {
+       "t": "2025",
+       "l": "projet de réouverture"
+      }
+     ]
+    },
+    {
+     "mot": "Elle reçoit plus d'un million",
+     "type": "chiffre",
+     "valeur": 1000000,
+     "prefixe": "+ de ",
+     "unite": "visiteurs par an",
+     "legende": "service des parcs nationaux"
+    },
+    {
+     "mot": "Du moins, pour l'instant.",
+     "type": "D3",
+     "icone": "calendrier",
+     "legende": "pour l'instant"
+    },
+    {
+     "mot": "En mai 2025, le président",
+     "type": "mot",
+     "etiquette": "Mai 2025",
+     "texte": "Rouvrir Alcatraz",
+     "note": "et l'agrandir",
+     "rouge": true
+    },
+    {
+     "mot": "Le 17 juillet 2025, la",
+     "type": "heure",
+     "heure": "2025",
+     "date": "17 juillet 2025",
+     "lieu": "visite de l'île"
+    },
+    {
+     "mot": "Le Bureau des prisons a précisé",
+     "type": "D5",
+     "source": "Bureau des prisons, 2025",
+     "citation": "Aucune décision finale n'avait été prise.",
+     "surligne": "Aucune décision finale",
+     "resume": true
+    },
+    {
+     "mot": "En avril 2026, le projet",
+     "type": "chiffre",
+     "valeur": 152,
+     "unite": "millions de $",
+     "legende": "demandés pour la première année"
+    },
+    {
+     "mot": "Une reconstruction complète coûterait environ",
+     "type": "chiffre",
+     "valeur": 2,
+     "prefixe": "≈ ",
+     "unite": "milliards de $",
+     "legende": "reconstruction complète"
+    },
+    {
+     "mot": "Le Congrès doit approuver. Au",
+     "type": "mot",
+     "etiquette": "Congrès",
+     "texte": "Ni vote, ni travaux",
+     "note": "au moment où nous vérifions"
+    },
+    {
+     "mot": "En 1962, la prison était",
+     "type": "frise",
+     "titre": "Le prix du Rocher",
+     "evts": [
+      {
+       "t": "1962",
+       "l": "trop chère : fermée"
+      },
+      {
+       "t": "+ 60 ans",
+       "l": "des milliards pour rouvrir"
+      }
+     ]
+    },
+    {
+     "mot": "Et les trois hommes Il reste",
+     "type": "D4",
+     "titre": "Trois matricules",
+     "objets": [
+      {
+       "icone": "document",
+       "nom": "1441",
+       "date": "Frank Lee Morris"
+      },
+      {
+       "icone": "document",
+       "nom": "1476",
+       "date": "John Anglin"
+      },
+      {
+       "icone": "document",
+       "nom": "1485",
+       "date": "Clarence Anglin"
+      }
+     ]
+    },
+    {
+     "mot": "Trois avis de recherche. Trois",
+     "type": "photo",
+     "img": "images/traitees/wantedjohnanglin.jpg",
+     "legende": "Avis de recherche",
+     "date": "John Anglin, matricule 1476",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Sans jamais savoir s'ils ont",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 3,
+     "etiquette": "Trois évadés",
+     "statut": "jamais retrouvés"
+    },
+    {
+     "mot": "On ne sait pas ce",
+     "type": "D3",
+     "icone": "oeil",
+     "legende": "ce qu'ils sont devenus ?"
+    },
+    {
+     "mot": "Le FBI pense qu'ils se",
+     "type": "mot",
+     "etiquette": "FBI",
+     "texte": "Noyés ?",
+     "note": "dossiers toujours ouverts"
+    },
+    {
+     "mot": "Et la baie n'a jamais",
+     "type": "D6",
+     "titre": "La baie",
+     "centre": [
+      -122.44,
+      37.835
+     ],
+     "zoom": 300000,
+     "points": [
+      {
+       "lon": -122.423,
+       "lat": 37.8267,
+       "l": "Alcatraz",
+       "rouge": true
+      },
+      {
+       "lon": -122.4326,
+       "lat": 37.8609,
+       "l": "Angel Island"
+      },
+      {
+       "lon": -122.4194,
+       "lat": 37.807,
+       "l": "San Francisco"
+      },
+      {
+       "lon": -122.4783,
+       "lat": 37.8199,
+       "l": "Golden Gate"
+      }
+     ],
+     "c4": {
+      "x": 55,
+      "y": 55
+     }
+    },
+    {
+     "mot": "S'ils sont morts dans l'eau",
+     "type": "D3",
+     "icone": "bateau",
+     "legende": "entre le Rocher et la côte"
+    },
+    {
+     "mot": "S'ils ont survécu, ils ont",
+     "type": "photo",
+     "img": "images/traitees/frank-morris.jpg",
+     "legende": "Frank Lee Morris",
+     "date": "matricule 1441",
+     "mouvement": "arriere"
+    },
+    {
+     "mot": "Dans les deux cas, la",
+     "type": "C3",
+     "phrase": "La liberté leur a coûté tout le reste."
+    }
+   ]
+  }
+ ],
+ "short": {
+  "humeur": "tension",
+  "plans": [
+   {
+    "mot": "Un gardien passe la main",
+    "type": "D3",
+    "icone": "grille",
+    "legende": "le compte du matin"
+   },
+   {
+    "mot": "et la tête du détenu",
+    "type": "photo",
+    "img": "images/traitees/dummy-head-made-by-frank-morris-to-facilitate-his-.jpg",
+    "legende": "Tête factice",
+    "date": "Alcatraz, 1962",
+    "mouvement": "avant"
+   },
+   {
+    "mot": "Alcatraz, 12 juin 1962, sept",
+    "type": "heure",
+    "heure": "7 h 15",
+    "date": "12 juin 1962",
+    "lieu": "Alcatraz"
+   },
+   {
+    "mot": "Dans trois lits, trois têtes",
+    "type": "chiffre",
+    "valeur": 3,
+    "unite": "têtes factices",
+    "legende": "peintes, vrais cheveux"
+   },
+   {
+    "mot": "Frank Morris, John et Clarence",
+    "type": "photo",
+    "img": "images/traitees/frank-morris.jpg",
+    "mise": "tirage",
+    "legende": "Frank Morris",
+    "date": "disparu"
+   },
+   {
+    "mot": "Pendant des mois, ils ont",
+    "type": "photo",
+    "img": "images/traitees/alcatraz-cell-vent.jpg",
+    "legende": "Grille d'aération",
+    "date": "agrandie",
+    "mouvement": "avant"
+   },
+   {
+    "mot": "Avec des cuillères aiguisées, volées",
+    "type": "mot",
+    "etiquette": "L'outil",
+    "texte": "Cuillères aiguisées",
+    "note": "volées au réfectoire"
+   },
+   {
+    "mot": "Et avec plus de cinquante",
+    "type": "D4",
+    "titre": "Fabriqué en cachette",
+    "objets": [
+     {
+      "icone": "bateau",
+      "nom": "Radeau",
+      "date": "+ de 50 imperméables"
+     },
+     {
+      "icone": "personne",
+      "nom": "Têtes factices",
+      "date": "peintes"
+     }
+    ]
+   },
+   {
+    "mot": "Le quatrième homme du plan,",
+    "type": "C1",
+    "pose": "debout",
+    "nombre": 1,
+    "etiquette": "Le quatrième homme",
+    "statut": "resté dans sa cellule"
+   },
+   {
+    "mot": "Devant eux : au moins",
+    "type": "D6",
+    "titre": "Au moins 2 km",
+    "centre": [
+     -122.421,
+     37.817
+    ],
+    "zoom": 400000,
+    "points": [
+     {
+      "lon": -122.423,
+      "lat": 37.8267,
+      "l": "Alcatraz",
+      "rouge": true
+     },
+     {
+      "lon": -122.4194,
+      "lat": 37.807,
+      "l": "San Francisco"
+     }
+    ],
+    "trajet": true
+   },
+   {
+    "mot": "d'une eau à dix ou",
+    "type": "chiffre",
+    "valeur": 13,
+    "de": 10,
+    "prefixe": "10 à ",
+    "unite": "°C",
+    "legende": "l'eau de la baie"
+   },
+   {
+    "mot": "Le FBI pense qu'ils se",
+    "type": "mot",
+    "etiquette": "FBI",
+    "texte": "Noyés ?",
+    "note": "aucun corps identifié"
+   },
+   {
+    "mot": "Et leurs mandats d'arrêt sont",
+    "type": "photo",
+    "img": "images/traitees/wantedjohnanglin.jpg",
+    "legende": "Avis de recherche",
+    "date": "mandat toujours actif",
+    "mouvement": "avant"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1660 @@
+{
+ "episode": 8,
+ "titre": "Le braquage de la Banque du Bangladesh",
+ "rubrique": "Cybercrime",
+ "_aide": "Chaque plan commence sur le mot « mot » (copié du script). Médias relatifs à medias/. Types : voir motion-studio/gabarits.js. Les chiffres affichés viennent tous du script (donc de faits.md).",
+ "chapitres": [
+  {
+   "titre": "Un milliard en une nuit",
+   "note": "04.02.2016",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "à Dacca, la capitale du",
+     "type": "photo",
+     "img": "images/traitees/bangladesh-bank-in-2022-01.jpg",
+     "legende": "Banque du Bangladesh",
+     "date": "Dacca — photo de 2022",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "des ordres de virement partent vers",
+     "type": "D6",
+     "titre": "Jeudi 4 février 2016, le soir",
+     "centre": [
+      8,
+      32
+     ],
+     "zoom": 300,
+     "pays": [],
+     "points": [
+      {
+       "lon": 90.41,
+       "lat": 23.81,
+       "l": "Dacca"
+      },
+      {
+       "lon": -74.01,
+       "lat": 40.71,
+       "l": "New York",
+       "rouge": true
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "Trente-cinq ordres. Pour un total",
+     "type": "chiffre",
+     "valeur": 951,
+     "prefixe": "≈ ",
+     "unite": "millions de dollars",
+     "legende": "en trente-cinq ordres de virement"
+    },
+    {
+     "mot": "Près d'un milliard. Personne, à",
+     "type": "mot",
+     "etiquette": "Qui les a demandés ?",
+     "texte": "Personne",
+     "note": "à la banque"
+    },
+    {
+     "mot": "Quelques semaines plus tard, la presse",
+     "type": "mot",
+     "etiquette": "Quelques semaines plus tard",
+     "texte": "La légende",
+     "note": "la presse du monde entier"
+    },
+    {
+     "mot": "Un mot mal écrit dans",
+     "type": "D3",
+     "icone": "document",
+     "legende": "un mot mal écrit"
+    },
+    {
+     "mot": "Et un milliard sauvé par",
+     "type": "chiffre",
+     "valeur": 1,
+     "unite": "milliard sauvé ?",
+     "legende": "par une erreur d'orthographe, selon la légende"
+    },
+    {
+     "mot": "Elle n'est vraie qu'en partie",
+     "type": "mot",
+     "etiquette": "La belle histoire",
+     "texte": "Vraie en partie"
+    },
+    {
+     "mot": "Mais elle n'a arrêté qu'un",
+     "type": "chiffre",
+     "valeur": 20,
+     "unite": "millions de dollars",
+     "legende": "le seul virement arrêté par la faute de frappe"
+    },
+    {
+     "mot": "Ce qui a vraiment bloqué",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "l'essentiel de la somme"
+    },
+    {
+     "mot": "Un mot qui venait de",
+     "type": "D3",
+     "icone": "repere",
+     "legende": "l'adresse choisie par les voleurs"
+    },
+    {
+     "mot": "Ce mot, c'est « Jupiter »",
+     "type": "C3",
+     "phrase": "Ce mot, c'est « Jupiter »."
+    },
+    {
+     "mot": "Aujourd'hui, on ouvre le dossier",
+     "type": "mot",
+     "etiquette": "Minutes 13 — dossier n° 08",
+     "texte": "La Banque du Bangladesh",
+     "rouge": true
+    },
+    {
+     "mot": "Un casse sans armes, sans",
+     "type": "D3",
+     "icone": "tunnel",
+     "legende": "sans armes, sans tunnel, sans masques"
+    }
+   ]
+  },
+  {
+   "titre": "Le compte de New York",
+   "note": "Motijheel",
+   "humeur": "calme",
+   "plans": [
+    {
+     "mot": "Son siège se trouve à Dacca",
+     "type": "photo",
+     "img": "images/traitees/bangladesh-bank-in-2022-01.jpg",
+     "mise": "tirage",
+     "legende": "Siège de la Banque du Bangladesh",
+     "date": "Motijheel, Dacca"
+    },
+    {
+     "mot": "elle possède un compte en dollars",
+     "type": "photo",
+     "img": "images/traitees/2015-federal-reserve-bank-of-new-york-from-west.jpg",
+     "legende": "Banque fédérale de réserve de New York",
+     "date": "la « Fed de New York » — photo de 2015",
+     "mouvement": "gauche"
+    },
+    {
+     "mot": "Pour déplacer cet argent, la banque",
+     "type": "D2",
+     "titre": "Un ordre de virement",
+     "blocs": [
+      {
+       "t": "Dacca",
+       "s": "Banque du Bangladesh",
+       "i": "colonnes"
+      },
+      {
+       "t": "Message",
+       "s": "réseau interbancaire sécurisé",
+       "i": "lettre"
+      },
+      {
+       "t": "New York",
+       "s": "la Fed exécute",
+       "i": "colonnes"
+      },
+      {
+       "t": "Bénéficiaire",
+       "s": "tel autre compte",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "Chaque message est un ordre",
+     "type": "mot",
+     "etiquette": "Chaque message",
+     "texte": "Un ordre",
+     "note": "payer telle somme"
+    },
+    {
+     "mot": "C'est un système que les banques",
+     "type": "D3",
+     "icone": "globe",
+     "legende": "utilisé chaque jour dans le monde entier"
+    },
+    {
+     "mot": "si un ordre a l'air",
+     "type": "C3",
+     "phrase": "Si un ordre a l'air authentique, il est exécuté."
+    },
+    {
+     "mot": "Il y a aussi une question",
+     "type": "D3",
+     "icone": "calendrier",
+     "legende": "une question de calendrier"
+    },
+    {
+     "mot": "Au Bangladesh, le week-end tombe",
+     "type": "D2",
+     "titre": "Deux week-ends",
+     "blocs": [
+      {
+       "t": "Dacca",
+       "s": "vendredi et samedi",
+       "i": "calendrier"
+      },
+      {
+       "t": "New York",
+       "s": "samedi et dimanche",
+       "i": "calendrier"
+      }
+     ]
+    },
+    {
+     "mot": "Quand Dacca part en week-end",
+     "type": "heure",
+     "heure": "Jeudi soir",
+     "date": "Dacca part en week-end",
+     "lieu": "New York travaille encore le vendredi"
+    },
+    {
+     "mot": "Et aux Philippines, où une partie",
+     "type": "D6",
+     "titre": "Trois calendriers",
+     "centre": [
+      23,
+      28
+     ],
+     "zoom": 430,
+     "pays": [],
+     "points": [
+      {
+       "lon": -74.01,
+       "lat": 40.71,
+       "l": "New York"
+      },
+      {
+       "lon": 90.41,
+       "lat": 23.81,
+       "l": "Dacca",
+       "g": true
+      },
+      {
+       "lon": 120.98,
+       "lat": 14.6,
+       "l": "Manille",
+       "rouge": true,
+       "g": true
+      }
+     ]
+    },
+    {
+     "mot": "le lundi 8 février 2016 est",
+     "type": "heure",
+     "heure": "08.02.2016",
+     "date": "Lundi — Philippines",
+     "lieu": "Nouvel An chinois, jour chômé"
+    },
+    {
+     "mot": "Vendredi, samedi, dimanche, lundi.",
+     "type": "frise",
+     "titre": "Quatre jours",
+     "evts": [
+      {
+       "t": "Vendredi",
+       "l": "Dacca en week-end"
+      },
+      {
+       "t": "Samedi",
+       "l": "Dacca et New York"
+      },
+      {
+       "t": "Dimanche",
+       "l": "New York en week-end"
+      },
+      {
+       "t": "Lundi",
+       "l": "Nouvel An chinois"
+      }
+     ]
+    },
+    {
+     "mot": "ce calendrier n'a rien d'un hasard",
+     "type": "mot",
+     "etiquette": "Selon la BBC et Reuters",
+     "texte": "Pas un hasard",
+     "note": "retarder les banques"
+    },
+    {
+     "mot": "Quatre jours pendant lesquels",
+     "type": "chiffre",
+     "valeur": 4,
+     "unite": "jours",
+     "legende": "quelqu'un sera toujours absent"
+    }
+   ]
+  },
+  {
+   "titre": "Un an de préparation",
+   "note": "29.01.2015",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "C'est sa version des faits",
+     "type": "mot",
+     "etiquette": "Ce qui suit",
+     "texte": "L'accusation américaine",
+     "note": "jamais jugée"
+    },
+    {
+     "mot": "Et nous ne dirons rien",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "ce n'est pas un tutoriel"
+    },
+    {
+     "mot": "Le 29 janvier 2015, des",
+     "type": "heure",
+     "heure": "29.01.2015",
+     "date": "Plus d'un an avant le casse",
+     "lieu": "Banque du Bangladesh, Dacca"
+    },
+    {
+     "mot": "Un prétendu candidat propose de",
+     "type": "D3",
+     "icone": "lettre",
+     "legende": "des e-mails de candidature"
+    },
+    {
+     "mot": "Selon la plainte, dix messages",
+     "type": "D2",
+     "titre": "Selon la plainte",
+     "blocs": [
+      {
+       "t": "10 messages",
+       "s": "e-mails de candidature",
+       "i": "lettre"
+      },
+      {
+       "t": "16 adresses",
+       "s": "de la banque",
+       "i": "personne"
+      }
+     ]
+    },
+    {
+     "mot": "Le candidat n'existe pas.",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Le candidat",
+     "statut": "n'existe pas"
+    },
+    {
+     "mot": "au moins trois ordinateurs de la",
+     "type": "D3",
+     "icone": "ordinateur",
+     "legende": "au moins trois ordinateurs de la banque"
+    },
+    {
+     "mot": "Et ils y restent. Des",
+     "type": "mot",
+     "etiquette": "Selon la plainte du FBI",
+     "texte": "Des mois",
+     "note": "sans être repérés"
+    },
+    {
+     "mot": "Selon l'accusation, on retrouve leurs",
+     "type": "frise",
+     "titre": "Selon l'accusation",
+     "evts": [
+      {
+       "t": "janv. 2015",
+       "l": "les e-mails"
+      },
+      {
+       "t": "mars 2015",
+       "l": "premières traces"
+      },
+      {
+       "t": "janv. 2016",
+       "l": "près des virements"
+      },
+      {
+       "t": "4 févr. 2016",
+       "l": "le casse"
+      }
+     ]
+    },
+    {
+     "mot": "Pendant ce temps, à des milliers",
+     "type": "D6",
+     "titre": "Pendant ce temps",
+     "centre": [
+      106,
+      19
+     ],
+     "zoom": 1250,
+     "pays": [
+      "Philippines"
+     ],
+     "points": [
+      {
+       "lon": 90.41,
+       "lat": 23.81,
+       "l": "Dacca"
+      },
+      {
+       "lon": 120.98,
+       "lat": 14.6,
+       "l": "Manille",
+       "rouge": true,
+       "g": true
+      }
+     ]
+    },
+    {
+     "mot": "En mai 2015, des comptes",
+     "type": "D4",
+     "titre": "RCBC, mai 2015",
+     "objets": [
+      {
+       "icone": "colonnes",
+       "nom": "Agence RCBC",
+       "date": "banque philippine"
+      },
+      {
+       "icone": "billets",
+       "nom": "Comptes en dollars",
+       "date": "ouverts en mai 2015"
+      },
+      {
+       "icone": "personne",
+       "nom": "Titulaires",
+       "date": "qui n'existent pas"
+      }
+     ]
+    },
+    {
+     "mot": "L'agence se trouve dans le quartier",
+     "type": "D6",
+     "titre": "Agglomération de Manille",
+     "centre": [
+      121.0,
+      14.6
+     ],
+     "zoom": 9000,
+     "pays": [],
+     "points": [
+      {
+       "lon": 121.03,
+       "lat": 14.555,
+       "l": "Makati",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Sur une rue qui s'appelle",
+     "type": "mot",
+     "etiquette": "Adresse de l'agence",
+     "texte": "Jupiter Street",
+     "rouge": true
+    },
+    {
+     "mot": "Retenez ce nom de rue.",
+     "type": "C3",
+     "phrase": "Retenez ce nom de rue."
+    },
+    {
+     "mot": "Dans une salle sécurisée de",
+     "type": "D3",
+     "icone": "document",
+     "legende": "une copie papier de chaque message"
+    },
+    {
+     "mot": "C'est un contrôle simple, et",
+     "type": "D2",
+     "titre": "Le contrôle papier",
+     "blocs": [
+      {
+       "t": "Ordre",
+       "s": "envoyé ou reçu",
+       "i": "lettre"
+      },
+      {
+       "t": "Copie papier",
+       "s": "imprimée automatiquement",
+       "i": "document"
+      },
+      {
+       "t": "Ordre inconnu",
+       "s": "il apparaît sur papier",
+       "i": "oeil"
+      }
+     ]
+    },
+    {
+     "mot": "Les pirates mettent cette imprimante hors",
+     "type": "mot",
+     "etiquette": "L'imprimante",
+     "texte": "Hors service",
+     "note": "pour cacher les ordres",
+     "rouge": true
+    },
+    {
+     "mot": "Le décor est prêt. Il",
+     "type": "D3",
+     "icone": "chrono",
+     "legende": "il ne manque plus que le bon week-end"
+    }
+   ]
+  },
+  {
+   "titre": "La nuit du casse",
+   "note": "Jupiter Street",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "heure de Dacca. Le week-end",
+     "type": "heure",
+     "heure": "Jeudi soir",
+     "date": "4 février 2016",
+     "lieu": "Dacca : le week-end commence"
+    },
+    {
+     "mot": "Les faux ordres partent vers",
+     "type": "photo",
+     "img": "images/traitees/2015-federal-reserve-bank-of-new-york-from-west.jpg",
+     "legende": "Fed de New York",
+     "date": "photo de 2015",
+     "mouvement": "arriere"
+    },
+    {
+     "mot": "Trente-cinq ordres. Environ neuf cent",
+     "type": "chiffre",
+     "valeur": 35,
+     "unite": "faux ordres",
+     "legende": "environ 951 millions de dollars"
+    },
+    {
+     "mot": "Une grande partie vise les comptes",
+     "type": "D6",
+     "titre": "4 février 2016",
+     "centre": [
+      23,
+      26
+     ],
+     "zoom": 430,
+     "pays": [],
+     "points": [
+      {
+       "lon": 90.41,
+       "lat": 23.81,
+       "l": "Dacca",
+       "g": true
+      },
+      {
+       "lon": -74.01,
+       "lat": 40.71,
+       "l": "New York"
+      },
+      {
+       "lon": 120.98,
+       "lat": 14.6,
+       "l": "Manille",
+       "rouge": true,
+       "g": true
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "Et c'est là que le mot",
+     "type": "D3",
+     "icone": "repere",
+     "legende": "Jupiter Street, Manille"
+    },
+    {
+     "mot": "Car pour les systèmes de",
+     "type": "D4",
+     "titre": "« Jupiter »",
+     "objets": [
+      {
+       "icone": "globe",
+       "nom": "Une planète",
+       "date": "Jupiter"
+      },
+      {
+       "icone": "repere",
+       "nom": "Une rue de Manille",
+       "date": "Jupiter Street"
+      }
+     ]
+    },
+    {
+     "mot": "C'est aussi le nom d'un",
+     "type": "mot",
+     "etiquette": "Sanctions américaines contre l'Iran",
+     "texte": "Un pétrolier",
+     "note": "et une compagnie maritime"
+    },
+    {
+     "mot": "Un navire qui n'a strictement",
+     "type": "D3",
+     "icone": "bateau",
+     "legende": "rien à voir avec cette affaire"
+    },
+    {
+     "mot": "Mais le mot déclenche les",
+     "type": "photo",
+     "img": "images/traitees/2015-federal-reserve-bank-of-new-york-from-west.jpg",
+     "mise": "tirage",
+     "legende": "Fed de New York",
+     "date": "les alertes se déclenchent",
+     "c4": {
+      "x": 50,
+      "y": 45
+     }
+    },
+    {
+     "mot": "Selon Reuters et la BBC, la",
+     "type": "D2",
+     "titre": "Selon Reuters et la BBC",
+     "blocs": [
+      {
+       "t": "30 ordres",
+       "s": "retenus par la Fed",
+       "i": "cadenas"
+      },
+      {
+       "t": "≈ 850 M$",
+       "s": "contrôle des sanctions",
+       "i": "loupe"
+      }
+     ]
+    },
+    {
+     "mot": "Et c'est en les examinant",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "peut-être frauduleux"
+    },
+    {
+     "mot": "Résumons. Les voleurs ont choisi",
+     "type": "D2",
+     "titre": "Résumons",
+     "blocs": [
+      {
+       "t": "Une agence",
+       "s": "choisie par les voleurs",
+       "i": "colonnes"
+      },
+      {
+       "t": "Jupiter Street",
+       "s": "son adresse",
+       "i": "repere"
+      }
+     ]
+    },
+    {
+     "mot": "Et ce nom de rue, sans",
+     "type": "C3",
+     "phrase": "Un nom de rue. 850 millions bloqués."
+    },
+    {
+     "mot": "Cinq ordres passent quand même.",
+     "type": "chiffre",
+     "valeur": 101,
+     "unite": "millions de dollars",
+     "legende": "cinq ordres passent quand même"
+    },
+    {
+     "mot": "Quatre-vingt-un millions partent vers quatre",
+     "type": "D6",
+     "titre": "101 millions payés",
+     "centre": [
+      25,
+      25
+     ],
+     "zoom": 430,
+     "pays": [],
+     "points": [
+      {
+       "lon": 79.86,
+       "lat": 6.93,
+       "l": "Sri Lanka : 20 M$",
+       "g": true
+      },
+      {
+       "lon": -74.01,
+       "lat": 40.71,
+       "l": "New York"
+      },
+      {
+       "lon": 120.98,
+       "lat": 14.6,
+       "l": "Philippines : 81 M$",
+       "rouge": true,
+       "g": true
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "L'ordre de vingt millions est",
+     "type": "mot",
+     "etiquette": "Bénéficiaire de l'ordre de 20 millions",
+     "texte": "Shalika Foundation",
+     "note": "prétendue fondation"
+    },
+    {
+     "mot": "Mais le mot « Foundation » est",
+     "type": "D5",
+     "source": "bénéficiaire de l'ordre, selon Reuters (2016)",
+     "citation": "Shalika Fandation",
+     "surligne": "Fandation",
+     "reference": "« Fundation », selon la BBC (2021) : même la faute a deux orthographes"
+    },
+    {
+     "mot": "Le virement est arrêté. Les",
+     "type": "chiffre",
+     "valeur": 20,
+     "unite": "millions de dollars",
+     "legende": "récupérés en entier"
+    },
+    {
+     "mot": "Qui a remarqué le problème",
+     "type": "D2",
+     "titre": "Qui a remarqué ?",
+     "blocs": [
+      {
+       "t": "Deutsche Bank",
+       "s": "selon Reuters",
+       "i": "colonnes"
+      },
+      {
+       "t": "Banque au Sri Lanka",
+       "s": "selon la plainte du FBI",
+       "i": "colonnes"
+      },
+      {
+       "t": "« Un employé »",
+       "s": "selon la BBC",
+       "i": "personne"
+      }
+     ]
+    },
+    {
+     "mot": "La faute de frappe a donc",
+     "type": "mot",
+     "etiquette": "La faute de frappe a sauvé",
+     "texte": "20 millions",
+     "note": "pas 850",
+     "rouge": true
+    },
+    {
+     "mot": "Les premiers articles de mars",
+     "type": "heure",
+     "heure": "Mars 2016",
+     "date": "Les premiers articles",
+     "lieu": "« un casse d'un milliard »"
+    },
+    {
+     "mot": "Mais il reste quatre-vingt-un millions",
+     "type": "chiffre",
+     "valeur": 81,
+     "unite": "millions de dollars",
+     "legende": "partis vers Manille"
+    },
+    {
+     "mot": "Et à Dacca, c'est le",
+     "type": "D3",
+     "icone": "calendrier",
+     "legende": "à Dacca, c'est le week-end"
+    }
+   ]
+  },
+  {
+   "titre": "Le week-end",
+   "note": "Nouvel An chinois",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "le personnel de permanence constate que",
+     "type": "heure",
+     "heure": "05.02.2016",
+     "date": "Vendredi, au matin",
+     "lieu": "l'imprimante ne fonctionne pas"
+    },
+    {
+     "mot": "Selon la déposition du responsable",
+     "type": "D5",
+     "source": "déposition du responsable de permanence, citée par la BBC",
+     "citation": "on croit à un problème habituel, « comme n'importe quel autre jour »",
+     "surligne": "comme n'importe quel autre jour",
+     "reference": "Reuters rapporte la même réaction",
+     "resume": true
+    },
+    {
+     "mot": "Quand l'impression est enfin rétablie",
+     "type": "photo",
+     "img": "images/traitees/bangladesh-bank-in-2022-01.jpg",
+     "c2": true,
+     "legende": "Banque du Bangladesh",
+     "date": "Dacca"
+    },
+    {
+     "mot": "Des questions sur des virements",
+     "type": "mot",
+     "etiquette": "Messages de la Fed",
+     "texte": "Des questions",
+     "note": "que personne n'a demandés"
+    },
+    {
+     "mot": "Vendredi, selon la BBC. Samedi",
+     "type": "D2",
+     "titre": "Quel jour ?",
+     "blocs": [
+      {
+       "t": "Vendredi",
+       "s": "selon la BBC",
+       "i": "calendrier"
+      },
+      {
+       "t": "Samedi",
+       "s": "selon Reuters",
+       "i": "calendrier"
+      }
+     ]
+    },
+    {
+     "mot": "La banque essaie alors de joindre",
+     "type": "D3",
+     "icone": "telephone",
+     "legende": "New York : c'est le week-end"
+    },
+    {
+     "mot": "Le lundi 8 février, la",
+     "type": "heure",
+     "heure": "08.02.2016",
+     "date": "Lundi",
+     "lieu": "demande de blocage à RCBC"
+    },
+    {
+     "mot": "Mais le 8 février, aux",
+     "type": "mot",
+     "etiquette": "Philippines, 8 février",
+     "texte": "Nouvel An chinois",
+     "note": "traitée le lendemain"
+    },
+    {
+     "mot": "Le lendemain, il est trop tard.",
+     "type": "C3",
+     "phrase": "Le lendemain, il est trop tard."
+    },
+    {
+     "mot": "Le calendrier a fonctionné exactement",
+     "type": "D3",
+     "icone": "chrono",
+     "legende": "exactement comme prévu"
+    },
+    {
+     "mot": "Les quatre-vingt-un millions sont dispersés.",
+     "type": "D4",
+     "titre": "81 millions dispersés",
+     "objets": [
+      {
+       "icone": "colonnes",
+       "nom": "Comptes bancaires",
+       "date": "plusieurs"
+      },
+      {
+       "icone": "billets",
+       "nom": "Transfert d'argent",
+       "date": "une société"
+      },
+      {
+       "icone": "piece",
+       "nom": "Casinos",
+       "date": "baie de Manille"
+      }
+     ]
+    },
+    {
+     "mot": "Une grande partie de la somme",
+     "type": "D6",
+     "titre": "Baie de Manille",
+     "centre": [
+      120.95,
+      14.55
+     ],
+     "zoom": 26000,
+     "pays": [],
+     "points": [
+      {
+       "lon": 120.985,
+       "lat": 14.537,
+       "l": "Casinos Solaire et Midas",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Environ cinquante millions selon la",
+     "type": "D2",
+     "titre": "Combien dans les casinos ?",
+     "blocs": [
+      {
+       "t": "≈ 50 M$",
+       "s": "selon la BBC",
+       "i": "piece"
+      },
+      {
+       "t": "≈ 63 M$",
+       "s": "selon l'Inquirer",
+       "i": "piece"
+      }
+     ]
+    },
+    {
+     "mot": "Une raison au moins est connue",
+     "type": "mot",
+     "etiquette": "Philippines, 2016",
+     "texte": "Casinos exemptés",
+     "note": "de la loi anti-blanchiment"
+    },
+    {
+     "mot": "Il faudra attendre une nouvelle loi",
+     "type": "heure",
+     "heure": "14.07.2017",
+     "date": "Loi n° 10927",
+     "lieu": "les casinos enfin soumis à la loi"
+    },
+    {
+     "mot": "Le trou dans la loi a",
+     "type": "D3",
+     "icone": "grille",
+     "legende": "l'argent était déjà passé"
+    },
+    {
+     "mot": "Au Bangladesh, le gouverneur de",
+     "type": "mot",
+     "etiquette": "Gouverneur de la banque centrale",
+     "texte": "Atiur Rahman",
+     "note": "démission le 15 mars 2016"
+    },
+    {
+     "mot": "Le même jour, l'affaire est enregistrée",
+     "type": "D3",
+     "icone": "document",
+     "legende": "commissariat de Motijheel, Dacca"
+    },
+    {
+     "mot": "Aux Philippines, le Sénat ouvre",
+     "type": "heure",
+     "heure": "15.03.2016",
+     "date": "Sénat des Philippines",
+     "lieu": "auditions publiques"
+    },
+    {
+     "mot": "La directrice de l'agence de",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "La directrice de l'agence",
+     "statut": "invoque son droit de ne pas s'incriminer"
+    },
+    {
+     "mot": "un homme d'affaires du secteur",
+     "type": "chiffre",
+     "valeur": 4630000,
+     "unite": "$",
+     "legende": "promis en liquide devant les sénateurs"
+    },
+    {
+     "mot": "Au total, environ quinze millions de",
+     "type": "chiffre",
+     "valeur": 15,
+     "prefixe": "≈ ",
+     "unite": "millions de dollars",
+     "legende": "rendus au total"
+    },
+    {
+     "mot": "Le président de RCBC se met",
+     "type": "D5",
+     "source": "le président de RCBC, mai 2016",
+     "citation": "assumer l'entière responsabilité morale",
+     "surligne": "responsabilité morale",
+     "reference": "démission en mai 2016 ; l'enquête interne l'avait mis hors de cause"
+    },
+    {
+     "mot": "Et le 5 août 2016,",
+     "type": "chiffre",
+     "valeur": 1,
+     "unite": "milliard de pesos",
+     "legende": "amende contre RCBC, la plus forte jamais infligée"
+    },
+    {
+     "mot": "Reste la question principale. Qui",
+     "type": "mot",
+     "etiquette": "Reste la question principale",
+     "texte": "Qui a fait ça ?",
+     "rouge": true
+    }
+   ]
+  },
+  {
+   "titre": "Qui a fait ça ?",
+   "note": "présumés innocents",
+   "humeur": "grave",
+   "plans": [
+    {
+     "mot": "Le 10 janvier 2019, un tribunal",
+     "type": "heure",
+     "heure": "10.01.2019",
+     "date": "Tribunal de Makati",
+     "lieu": "une condamnation"
+    },
+    {
+     "mot": "Maia Santos Deguito, l'ancienne directrice",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Maia Santos Deguito",
+     "statut": "condamnée en 2019 pour blanchiment d'argent"
+    },
+    {
+     "mot": "Huit chefs d'accusation. De quatre",
+     "type": "D5",
+     "source": "tribunal de Makati, 10 janvier 2019",
+     "citation": "Huit chefs d'accusation. De quatre à sept ans de prison pour chacun.",
+     "surligne": "De quatre à sept ans de prison",
+     "resume": true
+    },
+    {
+     "mot": "Et une amende d'environ cent",
+     "type": "chiffre",
+     "valeur": 109,
+     "prefixe": "≈ ",
+     "unite": "millions de dollars",
+     "legende": "d'amende"
+    },
+    {
+     "mot": "Le tribunal relève que les comptes",
+     "type": "D4",
+     "titre": "Relevé par le tribunal",
+     "objets": [
+      {
+       "icone": "document",
+       "nom": "Faux papiers",
+       "date": "d'identité"
+      },
+      {
+       "icone": "billets",
+       "nom": "Comptes",
+       "date": "ouverts sur cette base"
+      }
+     ]
+    },
+    {
+     "mot": "En 2023, la cour d'appel",
+     "type": "frise",
+     "titre": "Maia Santos Deguito",
+     "evts": [
+      {
+       "t": "10.01.2019",
+       "l": "condamnée à Makati"
+      },
+      {
+       "t": "06.02.2023",
+       "l": "appel rejeté"
+      },
+      {
+       "t": "avril 2023",
+       "l": "décision rendue publique"
+      }
+     ]
+    },
+    {
+     "mot": "Mais elle n'est pas accusée d'avoir",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "les organisateurs sont ailleurs"
+    },
+    {
+     "mot": "Le 6 septembre 2018, le ministère",
+     "type": "heure",
+     "heure": "06.09.2018",
+     "date": "Ministère américain de la Justice",
+     "lieu": "poursuites annoncées"
+    },
+    {
+     "mot": "un ressortissant nord-coréen, Park Jin",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Park Jin Hyok",
+     "statut": "inculpé aux États-Unis — jamais jugé, présumé innocent"
+    },
+    {
+     "mot": "Les chefs : complot en vue",
+     "type": "D5",
+     "source": "plainte, tribunal fédéral de Californie, juin 2018",
+     "citation": "complot en vue de commettre des fraudes informatiques, et complot en vue de commettre une fraude électronique",
+     "surligne": "fraude électronique",
+     "resume": true
+    },
+    {
+     "mot": "Jusqu'à cinq ans de prison pour",
+     "type": "D2",
+     "titre": "Peines encourues",
+     "blocs": [
+      {
+       "t": "5 ans",
+       "s": "au plus — fraudes informatiques",
+       "i": "balance"
+      },
+      {
+       "t": "20 ans",
+       "s": "au plus — fraude électronique",
+       "i": "balance"
+      }
+     ]
+    },
+    {
+     "mot": "Selon l'accusation, il travaillait pour",
+     "type": "mot",
+     "etiquette": "Selon l'accusation",
+     "texte": "Société écran",
+     "note": "de l'État nord-coréen"
+    },
+    {
+     "mot": "Et les auteurs font partie",
+     "type": "D3",
+     "icone": "reseau",
+     "legende": "un groupe, selon le secteur de la cybersécurité"
+    },
+    {
+     "mot": "Un nom donné par des entreprises",
+     "type": "mot",
+     "etiquette": "Nom donné par la cybersécurité",
+     "texte": "« Lazarus »",
+     "note": "pas par les pirates"
+    },
+    {
+     "mot": "Le même dossier lui reproche aussi",
+     "type": "frise",
+     "titre": "Le même dossier",
+     "evts": [
+      {
+       "t": "nov. 2014",
+       "l": "Sony Pictures"
+      },
+      {
+       "t": "févr. 2016",
+       "l": "Banque du Bangladesh"
+      },
+      {
+       "t": "mai 2017",
+       "l": "WannaCry"
+      }
+     ]
+    },
+    {
+     "mot": "Le 8 décembre 2020, un grand",
+     "type": "heure",
+     "heure": "08.12.2020",
+     "date": "Grand jury de Los Angeles",
+     "lieu": "acte d'accusation"
+    },
+    {
+     "mot": "inculpe Park Jin Hyok et deux",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 3,
+     "etiquette": "Park Jin Hyok et deux autres Nord-Coréens",
+     "statut": "inculpés, en fuite — présumés innocents"
+    },
+    {
+     "mot": "L'acte d'accusation reste secret pendant",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "secret pendant plus de deux mois"
+    },
+    {
+     "mot": "Il n'est rendu public que",
+     "type": "heure",
+     "heure": "17.02.2021",
+     "date": "Acte rendu public",
+     "lieu": "unités du renseignement militaire, selon l'acte"
+    },
+    {
+     "mot": "L'un des chefs d'accusation vise",
+     "type": "D3",
+     "icone": "calendrier",
+     "legende": "la nuit du 4 février 2016"
+    },
+    {
+     "mot": "Les trois hommes sont considérés",
+     "type": "D6",
+     "titre": "Présumés en Corée du Nord",
+     "centre": [
+      127.3,
+      39.6
+     ],
+     "zoom": 2600,
+     "pays": [
+      "North Korea"
+     ],
+     "points": []
+    },
+    {
+     "mot": "Aucun n'a été arrêté. Aucun",
+     "type": "C3",
+     "phrase": "Aucun n'a été jugé."
+    },
+    {
+     "mot": "L'enquête ouverte en mars 2016",
+     "type": "mot",
+     "etiquette": "Bangladesh — enquête ouverte en mars 2016",
+     "texte": "Pas de procès",
+     "note": "toujours pas"
+    },
+    {
+     "mot": "La date de remise du rapport",
+     "type": "D3",
+     "icone": "document",
+     "legende": "repoussée de très nombreuses fois"
+    },
+    {
+     "mot": "En septembre 2025, un tribunal de",
+     "type": "chiffre",
+     "valeur": 81,
+     "unite": "millions de dollars",
+     "legende": "confiscation ordonnée à Dacca, septembre 2025"
+    },
+    {
+     "mot": "L'ordre a été transmis aux",
+     "type": "D6",
+     "titre": "Septembre 2025",
+     "centre": [
+      106,
+      19
+     ],
+     "zoom": 1250,
+     "pays": [],
+     "points": [
+      {
+       "lon": 90.41,
+       "lat": 23.81,
+       "l": "Tribunal de Dacca"
+      },
+      {
+       "lon": 120.98,
+       "lat": 14.6,
+       "l": "RCBC, Manille",
+       "rouge": true,
+       "g": true
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "Nous n'avons trouvé aucune trace",
+     "type": "mot",
+     "etiquette": "Exécution de l'ordre",
+     "texte": "Aucune trace"
+    },
+    {
+     "mot": "En juin 2026, la presse bangladaise",
+     "type": "D2",
+     "titre": "Juin 2026",
+     "blocs": [
+      {
+       "t": "La presse",
+       "s": "un projet d'acte d'accusation",
+       "i": "document"
+      },
+      {
+       "t": "Police judiciaire",
+       "s": "conteste le jour même",
+       "i": "balance"
+      }
+     ]
+    },
+    {
+     "mot": "Au moment où nous vérifions ce",
+     "type": "mot",
+     "etiquette": "Au moment où nous vérifions",
+     "texte": "Aucun acte déposé"
+    },
+    {
+     "mot": "Enfin, à New York, la",
+     "type": "D3",
+     "icone": "balance",
+     "legende": "la Banque du Bangladesh poursuit RCBC"
+    },
+    {
+     "mot": "Elle attaque fin janvier 2019,",
+     "type": "frise",
+     "titre": "À New York",
+     "evts": [
+      {
+       "t": "janv. 2019",
+       "l": "tribunal fédéral de Manhattan"
+      },
+      {
+       "t": "27.05.2020",
+       "l": "justice de l'État de New York"
+      }
+     ]
+    },
+    {
+     "mot": "contre une vingtaine de personnes",
+     "type": "mot",
+     "etiquette": "27 mai 2020",
+     "texte": "Une vingtaine",
+     "note": "de personnes et d'entités"
+    },
+    {
+     "mot": "En février 2024, une cour",
+     "type": "D2",
+     "titre": "2024",
+     "blocs": [
+      {
+       "t": "Février 2024",
+       "s": "l'affaire peut être jugée",
+       "i": "balance"
+      },
+      {
+       "t": "Juin 2024",
+       "s": "RCBC déboutée",
+       "i": "colonnes"
+      }
+     ]
+    },
+    {
+     "mot": "En 2026, la procédure est",
+     "type": "D3",
+     "icone": "chrono",
+     "legende": "toujours en cours en 2026"
+    },
+    {
+     "mot": "Dix ans après, l'essentiel de",
+     "type": "chiffre",
+     "valeur": 10,
+     "unite": "ans après",
+     "legende": "personne n'a été jugé pour avoir organisé le casse"
+    }
+   ]
+  },
+  {
+   "titre": "Les comptes",
+   "note": "65 millions",
+   "humeur": "ironie",
+   "plans": [
+    {
+     "mot": "vient de l'accusation américaine. Aucun",
+     "type": "D2",
+     "titre": "Ce qui est établi",
+     "blocs": [
+      {
+       "t": "Les auteurs",
+       "s": "version de l'accusation",
+       "i": "document"
+      },
+      {
+       "t": "Faux comptes",
+       "s": "établi par jugement",
+       "i": "balance"
+      },
+      {
+       "t": "Blanchiment",
+       "s": "établi par jugement",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "Neuf cent cinquante et un millions",
+     "type": "D4",
+     "titre": "Faisons les comptes",
+     "objets": [
+      {
+       "icone": "billets",
+       "nom": "951 M$",
+       "date": "demandés"
+      },
+      {
+       "icone": "cadenas",
+       "nom": "850 M$",
+       "date": "bloqués : un nom de rue"
+      },
+      {
+       "icone": "billets",
+       "nom": "101 M$",
+       "date": "payés"
+      }
+     ]
+    },
+    {
+     "mot": "Vingt millions récupérés, grâce à",
+     "type": "D2",
+     "titre": "Et ensuite",
+     "blocs": [
+      {
+       "t": "20 M$",
+       "s": "récupérés : une faute de frappe",
+       "i": "document"
+      },
+      {
+       "t": "81 M$",
+       "s": "partis aux Philippines",
+       "i": "piece"
+      },
+      {
+       "t": "≈ 15 M$",
+       "s": "rendus",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "Et environ soixante-cinq millions de",
+     "type": "chiffre",
+     "valeur": 65,
+     "prefixe": "≈ ",
+     "unite": "millions de dollars",
+     "legende": "jamais revus"
+    },
+    {
+     "mot": "Pour la Banque du Bangladesh, c'est",
+     "type": "mot",
+     "etiquette": "Pour la Banque du Bangladesh",
+     "texte": "Une perte énorme"
+    },
+    {
+     "mot": "Pour les voleurs, c'est aussi",
+     "type": "mot",
+     "etiquette": "Pour les voleurs",
+     "texte": "Un échec",
+     "note": "à sa manière",
+     "rouge": true
+    },
+    {
+     "mot": "Au bout du compte, quatre-vingt-un",
+     "type": "chiffre",
+     "valeur": 81,
+     "unite": "millions sortis",
+     "legende": "moins d'un dixième de la somme visée"
+    },
+    {
+     "mot": "Il y a, dans cette histoire,",
+     "type": "D3",
+     "icone": "globe",
+     "legende": "une ironie presque astronomique"
+    },
+    {
+     "mot": "Les voleurs avaient tout calculé.",
+     "type": "D4",
+     "titre": "Tout calculé",
+     "objets": [
+      {
+       "icone": "chrono",
+       "nom": "Fuseaux horaires",
+       "date": "Dacca, New York"
+      },
+      {
+       "icone": "calendrier",
+       "nom": "Week-ends",
+       "date": "vendredi au dimanche"
+      },
+      {
+       "icone": "drapeau",
+       "nom": "Nouvel An chinois",
+       "date": "Philippines"
+      },
+      {
+       "icone": "document",
+       "nom": "Une imprimante",
+       "date": "hors service"
+      }
+     ]
+    },
+    {
+     "mot": "Ils avaient prévu que les banques",
+     "type": "mot",
+     "etiquette": "Ils avaient prévu",
+     "texte": "Des banques lentes",
+     "note": "elles l'ont été"
+    },
+    {
+     "mot": "Mais leurs comptes les attendaient dans",
+     "type": "D6",
+     "titre": "Jupiter Street, Makati",
+     "centre": [
+      121.0,
+      14.57
+     ],
+     "zoom": 60000,
+     "pays": [],
+     "points": [
+      {
+       "lon": 121.03,
+       "lat": 14.555,
+       "l": "Jupiter Street",
+       "rouge": true
+      }
+     ],
+     "c4": {
+      "x": 50,
+      "y": 50
+     }
+    },
+    {
+     "mot": "On a raconté au monde qu'une",
+     "type": "mot",
+     "etiquette": "La légende",
+     "texte": "Une faute d'orthographe",
+     "note": "a sauvé une banque"
+    },
+    {
+     "mot": "les voleurs ont été trahis par",
+     "type": "C3",
+     "phrase": "Trahis par une adresse. Celle qu'ils avaient choisie."
+    }
+   ]
+  }
+ ],
+ "short": {
+  "humeur": "tension",
+  "plans": [
+   {
+    "mot": "Huit cent cinquante millions de dollars",
+    "type": "chiffre",
+    "valeur": 850,
+    "unite": "millions de dollars",
+    "legende": "sauvés par un nom de rue"
+   },
+   {
+    "mot": "Février 2016. Depuis les ordinateurs",
+    "type": "photo",
+    "img": "images/traitees/bangladesh-bank-in-2022-01.jpg",
+    "legende": "Banque du Bangladesh",
+    "date": "Dacca",
+    "mouvement": "avant"
+   },
+   {
+    "mot": "trente-cinq faux ordres de virement",
+    "type": "D6",
+    "titre": "Février 2016",
+    "centre": [
+     8,
+     32
+    ],
+    "zoom": 280,
+    "pays": [],
+    "points": [
+     {
+      "lon": 90.41,
+      "lat": 23.81,
+      "l": "Dacca",
+      "g": true
+     },
+     {
+      "lon": -74.01,
+      "lat": 40.71,
+      "l": "New York",
+      "rouge": true
+     }
+    ],
+    "trajet": true
+   },
+   {
+    "mot": "Près d'un milliard de dollars.",
+    "type": "chiffre",
+    "valeur": 1,
+    "prefixe": "≈ ",
+    "unite": "milliard de dollars",
+    "legende": "en trente-cinq faux ordres"
+   },
+   {
+    "mot": "On a raconté qu'une faute",
+    "type": "mot",
+    "etiquette": "La légende",
+    "texte": "Une faute de frappe"
+   },
+   {
+    "mot": "La faute, un mot mal",
+    "type": "D5",
+    "source": "bénéficiaire de l'ordre, selon Reuters (2016)",
+    "citation": "Shalika Fandation",
+    "surligne": "Fandation",
+    "reference": "« Fundation », selon la BBC (2021)"
+   },
+   {
+    "mot": "n'a bloqué qu'un virement : vingt",
+    "type": "chiffre",
+    "valeur": 20,
+    "unite": "millions de dollars",
+    "legende": "le seul virement bloqué par la faute"
+   },
+   {
+    "mot": "Les huit cent cinquante millions, eux,",
+    "type": "D3",
+    "icone": "cadenas",
+    "legende": "850 millions bloqués"
+   },
+   {
+    "mot": "L'agence philippine qui devait recevoir",
+    "type": "mot",
+    "etiquette": "Adresse de l'agence",
+    "texte": "Jupiter Street",
+    "rouge": true
+   },
+   {
+    "mot": "Et « Jupiter », c'est aussi",
+    "type": "D4",
+    "titre": "« Jupiter »",
+    "objets": [
+     {
+      "icone": "repere",
+      "nom": "Jupiter Street",
+      "date": "Manille"
+     },
+     {
+      "icone": "bateau",
+      "nom": "Un pétrolier",
+      "date": "sanctions contre l'Iran"
+     }
+    ]
+   },
+   {
+    "mot": "Les alarmes sonnent. Trente ordres",
+    "type": "photo",
+    "img": "images/traitees/2015-federal-reserve-bank-of-new-york-from-west.jpg",
+    "legende": "Fed de New York",
+    "date": "30 ordres retenus",
+    "mouvement": "avant",
+    "c4": {
+     "x": 50,
+     "y": 40
+    }
+   },
+   {
+    "mot": "Mais cinq passent. Quatre-vingt-un millions",
+    "type": "chiffre",
+    "valeur": 81,
+    "unite": "millions de dollars",
+    "legende": "filent vers Manille"
+   },
+   {
+    "mot": "Et à Dacca, c'est le",
+    "type": "C3",
+    "phrase": "Et à Dacca, c'est le week-end."
+   }
+  ]
+ }
+}

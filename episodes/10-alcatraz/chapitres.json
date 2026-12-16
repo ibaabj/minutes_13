@@ -1,0 +1,90 @@
+{
+ "fps": 30,
+ "total": 26090,
+ "duree_s": 869.658,
+ "source": "estimation",
+ "taille": "1920x1080",
+ "scenes": [
+  {
+   "nom": "intro",
+   "fichier": "scenes/intro.html",
+   "de": 0,
+   "a": 90,
+   "chapitre": null,
+   "titre": null,
+   "debut_s": 0
+  },
+  {
+   "nom": "ch1",
+   "fichier": "scenes/ch1.html",
+   "de": 90,
+   "a": 1972,
+   "chapitre": 1,
+   "titre": "Le compte du matin",
+   "debut_s": 3
+  },
+  {
+   "nom": "ch2",
+   "fichier": "scenes/ch2.html",
+   "de": 1972,
+   "a": 5456,
+   "chapitre": 2,
+   "titre": "Le Rocher",
+   "debut_s": 65.73
+  },
+  {
+   "nom": "ch3",
+   "fichier": "scenes/ch3.html",
+   "de": 5456,
+   "a": 10724,
+   "chapitre": 3,
+   "titre": "Quatre hommes",
+   "debut_s": 181.87
+  },
+  {
+   "nom": "ch4",
+   "fichier": "scenes/ch4.html",
+   "de": 10724,
+   "a": 13605,
+   "chapitre": 4,
+   "titre": "La nuit du 11 juin",
+   "debut_s": 357.47
+  },
+  {
+   "nom": "ch5",
+   "fichier": "scenes/ch5.html",
+   "de": 13605,
+   "a": 17722,
+   "chapitre": 5,
+   "titre": "La chasse à l'homme",
+   "debut_s": 453.5
+  },
+  {
+   "nom": "ch6",
+   "fichier": "scenes/ch6.html",
+   "de": 17722,
+   "a": 22721,
+   "chapitre": 6,
+   "titre": "Pas de procès",
+   "debut_s": 590.73
+  },
+  {
+   "nom": "ch7",
+   "fichier": "scenes/ch7.html",
+   "de": 22721,
+   "a": 25884,
+   "chapitre": 7,
+   "titre": "Le Rocher, aujourd'hui",
+   "debut_s": 757.37
+  },
+  {
+   "nom": "fin",
+   "fichier": "scenes/fin.html",
+   "de": 25884,
+   "a": 26090,
+   "chapitre": null,
+   "titre": null,
+   "debut_s": 862.8
+  }
+ ]
+}

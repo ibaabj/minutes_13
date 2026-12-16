@@ -1,0 +1,1501 @@
+{
+ "episode": 9,
+ "titre": "Le vol de la Joconde (1911)",
+ "rubrique": "Braquages et vols",
+ "_aide": "Chaque plan commence sur le mot « mot » (copié du script). Médias relatifs à medias/. Types : voir motion-studio/gabarits.js. Les chiffres affichés viennent tous du script (donc de faits.md).",
+ "chapitres": [
+  {
+   "titre": "Un mur au Salon carré",
+   "note": "22.08.1911",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "entre au Salon carré du",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 1,
+     "etiquette": "Louis Béroud",
+     "statut": "peintre, venu copier un tableau"
+    },
+    {
+     "mot": "Le plus célèbre portrait de",
+     "type": "mot",
+     "etiquette": "D'après la presse du lendemain",
+     "texte": "Le plus célèbre portrait",
+     "note": "de femme du monde"
+    },
+    {
+     "mot": "Le tableau n'est pas là",
+     "type": "photo",
+     "img": "images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg",
+     "legende": "Le cadre vide",
+     "date": "caricature d'époque",
+     "mise": "tirage"
+    },
+    {
+     "mot": "Béroud demande à un gardien",
+     "type": "D3",
+     "icone": "oeil",
+     "legende": "le gardien ne s'affole pas"
+    },
+    {
+     "mot": "La Joconde doit être chez",
+     "type": "mot",
+     "etiquette": "Selon le gardien",
+     "texte": "Chez les photographes",
+     "note": "elle va revenir"
+    },
+    {
+     "mot": "Dans l'après-midi, la police",
+     "type": "heure",
+     "heure": "22.08",
+     "date": "Mardi 22 août 1911",
+     "lieu": "après-midi : le musée fermé"
+    },
+    {
+     "mot": "Dans un escalier de service,",
+     "type": "D4",
+     "titre": "Escalier de service",
+     "objets": [
+      {
+       "icone": "tableau",
+       "nom": "Le cadre",
+       "date": "retrouvé"
+      },
+      {
+       "icone": "grille",
+       "nom": "La vitre",
+       "date": "retrouvée"
+      }
+     ]
+    },
+    {
+     "mot": "Le tableau, lui, est parti",
+     "type": "D3",
+     "icone": "porte",
+     "legende": "parti depuis la veille"
+    },
+    {
+     "mot": "Le voleur n'est ni un",
+     "type": "mot",
+     "etiquette": "Le voleur",
+     "texte": "Un ancien ouvrier",
+     "note": "du musée"
+    },
+    {
+     "mot": "va garder la Joconde plus",
+     "type": "chiffre",
+     "valeur": 2,
+     "unite": "ans",
+     "legende": "dans sa chambre, à Paris",
+     "prefixe": "+ de "
+    },
+    {
+     "mot": "Un tableau absent va devenir",
+     "type": "C3",
+     "phrase": "Un tableau absent va devenir le plus célèbre du monde."
+    },
+    {
+     "mot": "Ici Minutes 13. Voici le",
+     "type": "mot",
+     "etiquette": "Minutes 13 — dossier n° 09",
+     "texte": "Le vol de la Joconde",
+     "rouge": true
+    }
+   ]
+  },
+  {
+   "titre": "Un tableau, deux habitudes",
+   "note": "< 80 cm",
+   "humeur": "calme",
+   "plans": [
+    {
+     "mot": "à l'huile, sur un panneau",
+     "type": "D4",
+     "titre": "Fiche de l'œuvre",
+     "objets": [
+      {
+       "icone": "tableau",
+       "nom": "Portrait",
+       "date": "Léonard de Vinci"
+      },
+      {
+       "icone": "document",
+       "nom": "Panneau de bois",
+       "date": "peuplier, à l'huile"
+      }
+     ]
+    },
+    {
+     "mot": "Le modèle s'appelle Lisa Gherardini",
+     "type": "mot",
+     "etiquette": "Le modèle",
+     "texte": "Lisa Gherardini",
+     "note": "épouse de Francesco del Giocondo"
+    },
+    {
+     "mot": "Le tableau fait moins de",
+     "type": "chiffre",
+     "valeur": 80,
+     "unite": "cm",
+     "legende": "de haut, un peu plus de 50 cm de large",
+     "prefixe": "< "
+    },
+    {
+     "mot": "Ce n'est pas une fresque",
+     "type": "mot",
+     "etiquette": "Ni fresque, ni toile de dix mètres",
+     "texte": "Un panneau de bois"
+    },
+    {
+     "mot": "On peut le porter sous",
+     "type": "D3",
+     "icone": "tableau",
+     "legende": "on peut le porter sous le bras"
+    },
+    {
+     "mot": "Il n'a pas été volé",
+     "type": "mot",
+     "etiquette": "Retenez ce détail",
+     "texte": "Pas volé à l'Italie",
+     "rouge": true
+    },
+    {
+     "mot": "Léonard l'a apporté lui-même en",
+     "type": "frise",
+     "titre": "En France depuis le XVIe siècle",
+     "evts": [
+      {
+       "t": "XVIe s.",
+       "l": "Léonard l'apporte en France"
+      },
+      {
+       "t": "XVIe s.",
+       "l": "collection de François Ier"
+      },
+      {
+       "t": "août 1911",
+       "l": "Salon carré du Louvre"
+      }
+     ]
+    },
+    {
+     "mot": "il est accroché au Salon",
+     "type": "mot",
+     "etiquette": "Louvre, août 1911",
+     "texte": "Salon carré",
+     "note": "entre de grands tableaux vénitiens"
+    },
+    {
+     "mot": "Il est protégé par une",
+     "type": "D3",
+     "icone": "grille",
+     "legende": "protégé par une vitre"
+    },
+    {
+     "mot": "Était-il célèbre ? Oui,",
+     "type": "mot",
+     "etiquette": "Une question",
+     "texte": "Était-il célèbre ?"
+    },
+    {
+     "mot": "Le lendemain de la découverte,",
+     "type": "D5",
+     "source": "Dépêche de l'agence AP, août 1911",
+     "citation": "« le portrait de femme le plus célèbre du monde »",
+     "surligne": "le plus célèbre du monde",
+     "reference": "traduction"
+    },
+    {
+     "mot": "Mais célèbre dans les livres,",
+     "type": "mot",
+     "etiquette": "Célèbre dans les livres",
+     "texte": "Pas encore dans la rue"
+    },
+    {
+     "mot": "Ça, c'est le vol qui",
+     "type": "C3",
+     "phrase": "Ça, c'est le vol qui va s'en charger."
+    },
+    {
+     "mot": "Le lundi, il est fermé",
+     "type": "heure",
+     "heure": "Lundi",
+     "date": "Louvre, 1911",
+     "lieu": "fermé au public"
+    },
+    {
+     "mot": "ouvriers et le personnel travaillent",
+     "type": "mot",
+     "etiquette": "Le lundi",
+     "texte": "Jour des ouvriers",
+     "note": "en blouse, dans les salles"
+    },
+    {
+     "mot": "croiser un homme en blouse",
+     "type": "D3",
+     "icone": "oeil",
+     "legende": "un homme en blouse : normal"
+    },
+    {
+     "mot": "Des photographes ont le droit",
+     "type": "mot",
+     "etiquette": "Deuxième habitude",
+     "texte": "Les photographes",
+     "note": "avec un permis"
+    },
+    {
+     "mot": "Un cadre vide n'inquiète donc",
+     "type": "D3",
+     "icone": "tableau",
+     "legende": "« la photo est en cours »"
+    },
+    {
+     "mot": "Ces deux habitudes sont la",
+     "type": "D2",
+     "titre": "Deux habitudes du Louvre",
+     "blocs": [
+      {
+       "t": "Le lundi",
+       "s": "fermé, ouvriers en blouse",
+       "i": "calendrier"
+      },
+      {
+       "t": "Les photographes",
+       "s": "un cadre vide : photo en cours",
+       "i": "tableau"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "L'ancien vitrier",
+   "note": "1881",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "Il part travailler en France",
+     "type": "D6",
+     "titre": "De la Lombardie à Paris",
+     "centre": [
+      5.6,
+      47.5
+     ],
+     "zoom": 6000,
+     "pays": [
+      "France",
+      "Italy",
+      "Switzerland"
+     ],
+     "points": [
+      {
+       "lon": 8.78,
+       "lat": 46.02,
+       "l": "Lac Majeur"
+      },
+      {
+       "lon": 2.3522,
+       "lat": 48.8566,
+       "l": "Paris",
+       "rouge": true
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "Il s'installe à Paris.",
+     "type": "photo",
+     "img": "images/traitees/excelsior-vincenzo-peruggia-vol-de-la-joconde-mona.jpg",
+     "legende": "Vincenzo Peruggia",
+     "date": "à la une de la presse d'époque",
+     "mise": "tirage"
+    },
+    {
+     "mot": "Il a travaillé au Louvre,",
+     "type": "D3",
+     "icone": "grille",
+     "legende": "mettre les tableaux sous verre"
+    },
+    {
+     "mot": "Parmi eux, la Joconde. L'homme",
+     "type": "mot",
+     "etiquette": "Parmi eux",
+     "texte": "La Joconde",
+     "note": "il a aidé à la protéger",
+     "rouge": true
+    },
+    {
+     "mot": "Ce travail lui a appris",
+     "type": "D3",
+     "icone": "cle",
+     "legende": "circuler sans être visiteur"
+    },
+    {
+     "mot": "Les escaliers de service. Les",
+     "type": "D4",
+     "titre": "Ce qu'il connaît",
+     "objets": [
+      {
+       "icone": "echelle",
+       "nom": "Escaliers",
+       "date": "de service"
+      },
+      {
+       "icone": "porte",
+       "nom": "Portes",
+       "date": "sur les cours"
+      },
+      {
+       "icone": "tunnel",
+       "nom": "Couloirs",
+       "date": "entrées et sorties"
+      }
+     ]
+    },
+    {
+     "mot": "Il lui a fait visiter",
+     "type": "C3",
+     "phrase": "Il lui a fait visiter les coulisses."
+    },
+    {
+     "mot": "il ne travaille plus au",
+     "type": "heure",
+     "heure": "1911",
+     "date": "Août",
+     "lieu": "il ne travaille plus au Louvre"
+    },
+    {
+     "mot": "Il est déjà fiché par",
+     "type": "mot",
+     "etiquette": "Déjà fiché par la police",
+     "texte": "1909",
+     "note": "photo d'identité judiciaire"
+    },
+    {
+     "mot": "Comment entre-t-il au musée ?",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "comment entre-t-il ?"
+    },
+    {
+     "mot": "Première version, la plus romanesque,",
+     "type": "mot",
+     "etiquette": "Première version",
+     "texte": "Celle du Louvre",
+     "note": "la plus romanesque"
+    },
+    {
+     "mot": "Le dimanche 20 août au",
+     "type": "heure",
+     "heure": "20.08",
+     "date": "Dimanche 20 août 1911",
+     "lieu": "enfermé dans le musée"
+    },
+    {
+     "mot": "Il passe la nuit dans",
+     "type": "D3",
+     "icone": "porte",
+     "legende": "une nuit dans un débarras"
+    },
+    {
+     "mot": "Deuxième version, la sienne.",
+     "type": "mot",
+     "etiquette": "Deuxième version",
+     "texte": "La sienne",
+     "note": "lundi matin, avec les ouvriers"
+    },
+    {
+     "mot": "avec les autres ouvriers, et",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 3,
+     "etiquette": "Les ouvriers",
+     "statut": "lundi matin : personne ne fait attention"
+    },
+    {
+     "mot": "Pourquoi ces deux versions ?",
+     "type": "D2",
+     "titre": "Deux versions",
+     "blocs": [
+      {
+       "t": "Le Louvre",
+       "s": "enfermé le dimanche soir",
+       "i": "colonnes"
+      },
+      {
+       "t": "Peruggia",
+       "s": "entré le lundi matin",
+       "i": "personne"
+      }
+     ]
+    },
+    {
+     "mot": "On ne tranchera pas ici.",
+     "type": "mot",
+     "etiquette": "Les sources ne le permettent pas",
+     "texte": "On ne tranchera pas"
+    },
+    {
+     "mot": "Le lundi 21 août 1911,",
+     "type": "heure",
+     "heure": "21.08",
+     "date": "Lundi 21 août 1911",
+     "lieu": "dans le musée fermé"
+    },
+    {
+     "mot": "Il porte la blouse blanche",
+     "type": "mot",
+     "etiquette": "Lundi 21 août",
+     "texte": "Blouse blanche",
+     "note": "un ouvrier de plus"
+    },
+    {
+     "mot": "Pas de plan compliqué.",
+     "type": "D4",
+     "titre": "Tout son plan",
+     "objets": [
+      {
+       "icone": "gilet",
+       "nom": "Une blouse",
+       "date": "blanche, d'ouvrier"
+      },
+      {
+       "icone": "calendrier",
+       "nom": "Un jour de fermeture",
+       "date": "le lundi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le lundi 21 août",
+   "note": "21.08.1911",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "La police établira plus tard",
+     "type": "heure",
+     "heure": "7 h 15",
+     "date": "Lundi 21 août 1911",
+     "lieu": "vers sept heures et quart"
+    },
+    {
+     "mot": "entre sept heures et huit",
+     "type": "mot",
+     "etiquette": "Selon la police",
+     "texte": "7 h – 8 h 30",
+     "note": "le tableau disparaît"
+    },
+    {
+     "mot": "Peruggia entre au Salon carré.",
+     "type": "D2",
+     "titre": "Lundi 21 août 1911",
+     "blocs": [
+      {
+       "t": "Salon carré",
+       "s": "le tableau décroché",
+       "i": "tableau"
+      },
+      {
+       "t": "Escalier de service",
+       "s": "cadre et vitre laissés",
+       "i": "grille"
+      },
+      {
+       "t": "Porte fermée",
+       "s": "un plombier ouvre",
+       "i": "porte"
+      },
+      {
+       "t": "La cour",
+       "s": "sortie en plein jour",
+       "i": "repere"
+      }
+     ]
+    },
+    {
+     "mot": "Dans cet escalier, il sépare",
+     "type": "D4",
+     "titre": "Laissés dans l'escalier",
+     "objets": [
+      {
+       "icone": "tableau",
+       "nom": "Le cadre",
+       "date": "sur place"
+      },
+      {
+       "icone": "grille",
+       "nom": "La vitre",
+       "date": "sur place"
+      }
+     ]
+    },
+    {
+     "mot": "Il glisse le tableau sous",
+     "type": "D3",
+     "icone": "gilet",
+     "legende": "sous sa blouse"
+    },
+    {
+     "mot": "En bas de l'escalier, une",
+     "type": "mot",
+     "etiquette": "En bas de l'escalier",
+     "texte": "Une porte fermée",
+     "rouge": true
+    },
+    {
+     "mot": "Un ancien ouvrier, un tableau",
+     "type": "D4",
+     "titre": "À cet instant",
+     "objets": [
+      {
+       "icone": "personne",
+       "nom": "Un ancien ouvrier"
+      },
+      {
+       "icone": "tableau",
+       "nom": "Un tableau",
+       "date": "sous la blouse"
+      },
+      {
+       "icone": "porte",
+       "nom": "Une porte",
+       "date": "fermée"
+      }
+     ]
+    },
+    {
+     "mot": "Il suffirait que quelqu'un pose",
+     "type": "C3",
+     "phrase": "Il suffirait que quelqu'un pose une question."
+    },
+    {
+     "mot": "Un plombier du musée.",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 1,
+     "etiquette": "Un plombier du musée",
+     "statut": "il pense à un collègue"
+    },
+    {
+     "mot": "Il pense à un collègue.",
+     "type": "mot",
+     "etiquette": "Le plombier",
+     "texte": "Un collègue",
+     "note": "serviable"
+    },
+    {
+     "mot": "il lui ouvre la porte.",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "la porte s'ouvre"
+    },
+    {
+     "mot": "Il sort du Louvre en",
+     "type": "D6",
+     "titre": "Lundi 21 août 1911",
+     "centre": [
+      2.349,
+      48.8684
+     ],
+     "zoom": 700000,
+     "points": [
+      {
+       "lon": 2.3376,
+       "lat": 48.8606,
+       "l": "Louvre"
+      },
+      {
+       "lon": 2.3607,
+       "lat": 48.8762,
+       "l": "10e arrondissement",
+       "rouge": true
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "Au musée, la journée continue.",
+     "type": "D3",
+     "icone": "oeil",
+     "legende": "personne ne remarque rien"
+    },
+    {
+     "mot": "Le Salon carré a un",
+     "type": "mot",
+     "etiquette": "Salon carré",
+     "texte": "Un mur vide",
+     "note": "l'explication : les photographes"
+    },
+    {
+     "mot": "Un cadre absent, au Louvre,",
+     "type": "mot",
+     "etiquette": "Au Louvre",
+     "texte": "Séance photo",
+     "note": "un cadre absent"
+    },
+    {
+     "mot": "Le lendemain, mardi, Louis Béroud",
+     "type": "heure",
+     "heure": "22.08",
+     "date": "Mardi 22 août 1911",
+     "lieu": "Louis Béroud arrive"
+    },
+    {
+     "mot": "On lui parle des photographes.",
+     "type": "frise",
+     "titre": "Mardi 22 août 1911",
+     "evts": [
+      {
+       "t": "01",
+       "l": "les photographes ?"
+      },
+      {
+       "t": "02",
+       "l": "on attend"
+      },
+      {
+       "t": "03",
+       "l": "on vérifie"
+      },
+      {
+       "t": "04",
+       "l": "on appelle la police"
+      }
+     ]
+    },
+    {
+     "mot": "L'après-midi du 22 août, la",
+     "type": "mot",
+     "etiquette": "22 août, après-midi",
+     "texte": "Louvre fermé",
+     "note": "cadre et vitre retrouvés"
+    },
+    {
+     "mot": "Le tableau a plus d'une",
+     "type": "chiffre",
+     "valeur": 1,
+     "unite": "journée",
+     "legende": "d'avance pour le tableau",
+     "prefixe": "> "
+    },
+    {
+     "mot": "Et le musée va rester",
+     "type": "mot",
+     "etiquette": "Louvre",
+     "texte": "Fermé une semaine",
+     "note": "pour un tableau qui n'y est plus"
+    }
+   ]
+  },
+  {
+   "titre": "Une enquête dans tous les sens",
+   "note": "fiché depuis 1909",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "sont mis sur l'affaire.",
+     "type": "chiffre",
+     "valeur": 60,
+     "unite": "policiers",
+     "legende": "mis sur l'affaire",
+     "prefixe": "≈ "
+    },
+    {
+     "mot": "On soupçonne un riche Américain.",
+     "type": "D4",
+     "titre": "Les pistes de 1911",
+     "objets": [
+      {
+       "icone": "personne",
+       "nom": "Un riche Américain",
+       "date": "une rumeur, démentie"
+      },
+      {
+       "icone": "loupe",
+       "nom": "Un « connaisseur américain »",
+       "date": "surveillé"
+      },
+      {
+       "icone": "drapeau",
+       "nom": "Les Allemands",
+       "date": "on en parle"
+      }
+     ]
+    },
+    {
+     "mot": "Le 31 août, le gouvernement",
+     "type": "mot",
+     "etiquette": "31 août 1911 — suspendu",
+     "texte": "Théophile Homolle",
+     "note": "précautions insuffisantes, selon la presse"
+    },
+    {
+     "mot": "Les journaux du monde entier",
+     "type": "D3",
+     "icone": "globe",
+     "legende": "les journaux du monde entier"
+    },
+    {
+     "mot": "Sur le cadre et sur",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "des empreintes"
+    },
+    {
+     "mot": "Alphonse Bertillon les compare à",
+     "type": "mot",
+     "etiquette": "Il compare à ses fichiers",
+     "texte": "Alphonse Bertillon"
+    },
+    {
+     "mot": "Or Peruggia est dans ces",
+     "type": "D4",
+     "titre": "Les fichiers de la police",
+     "objets": [
+      {
+       "icone": "document",
+       "nom": "Une fiche",
+       "date": "Peruggia, depuis 1909"
+      },
+      {
+       "icone": "loupe",
+       "nom": "Des empreintes",
+       "date": "cadre et vitre"
+      }
+     ]
+    },
+    {
+     "mot": "Bertillon ne trouve rien.",
+     "type": "mot",
+     "etiquette": "Bertillon",
+     "texte": "Aucun rapprochement",
+     "note": "le classement de l'époque",
+     "rouge": true
+    },
+    {
+     "mot": "Mais le résultat est le",
+     "type": "C3",
+     "phrase": "La bonne fiche est dans le bon tiroir, et personne ne la trouve."
+    },
+    {
+     "mot": "Pendant ce temps, l'enquête trouve",
+     "type": "mot",
+     "etiquette": "Pendant ce temps",
+     "texte": "D'autres coupables",
+     "note": "beaucoup plus célèbres"
+    },
+    {
+     "mot": "Un aventurier belge, Géry Pieret,",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Géry Pieret",
+     "statut": "aventurier belge, ancien secrétaire d'Apollinaire"
+    },
+    {
+     "mot": "de petites statuettes au Louvre.",
+     "type": "mot",
+     "etiquette": "Quelques années plus tôt",
+     "texte": "Des statuettes",
+     "note": "volées au Louvre"
+    },
+    {
+     "mot": "Fin août 1911, Pieret va",
+     "type": "D3",
+     "icone": "document",
+     "legende": "il se vante auprès d'un journal"
+    },
+    {
+     "mot": "Pieret a même remis une",
+     "type": "D4",
+     "titre": "Rendue au musée",
+     "objets": [
+      {
+       "icone": "personne",
+       "nom": "Une statuette",
+       "date": "remise au journal"
+      },
+      {
+       "icone": "colonnes",
+       "nom": "Le Louvre",
+       "date": "la récupère"
+      }
+     ]
+    },
+    {
+     "mot": "Le 7 septembre, sur ordre",
+     "type": "heure",
+     "heure": "7.09",
+     "date": "7 septembre 1911",
+     "lieu": "sur ordre du juge d'instruction"
+    },
+    {
+     "mot": "Apollinaire est arrêté. Il passe",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 2,
+     "etiquette": "Apollinaire et Picasso",
+     "statut": "soupçonnés, puis mis hors de cause"
+    },
+    {
+     "mot": "plusieurs jours en prison, à",
+     "type": "D3",
+     "icone": "grille",
+     "legende": "plusieurs jours à la Santé"
+    },
+    {
+     "mot": "Ils seront mis hors de",
+     "type": "mot",
+     "etiquette": "Apollinaire et Picasso",
+     "texte": "Hors de cause",
+     "note": "aucun lien avec la Joconde",
+     "rouge": true
+    },
+    {
+     "mot": "la police française tient un",
+     "type": "D4",
+     "titre": "La police tient",
+     "objets": [
+      {
+       "icone": "document",
+       "nom": "Un des plus grands poètes",
+       "date": "du siècle"
+      },
+      {
+       "icone": "tableau",
+       "nom": "Un des plus grands peintres",
+       "date": "du siècle"
+      }
+     ]
+    },
+    {
+     "mot": "29 août, le Louvre a",
+     "type": "heure",
+     "heure": "29.08",
+     "date": "29 août 1911",
+     "lieu": "le Louvre rouvre"
+    },
+    {
+     "mot": "Les visiteurs se pressent au",
+     "type": "D3",
+     "icone": "oeil",
+     "legende": "pour regarder quoi ?"
+    },
+    {
+     "mot": "Des milliers de gens viennent",
+     "type": "mot",
+     "etiquette": "Ils viennent voir",
+     "texte": "Un mur vide",
+     "note": "des milliers de gens",
+     "rouge": true
+    },
+    {
+     "mot": "Le mur vide devient une",
+     "type": "photo",
+     "img": "images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg",
+     "legende": "Le cadre vide",
+     "date": "caricature d'époque",
+     "c2": true
+    },
+    {
+     "mot": "Dans une chambre du dixième",
+     "type": "D4",
+     "titre": "Dixième arrondissement",
+     "objets": [
+      {
+       "icone": "coffre",
+       "nom": "Une malle",
+       "date": "à double fond"
+      },
+      {
+       "icone": "tableau",
+       "nom": "La Joconde",
+       "date": "plus de deux ans"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Florence, décembre 1913",
+   "note": "« Léonard »",
+   "humeur": "ironie",
+   "plans": [
+    {
+     "mot": "Il écrit à un antiquaire",
+     "type": "D3",
+     "icone": "lettre",
+     "legende": "à un antiquaire de Florence"
+    },
+    {
+     "mot": "Il signe sa lettre d'un",
+     "type": "mot",
+     "etiquette": "Signature de la lettre",
+     "texte": "« Léonard »",
+     "note": "un nom modeste"
+    },
+    {
+     "mot": "Son prix : cinq cent",
+     "type": "chiffre",
+     "valeur": 500000,
+     "unite": "lires",
+     "legende": "le prix demandé"
+    },
+    {
+     "mot": "Geri prévient aussitôt Giovanni Poggi,",
+     "type": "mot",
+     "etiquette": "Alfredo Geri prévient",
+     "texte": "Giovanni Poggi",
+     "note": "directeur des Offices"
+    },
+    {
+     "mot": "Poggi lui conseille de continuer",
+     "type": "D3",
+     "icone": "oeil",
+     "legende": "continuer à jouer le jeu"
+    },
+    {
+     "mot": "À la mi-décembre 1913, Peruggia",
+     "type": "D6",
+     "titre": "Mi-décembre 1913",
+     "centre": [
+      6.8,
+      46.4
+     ],
+     "zoom": 4800,
+     "pays": [
+      "France",
+      "Italy",
+      "Switzerland"
+     ],
+     "points": [
+      {
+       "lon": 2.3522,
+       "lat": 48.8566,
+       "l": "Paris",
+       "g": true
+      },
+      {
+       "lon": 11.2558,
+       "lat": 43.7696,
+       "l": "Florence",
+       "rouge": true
+      }
+     ],
+     "trajet": true,
+     "c4": {
+      "x": 50,
+      "y": 50
+     }
+    },
+    {
+     "mot": "Il prend une chambre à",
+     "type": "mot",
+     "etiquette": "Florence",
+     "texte": "Hôtel Tripoli",
+     "note": "une chambre"
+    },
+    {
+     "mot": "Il montre le tableau à",
+     "type": "D2",
+     "titre": "Florence, décembre 1913",
+     "blocs": [
+      {
+       "t": "Hôtel Tripoli",
+       "s": "il montre le tableau",
+       "i": "tableau"
+      },
+      {
+       "t": "Les Offices",
+       "s": "Poggi l'examine",
+       "i": "loupe"
+      },
+      {
+       "t": "L'hôtel",
+       "s": "la police vient le chercher",
+       "i": "menottes"
+      }
+     ]
+    },
+    {
+     "mot": "Ensuite, la police vient chercher",
+     "type": "photo",
+     "img": "images/traitees/excelsior-vincenzo-peruggia-vol-de-la-joconde-mona.jpg",
+     "legende": "Vincenzo Peruggia",
+     "date": "à la une de la presse d'époque",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Imaginez la scène, sans rien",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 2,
+     "etiquette": "Deux spécialistes florentins",
+     "statut": "Geri et Poggi"
+    },
+    {
+     "mot": "Le tableau le plus recherché",
+     "type": "D3",
+     "icone": "tableau",
+     "legende": "le plus recherché du monde"
+    },
+    {
+     "mot": "C'est la vraie Joconde.",
+     "type": "mot",
+     "etiquette": "Expertise",
+     "texte": "La vraie Joconde",
+     "rouge": true
+    },
+    {
+     "mot": "Il est un patriote.",
+     "type": "mot",
+     "etiquette": "Sa version",
+     "texte": "Un patriote",
+     "note": "rendre le tableau à l'Italie"
+    },
+    {
+     "mot": "Petit problème : Napoléon ne",
+     "type": "D3",
+     "icone": "couronne",
+     "legende": "Napoléon ne l'a jamais volé"
+    },
+    {
+     "mot": "L'homme qui l'a apporté en",
+     "type": "mot",
+     "etiquette": "Prénom emprunté",
+     "texte": "Léonard",
+     "note": "celui qui l'a apporté en France"
+    },
+    {
+     "mot": "Autre petit problème : un patriote",
+     "type": "chiffre",
+     "valeur": 500000,
+     "unite": "lires",
+     "legende": "un patriote ne demande pas ça"
+    },
+    {
+     "mot": "Au procès, l'accusation soutient qu'il",
+     "type": "mot",
+     "etiquette": "Selon l'accusation",
+     "texte": "Il voulait vendre"
+    },
+    {
+     "mot": "Avant de rentrer à Paris,",
+     "type": "D6",
+     "titre": "Avant le retour",
+     "centre": [
+      10.9,
+      43.7
+     ],
+     "zoom": 6000,
+     "pays": [
+      "Italy"
+     ],
+     "points": [
+      {
+       "lon": 11.2558,
+       "lat": 43.7696,
+       "l": "Florence — Offices"
+      },
+      {
+       "lon": 12.4964,
+       "lat": 41.9028,
+       "l": "Rome — Farnèse, Borghèse"
+      },
+      {
+       "lon": 9.19,
+       "lat": 45.4642,
+       "l": "Milan — Brera",
+       "rouge": true,
+       "g": true
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "Partout, des foules.",
+     "type": "mot",
+     "etiquette": "Florence, Rome, Milan",
+     "texte": "Des foules"
+    },
+    {
+     "mot": "Sauf que lui, il le",
+     "type": "C3",
+     "phrase": "Sauf que lui, il le regarde depuis une cellule."
+    },
+    {
+     "mot": "4 janvier 1914, elle retrouve",
+     "type": "heure",
+     "heure": "04.01",
+     "date": "4 janvier 1914",
+     "lieu": "retour au Louvre"
+    },
+    {
+     "mot": "procès de Peruggia s'ouvre à",
+     "type": "frise",
+     "titre": "Procès de Peruggia",
+     "evts": [
+      {
+       "t": "4 juin 1914",
+       "l": "ouverture, à Florence"
+      },
+      {
+       "t": "5 juin 1914",
+       "l": "verdict"
+      },
+      {
+       "t": "fin juillet 1914",
+       "l": "appel"
+      }
+     ]
+    },
+    {
+     "mot": "Le lendemain, 5 juin, le",
+     "type": "D5",
+     "source": "Tribunal de Florence, 5 juin 1914",
+     "citation": "Un an et quinze jours de prison, avec circonstances atténuantes.",
+     "surligne": "Un an et quinze jours",
+     "reference": "peine prononcée en première instance",
+     "resume": true
+    },
+    {
+     "mot": "Le tribunal ne le traite",
+     "type": "mot",
+     "etiquette": "Le tribunal",
+     "texte": "Ni héros, ni grand criminel"
+    },
+    {
+     "mot": "En appel, fin juillet 1914,",
+     "type": "chiffre",
+     "valeur": 7,
+     "unite": "mois",
+     "legende": "en appel, fin juillet 1914",
+     "prefixe": "≈ "
+    },
+    {
+     "mot": "Comme il a déjà passé",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "il sort aussitôt"
+    },
+    {
+     "mot": "Pendant la Première Guerre mondiale,",
+     "type": "mot",
+     "etiquette": "Première Guerre mondiale",
+     "texte": "Armée italienne"
+    },
+    {
+     "mot": "revient en France, le pays",
+     "type": "heure",
+     "heure": "1925",
+     "date": "Retour en France",
+     "lieu": "il y meurt"
+    }
+   ]
+  },
+  {
+   "titre": "La star du Louvre",
+   "note": "1932",
+   "humeur": "ironie",
+   "plans": [
+    {
+     "mot": "publie une tout autre histoire.",
+     "type": "heure",
+     "heure": "1932",
+     "date": "Vingt ans après le vol",
+     "lieu": "un journaliste américain"
+    },
+    {
+     "mot": "Un mystérieux « marquis de",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "« Marquis de Valfierno »",
+     "statut": "récit de 1932 : rien ne l'étaye"
+    },
+    {
+     "mot": "pour vendre six fausses Joconde",
+     "type": "D4",
+     "titre": "Selon ce récit",
+     "objets": [
+      {
+       "icone": "tableau",
+       "nom": "6 fausses Joconde"
+      },
+      {
+       "icone": "personne",
+       "nom": "6 collectionneurs",
+       "date": "américains"
+      }
+     ]
+    },
+    {
+     "mot": "Rien ne l'étaye.",
+     "type": "mot",
+     "etiquette": "Le magazine, en 2013",
+     "texte": "Rien ne l'étaye",
+     "rouge": true
+    },
+    {
+     "mot": "Mais l'histoire était trop belle",
+     "type": "D3",
+     "icone": "document",
+     "legende": "on la raconte encore"
+    },
+    {
+     "mot": "Un ancien vitrier, une blouse,",
+     "type": "D4",
+     "titre": "La vraie histoire",
+     "objets": [
+      {
+       "icone": "grille",
+       "nom": "Un ancien vitrier"
+      },
+      {
+       "icone": "gilet",
+       "nom": "Une blouse"
+      },
+      {
+       "icone": "calendrier",
+       "nom": "Un lundi"
+      },
+      {
+       "icone": "porte",
+       "nom": "Un plombier",
+       "date": "serviable"
+      }
+     ]
+    },
+    {
+     "mot": "une porte qu'un collègue lui",
+     "type": "D3",
+     "icone": "porte",
+     "legende": "ouverte sans poser de question"
+    },
+    {
+     "mot": "Son plan avait un défaut",
+     "type": "mot",
+     "etiquette": "Son plan",
+     "texte": "Un défaut de taille",
+     "note": "rien à en faire"
+    },
+    {
+     "mot": "on ne peut ni l'accrocher,",
+     "type": "D2",
+     "titre": "Que faire du tableau ?",
+     "blocs": [
+      {
+       "t": "L'accrocher",
+       "s": "non",
+       "i": "tableau"
+      },
+      {
+       "t": "Le montrer",
+       "s": "non",
+       "i": "oeil"
+      },
+      {
+       "t": "Le vendre",
+       "s": "pas sans se faire prendre",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "Peruggia l'a gardé deux ans",
+     "type": "chiffre",
+     "valeur": 2,
+     "unite": "ans",
+     "legende": "dans une malle"
+    },
+    {
+     "mot": "puis il l'a proposé à",
+     "type": "D3",
+     "icone": "lettre",
+     "legende": "un antiquaire prévient un musée"
+    },
+    {
+     "mot": "Elle avait ses empreintes. Elle",
+     "type": "D4",
+     "titre": "La police avait",
+     "objets": [
+      {
+       "icone": "loupe",
+       "nom": "Ses empreintes"
+      },
+      {
+       "icone": "camera",
+       "nom": "Sa photo",
+       "date": "1909"
+      },
+      {
+       "icone": "document",
+       "nom": "Son nom",
+       "date": "dans ses fichiers"
+      }
+     ]
+    },
+    {
+     "mot": "Elle ne l'a jamais trouvé.",
+     "type": "mot",
+     "etiquette": "La police",
+     "texte": "Jamais trouvé",
+     "rouge": true
+    },
+    {
+     "mot": "Quant à Peruggia, il a",
+     "type": "photo",
+     "img": "images/traitees/excelsior-vincenzo-peruggia-vol-de-la-joconde-mona.jpg",
+     "legende": "Vincenzo Peruggia",
+     "date": "à la une de la presse d'époque",
+     "mouvement": "arriere"
+    },
+    {
+     "mot": "Il voulait l'enlever au Louvre.",
+     "type": "C3",
+     "phrase": "Il voulait l'enlever au Louvre. Il en a fait la star du Louvre."
+    },
+    {
+     "mot": "Pendant deux ans, le monde",
+     "type": "photo",
+     "img": "images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg",
+     "legende": "Le cadre vide",
+     "date": "caricature d'époque",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Le Louvre n'avait jamais eu",
+     "type": "mot",
+     "etiquette": "Le Louvre",
+     "texte": "Campagne de publicité",
+     "note": "jamais meilleure"
+    },
+    {
+     "mot": "Cent quatorze ans plus tard,",
+     "type": "chiffre",
+     "valeur": 114,
+     "unite": "ans",
+     "legende": "plus tard"
+    },
+    {
+     "mot": "le Louvre est de nouveau",
+     "type": "heure",
+     "heure": "2025",
+     "date": "19 octobre 2025",
+     "lieu": "le Louvre de nouveau cambriolé"
+    }
+   ]
+  }
+ ],
+ "short": {
+  "humeur": "tension",
+  "plans": [
+   {
+    "mot": "Et si la Joconde",
+    "type": "photo",
+    "img": "images/traitees/ane-a-la-tiare-et-au-cadre-vide-de-la-joconde-au-c.jpg",
+    "legende": "Le cadre vide",
+    "date": "caricature d'époque",
+    "mouvement": "avant"
+   },
+   {
+    "mot": "Lundi 21 août 1911.",
+    "type": "heure",
+    "heure": "21.08",
+    "date": "Lundi 21 août 1911",
+    "lieu": "Louvre fermé au public"
+   },
+   {
+    "mot": "Un homme en blouse blanche",
+    "type": "D3",
+    "icone": "tableau",
+    "legende": "décrochée du mur"
+   },
+   {
+    "mot": "Il s'appelle Vincenzo Peruggia.",
+    "type": "photo",
+    "img": "images/traitees/excelsior-vincenzo-peruggia-vol-de-la-joconde-mona.jpg",
+    "legende": "Vincenzo Peruggia",
+    "date": "à la une de la presse d'époque",
+    "mise": "tirage"
+   },
+   {
+    "mot": "pour mettre les tableaux sous",
+    "type": "mot",
+    "etiquette": "Son ancien travail",
+    "texte": "Sous verre",
+    "note": "dont celui-là"
+   },
+   {
+    "mot": "Dans un escalier de service,",
+    "type": "D4",
+    "titre": "Escalier de service",
+    "objets": [
+     {
+      "icone": "tableau",
+      "nom": "Le cadre",
+      "date": "laissé"
+     },
+     {
+      "icone": "grille",
+      "nom": "La vitre",
+      "date": "laissée"
+     }
+    ]
+   },
+   {
+    "mot": "En bas, une porte est",
+    "type": "mot",
+    "etiquette": "En bas",
+    "texte": "Une porte fermée",
+    "rouge": true
+   },
+   {
+    "mot": "Un plombier du musée le",
+    "type": "C1",
+    "pose": "debout",
+    "nombre": 1,
+    "etiquette": "Un plombier du musée",
+    "statut": "il le prend pour un collègue"
+   },
+   {
+    "mot": "et lui ouvre. Personne ne",
+    "type": "D3",
+    "icone": "cadenas",
+    "legende": "la porte s'ouvre"
+   },
+   {
+    "mot": "Et encore : on croit",
+    "type": "mot",
+    "etiquette": "Le lendemain",
+    "texte": "Les photographes ?",
+    "note": "croit-on"
+   },
+   {
+    "mot": "La police va arrêter un",
+    "type": "C1",
+    "pose": "buste",
+    "nombre": 2,
+    "etiquette": "Apollinaire et Picasso",
+    "statut": "soupçonnés, puis mis hors de cause"
+   },
+   {
+    "mot": "des milliers de visiteurs viennent",
+    "type": "mot",
+    "etiquette": "Des milliers de visiteurs",
+    "texte": "Un mur vide",
+    "rouge": true
+   },
+   {
+    "mot": "Le tableau, lui, est dans",
+    "type": "chiffre",
+    "valeur": 2,
+    "unite": "ans",
+    "legende": "dans une malle"
+   }
+  ]
+ }
+}

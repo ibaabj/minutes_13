@@ -1,0 +1,90 @@
+{
+ "fps": 30,
+ "total": 25931,
+ "duree_s": 864.381,
+ "source": "estimation",
+ "taille": "1920x1080",
+ "scenes": [
+  {
+   "nom": "intro",
+   "fichier": "scenes/intro.html",
+   "de": 0,
+   "a": 90,
+   "chapitre": null,
+   "titre": null,
+   "debut_s": 0
+  },
+  {
+   "nom": "ch1",
+   "fichier": "scenes/ch1.html",
+   "de": 90,
+   "a": 2173,
+   "chapitre": 1,
+   "titre": "Un milliard en une nuit",
+   "debut_s": 3
+  },
+  {
+   "nom": "ch2",
+   "fichier": "scenes/ch2.html",
+   "de": 2173,
+   "a": 4674,
+   "chapitre": 2,
+   "titre": "Le compte de New York",
+   "debut_s": 72.43
+  },
+  {
+   "nom": "ch3",
+   "fichier": "scenes/ch3.html",
+   "de": 4674,
+   "a": 7935,
+   "chapitre": 3,
+   "titre": "Un an de préparation",
+   "debut_s": 155.8
+  },
+  {
+   "nom": "ch4",
+   "fichier": "scenes/ch4.html",
+   "de": 7935,
+   "a": 11956,
+   "chapitre": 4,
+   "titre": "La nuit du casse",
+   "debut_s": 264.5
+  },
+  {
+   "nom": "ch5",
+   "fichier": "scenes/ch5.html",
+   "de": 11956,
+   "a": 17053,
+   "chapitre": 5,
+   "titre": "Le week-end",
+   "debut_s": 398.53
+  },
+  {
+   "nom": "ch6",
+   "fichier": "scenes/ch6.html",
+   "de": 17053,
+   "a": 22967,
+   "chapitre": 6,
+   "titre": "Qui a fait ça ?",
+   "debut_s": 568.43
+  },
+  {
+   "nom": "ch7",
+   "fichier": "scenes/ch7.html",
+   "de": 22967,
+   "a": 25726,
+   "chapitre": 7,
+   "titre": "Les comptes",
+   "debut_s": 765.57
+  },
+  {
+   "nom": "fin",
+   "fichier": "scenes/fin.html",
+   "de": 25726,
+   "a": 25931,
+   "chapitre": null,
+   "titre": null,
+   "debut_s": 857.53
+  }
+ ]
+}

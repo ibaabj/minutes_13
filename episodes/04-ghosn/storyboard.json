@@ -1,0 +1,1779 @@
+{
+ "episode": 4,
+ "titre": "Carlos Ghosn, l'évasion dans une caisse",
+ "rubrique": "Évasions",
+ "_aide": "Chaque plan commence sur le mot « mot » (copié du script). Médias relatifs à medias/. Types : voir motion-studio/gabarits.js. Les chiffres affichés viennent tous du script (donc de faits.md).",
+ "chapitres": [
+  {
+   "titre": "Beyrouth, 30 décembre",
+   "note": "30.12.2019",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "À bord, un homme que",
+     "type": "D6",
+     "titre": "30 décembre 2019",
+     "centre": [
+      87.6,
+      36
+     ],
+     "zoom": 700,
+     "points": [
+      {
+       "lon": 139.7671,
+       "lat": 35.6812,
+       "l": "Tokyo"
+      },
+      {
+       "lon": 35.5018,
+       "lat": 33.8938,
+       "l": "Beyrouth",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Un homme qui n'a pas",
+     "type": "mot",
+     "etiquette": "Liberté sous caution",
+     "texte": "Interdit de sortie",
+     "note": "pas le droit de quitter le pays"
+    },
+    {
+     "mot": "Dont les passeports sont gardés",
+     "type": "D3",
+     "icone": "document",
+     "legende": "passeports gardés par ses avocats"
+    },
+    {
+     "mot": "Et dont les entrées du",
+     "type": "D3",
+     "icone": "camera",
+     "legende": "entrées du domicile surveillées"
+    },
+    {
+     "mot": "Cet homme, c'est Carlos Ghosn",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Carlos Ghosn",
+     "statut": "jamais jugé au Japon — présumé innocent"
+    },
+    {
+     "mot": "Un an plus tôt, il",
+     "type": "mot",
+     "etiquette": "Un an plus tôt",
+     "texte": "Renault, Nissan, Mitsubishi",
+     "note": "l'un des patrons les plus célèbres"
+    },
+    {
+     "mot": "Le lendemain, il publie un",
+     "type": "D5",
+     "source": "Communiqué de Carlos Ghosn, Beyrouth",
+     "citation": "l'injustice et la persécution politique",
+     "surligne": "la persécution politique",
+     "reference": "le lendemain de son arrivée"
+    },
+    {
+     "mot": "Comment un homme aussi surveillé",
+     "type": "D3",
+     "icone": "avion",
+     "legende": "changer de continent"
+    },
+    {
+     "mot": "Selon la justice japonaise, la",
+     "type": "photo",
+     "img": "images/traitees/road-cases-for-backstage.jpg",
+     "legende": "Caisses de matériel audio",
+     "date": "illustration : caisses de tournée",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "Une caisse de matériel audio",
+     "type": "C3",
+     "phrase": "Une caisse de matériel audio."
+    },
+    {
+     "mot": "Ici Minutes 13",
+     "type": "mot",
+     "etiquette": "Minutes 13 — dossier n° 04",
+     "texte": "L'évasion de Carlos Ghosn",
+     "rouge": true
+    },
+    {
+     "mot": "Avec une précision qui compte",
+     "type": "D3",
+     "icone": "balance",
+     "legende": "jamais jugé au Japon"
+    },
+    {
+     "mot": "Il est présumé innocent. Mais",
+     "type": "mot",
+     "etiquette": "Carlos Ghosn",
+     "texte": "Présumé innocent",
+     "note": "il conteste tout"
+    },
+    {
+     "mot": "ceux qui l'ont aidé à",
+     "type": "D3",
+     "icone": "menottes",
+     "legende": "eux, ont été jugés"
+    }
+   ]
+  },
+  {
+   "titre": "Le cost killer",
+   "note": "1999",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "à Porto Velho, au Brésil",
+     "type": "heure",
+     "heure": "1954",
+     "date": "9 mars 1954",
+     "lieu": "Porto Velho, Brésil"
+    },
+    {
+     "mot": "Il grandit au Liban. Puis",
+     "type": "D6",
+     "titre": "Brésil, Liban, France",
+     "centre": [
+      -14,
+      22
+     ],
+     "zoom": 600,
+     "points": [
+      {
+       "lon": -63.9004,
+       "lat": -8.7612,
+       "l": "Porto Velho"
+      },
+      {
+       "lon": 35.5018,
+       "lat": 33.8938,
+       "l": "Liban"
+      },
+      {
+       "lon": 2.3522,
+       "lat": 48.8566,
+       "l": "Paris",
+       "g": true
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "l'École polytechnique, puis l'École des",
+     "type": "frise",
+     "titre": "Études à Paris",
+     "evts": [
+      {
+       "t": "Paris",
+       "l": "École polytechnique"
+      },
+      {
+       "t": "puis",
+       "l": "École des mines"
+      }
+     ]
+    },
+    {
+     "mot": "Il a trois nationalités",
+     "type": "mot",
+     "etiquette": "Nationalités",
+     "texte": "Trois",
+     "note": "brésilienne, libanaise, française"
+    },
+    {
+     "mot": "En 1999, Renault prend le",
+     "type": "heure",
+     "heure": "1999",
+     "date": "Renault prend le contrôle de Nissan",
+     "lieu": "Nissan en grande difficulté"
+    },
+    {
+     "mot": "Ghosn, numéro deux de Renault",
+     "type": "D3",
+     "icone": "avion",
+     "legende": "envoyé au Japon"
+    },
+    {
+     "mot": "En octobre 1999, il présente",
+     "type": "chiffre",
+     "valeur": 5,
+     "unite": "usines fermées",
+     "legende": "plan de relance, octobre 1999"
+    },
+    {
+     "mot": "Vingt et un mille emplois",
+     "type": "chiffre",
+     "valeur": 21000,
+     "unite": "emplois supprimés",
+     "legende": "plan de relance"
+    },
+    {
+     "mot": "On le surnomme le cost",
+     "type": "mot",
+     "etiquette": "Surnom",
+     "texte": "« Cost killer »",
+     "note": "le tueur de coûts",
+     "rouge": true
+    },
+    {
+     "mot": "Et ça marche en 2003",
+     "type": "heure",
+     "heure": "2003",
+     "date": "Nissan",
+     "lieu": "parmi les plus rentables du monde"
+    },
+    {
+     "mot": "Au Japon, Ghosn devient une",
+     "type": "photo",
+     "img": "images/traitees/iss023-e-11255-view-of-earth.jpg",
+     "legende": "Japon",
+     "date": "vue de l'espace (NASA)",
+     "mouvement": "droite"
+    },
+    {
+     "mot": "En 2001, on lui consacre",
+     "type": "mot",
+     "etiquette": "Au Japon, 2001",
+     "texte": "Série de mangas",
+     "note": "une célébrité"
+    },
+    {
+     "mot": "En 2018, il est à",
+     "type": "D2",
+     "titre": "2018 : un seul homme",
+     "blocs": [
+      {
+       "t": "Renault",
+       "s": "PDG",
+       "i": "usine"
+      },
+      {
+       "t": "Nissan",
+       "s": "président",
+       "i": "usine"
+      },
+      {
+       "t": "Mitsubishi Motors",
+       "s": "président",
+       "i": "usine"
+      }
+     ]
+    },
+    {
+     "mot": "Et c'est justement la façon",
+     "type": "D3",
+     "icone": "billets",
+     "legende": "la façon dont il était payé"
+    },
+    {
+     "mot": "Le 19 novembre 2018, vers",
+     "type": "heure",
+     "heure": "16 h 35",
+     "date": "19 novembre 2018",
+     "lieu": "aéroport de Haneda, Tokyo"
+    },
+    {
+     "mot": "Les procureurs l'attendent. Il est",
+     "type": "D6",
+     "titre": "19 novembre 2018",
+     "centre": [
+      139.8,
+      35.55
+     ],
+     "zoom": 25000,
+     "points": [
+      {
+       "lon": 139.7798,
+       "lat": 35.5494,
+       "l": "Haneda",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "avec Greg Kelly, un administrateur",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Greg Kelly",
+     "statut": "administrateur américain de Nissan, arrêté avec lui"
+    },
+    {
+     "mot": "Dans la semaine, Nissan et",
+     "type": "mot",
+     "etiquette": "Dans la semaine",
+     "texte": "Présidence retirée",
+     "note": "Nissan et Mitsubishi"
+    },
+    {
+     "mot": "Il est inculpé quatre fois",
+     "type": "D2",
+     "titre": "Quatre inculpations, selon l'accusation",
+     "blocs": [
+      {
+       "t": "Rémunération",
+       "s": "sous-déclarée",
+       "i": "document"
+      },
+      {
+       "t": "Rémunération",
+       "s": "sous-déclarée",
+       "i": "document"
+      },
+      {
+       "t": "Abus de confiance",
+       "s": "pertes personnelles",
+       "i": "balance"
+      },
+      {
+       "t": "Abus de confiance",
+       "s": "distributeur à Oman",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "et détourné des paiements faits",
+     "type": "D6",
+     "titre": "Un distributeur à Oman",
+     "centre": [
+      56.5,
+      21.5
+     ],
+     "zoom": 3500,
+     "points": [
+      {
+       "lon": 57.5,
+       "lat": 22.2,
+       "l": "Oman",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "À chaque nouvelle inculpation, une",
+     "type": "frise",
+     "titre": "Nouvelles arrestations",
+     "evts": [
+      {
+       "t": "10 déc.",
+       "l": "nouvelle arrestation"
+      },
+      {
+       "t": "21 déc.",
+       "l": "nouvelle arrestation"
+      },
+      {
+       "t": "4 avril 2019",
+       "l": "nouvelle arrestation"
+      }
+     ]
+    },
+    {
+     "mot": "Carlos Ghosn nie tout. Il",
+     "type": "C3",
+     "phrase": "Carlos Ghosn nie tout."
+    },
+    {
+     "mot": "Aux États-Unis, la SEC, le",
+     "type": "mot",
+     "etiquette": "États-Unis",
+     "texte": "La SEC",
+     "note": "le gendarme de la Bourse"
+    },
+    {
+     "mot": "En septembre 2019, elle conclut",
+     "type": "D5",
+     "resume": true,
+     "source": "SEC, septembre 2019",
+     "citation": "sans qu'aucun d'eux ne reconnaisse ni ne conteste les faits",
+     "surligne": "ni ne conteste",
+     "reference": "accord avec Nissan, Ghosn et Kelly"
+    },
+    {
+     "mot": "Selon la SEC, plus de",
+     "type": "chiffre",
+     "valeur": 140,
+     "prefixe": "+ de ",
+     "unite": "millions de dollars",
+     "legende": "non déclarés aux investisseurs, selon la SEC"
+    },
+    {
+     "mot": "Des sommes qui n'ont jamais",
+     "type": "D3",
+     "icone": "piece",
+     "legende": "jamais versées"
+    },
+    {
+     "mot": "Ghosn paie un million de",
+     "type": "chiffre",
+     "valeur": 1,
+     "unite": "million de dollars",
+     "legende": "payé par Ghosn à la SEC"
+    },
+    {
+     "mot": "ne pourra plus diriger de",
+     "type": "mot",
+     "etiquette": "Interdiction",
+     "texte": "10 ans",
+     "note": "pas de société cotée aux États-Unis"
+    },
+    {
+     "mot": "Nissan paie quinze millions. Kelly",
+     "type": "chiffre",
+     "valeur": 15,
+     "unite": "millions de dollars",
+     "legende": "payés par Nissan — Kelly : 100 000 $"
+    }
+   ]
+  },
+  {
+   "titre": "Sous caution",
+   "note": "108 jours",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "jours en détention, en deux",
+     "type": "chiffre",
+     "valeur": 130,
+     "prefixe": "≈ ",
+     "unite": "jours",
+     "legende": "en détention, en deux fois"
+    },
+    {
+     "mot": "au centre de détention de",
+     "type": "photo",
+     "img": "images/traitees/tokyo-detention-house-jan-7-2020-various.jpg",
+     "legende": "Centre de détention de Tokyo",
+     "date": "Kosuge, Katsushika",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "dans le quartier de Kosuge",
+     "type": "photo",
+     "img": "images/traitees/tokyo-detention-center-1989-air.jpg",
+     "mise": "tirage",
+     "legende": "Kosuge, Katsushika",
+     "date": "vue aérienne d'archive"
+    },
+    {
+     "mot": "Le système japonais a ses",
+     "type": "D2",
+     "titre": "Le système japonais",
+     "blocs": [
+      {
+       "t": "Avocat",
+       "s": "absent des interrogatoires",
+       "i": "porte"
+      },
+      {
+       "t": "Interrogatoires",
+       "s": "sans avocat",
+       "i": "chrono"
+      }
+     ]
+    },
+    {
+     "mot": "il est interrogé en moyenne",
+     "type": "chiffre",
+     "valeur": 7,
+     "unite": "heures par jour",
+     "legende": "en moyenne, selon son avocat"
+    },
+    {
+     "mot": "Les autorités répondent que les",
+     "type": "D3",
+     "icone": "camera",
+     "legende": "interrogatoires filmés, selon les autorités"
+    },
+    {
+     "mot": "Au Japon, plus de quatre-vingt-dix-neuf",
+     "type": "chiffre",
+     "valeur": 99,
+     "prefixe": "+ de ",
+     "unite": "%",
+     "legende": "des procès pénaux finissent par une condamnation"
+    },
+    {
+     "mot": "En partie, selon les spécialistes",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "les dossiers qu'ils pensent gagner"
+    },
+    {
+     "mot": "Ghosn, lui, répète qu'il n'aura",
+     "type": "mot",
+     "etiquette": "Selon Ghosn",
+     "texte": "Pas de procès équitable",
+     "note": "il le répète"
+    },
+    {
+     "mot": "Le 6 mars 2019, après",
+     "type": "heure",
+     "heure": "108 jours",
+     "date": "6 mars 2019",
+     "lieu": "sortie sous caution"
+    },
+    {
+     "mot": "Et sa sortie fait le",
+     "type": "photo",
+     "img": "images/traitees/tokyo-detention-house-jan-7-2020-various.jpg",
+     "mise": "tirage",
+     "legende": "La sortie",
+     "date": "centre de détention de Tokyo"
+    },
+    {
+     "mot": "Casquette bleu clair, masque chirurgical",
+     "type": "D4",
+     "titre": "Le déguisement, 6 mars 2019",
+     "objets": [
+      {
+       "icone": "casque",
+       "nom": "Casquette",
+       "date": "bleu clair"
+      },
+      {
+       "icone": "oeil",
+       "nom": "Masque, lunettes",
+       "date": "masque chirurgical"
+      },
+      {
+       "icone": "gilet",
+       "nom": "Gilet",
+       "date": "de travail"
+      },
+      {
+       "icone": "camion",
+       "nom": "Camionnette",
+       "date": "pour repartir"
+      }
+     ]
+    },
+    {
+     "mot": "C'est son avocat, Takashi Takano",
+     "type": "mot",
+     "etiquette": "L'idée de son avocat",
+     "texte": "Takashi Takano",
+     "note": "pour échapper aux journalistes"
+    },
+    {
+     "mot": "Deux jours plus tard, il",
+     "type": "D3",
+     "icone": "lettre",
+     "legende": "deux jours plus tard : des excuses"
+    },
+    {
+     "mot": "Retiens quand même cette image",
+     "type": "D3",
+     "icone": "porte",
+     "legende": "sortir d'un bâtiment sous un déguisement"
+    },
+    {
+     "mot": "Ce ne sera pas la",
+     "type": "C3",
+     "phrase": "Ce ne sera pas la dernière fois."
+    },
+    {
+     "mot": "En avril 2019, il est",
+     "type": "heure",
+     "heure": "Avril 2019",
+     "date": "avril 2019",
+     "lieu": "arrêté de nouveau, puis libéré"
+    },
+    {
+     "mot": "Sa caution atteint au total",
+     "type": "chiffre",
+     "valeur": 1.5,
+     "dec": 1,
+     "unite": "milliard de yens",
+     "legende": "caution, au total"
+    },
+    {
+     "mot": "Les conditions sont strictes. Interdiction",
+     "type": "D4",
+     "titre": "Conditions de la caution",
+     "objets": [
+      {
+       "icone": "drapeau",
+       "nom": "Le Japon",
+       "date": "interdiction d'en sortir"
+      },
+      {
+       "icone": "document",
+       "nom": "Passeports",
+       "date": "gardés par ses avocats"
+      },
+      {
+       "icone": "camera",
+       "nom": "Caméras",
+       "date": "entrées du domicile"
+      }
+     ]
+    },
+    {
+     "mot": "Et à partir d'avril, il",
+     "type": "D3",
+     "icone": "telephone",
+     "legende": "sa femme : pas sans l'autorisation du tribunal"
+    },
+    {
+     "mot": "Un détail, pourtant. Le tribunal",
+     "type": "mot",
+     "etiquette": "Un détail",
+     "texte": "Un passeport français",
+     "note": "gardé sur lui"
+    },
+    {
+     "mot": "Dans un étui fermé à",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "la clé : chez ses avocats"
+    },
+    {
+     "mot": "Pendant ce temps, selon les",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Peter Taylor",
+     "statut": "jeune Américain — condamné à Tokyo en 2021"
+    },
+    {
+     "mot": "se rend au Japon au",
+     "type": "chiffre",
+     "valeur": 3,
+     "prefixe": "au moins ",
+     "unite": "voyages",
+     "legende": "au Japon dès juillet 2019, selon les procureurs"
+    },
+    {
+     "mot": "Et il rencontre Ghosn au",
+     "type": "chiffre",
+     "valeur": 7,
+     "prefixe": "au moins ",
+     "unite": "rencontres",
+     "legende": "avec Ghosn, selon les procureurs"
+    },
+    {
+     "mot": "Son père s'appelle Michael Taylor",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Michael Taylor",
+     "statut": "ancien béret vert — condamné à Tokyo en 2021"
+    },
+    {
+     "mot": "Dans les années 1990, sa",
+     "type": "frise",
+     "titre": "Michael Taylor",
+     "evts": [
+      {
+       "t": "années 1980",
+       "l": "travaille au Liban"
+      },
+      {
+       "t": "années 1990",
+       "l": "enfants enlevés récupérés"
+      },
+      {
+       "t": "2008",
+       "l": "un journaliste libéré"
+      },
+      {
+       "t": "2013",
+       "l": "sort de prison, Utah"
+      }
+     ]
+    },
+    {
+     "mot": "En 2008, il a dirigé",
+     "type": "mot",
+     "etiquette": "2008",
+     "texte": "New York Times",
+     "note": "un journaliste libéré"
+    },
+    {
+     "mot": "Et il connaît bien le",
+     "type": "D3",
+     "icone": "drapeau",
+     "legende": "le Liban, années 1980"
+    },
+    {
+     "mot": "En 2013, il est sorti",
+     "type": "heure",
+     "heure": "2013",
+     "date": "prison de l'Utah",
+     "lieu": "fraude, contrat en Afghanistan"
+    },
+    {
+     "mot": "Quatorze mois derrière les barreaux",
+     "type": "chiffre",
+     "valeur": 14,
+     "unite": "mois",
+     "legende": "derrière les barreaux"
+    },
+    {
+     "mot": "Un homme qui connaît la",
+     "type": "D3",
+     "icone": "grille",
+     "legende": "la prison de l'intérieur"
+    }
+   ]
+  },
+  {
+   "titre": "Le 29 décembre",
+   "note": "29.12.2019",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "un jet privé venu de",
+     "type": "D3",
+     "icone": "avion",
+     "legende": "venu de Dubaï, selon les procureurs"
+    },
+    {
+     "mot": "à l'aéroport international du Kansai",
+     "type": "photo",
+     "img": "images/traitees/iss023-e-11255-view-of-earth.jpg",
+     "legende": "Région du Kansai",
+     "date": "vue de l'espace (NASA)",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "À bord, Michael Taylor et",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 2,
+     "etiquette": "Michael Taylor et un autre homme",
+     "statut": "se présentent comme des musiciens"
+    },
+    {
+     "mot": "Avec eux, deux grandes caisses",
+     "type": "D4",
+     "titre": "À bord du jet",
+     "objets": [
+      {
+       "icone": "coffre",
+       "nom": "Caisse noire n° 1",
+       "date": "matériel audio"
+      },
+      {
+       "icone": "coffre",
+       "nom": "Caisse noire n° 2",
+       "date": "matériel audio"
+      }
+     ]
+    },
+    {
+     "mot": "Vers quatorze heures trente, à",
+     "type": "heure",
+     "heure": "14 h 30",
+     "date": "Dimanche 29 décembre 2019",
+     "lieu": "Tokyo"
+    },
+    {
+     "mot": "Carlos Ghosn sort de chez",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 1,
+     "etiquette": "Carlos Ghosn",
+     "statut": "seul — accusé, présumé innocent"
+    },
+    {
+     "mot": "Il se rend dans un",
+     "type": "photo",
+     "img": "images/traitees/grand-hyatt-tokyo-20150429-001.jpg",
+     "legende": "Grand Hyatt Tokyo",
+     "date": "Roppongi",
+     "mouvement": "gauche"
+    },
+    {
+     "mot": "Selon les documents de la",
+     "type": "D5",
+     "resume": true,
+     "source": "Documents de la justice américaine",
+     "citation": "il y retrouve Peter Taylor, dans sa chambre",
+     "surligne": "Peter Taylor"
+    },
+    {
+     "mot": "Vers seize heures trente, il",
+     "type": "heure",
+     "heure": "16 h 30",
+     "date": "29.12.2019",
+     "lieu": "gare de Shinagawa"
+    },
+    {
+     "mot": "le train à grande vitesse",
+     "type": "D3",
+     "icone": "train",
+     "legende": "le shinkansen"
+    },
+    {
+     "mot": "Avec Michael Taylor et l'autre",
+     "type": "D6",
+     "titre": "Direction Osaka",
+     "centre": [
+      137.5,
+      35.05
+     ],
+     "zoom": 5000,
+     "points": [
+      {
+       "lon": 139.7388,
+       "lat": 35.6285,
+       "l": "Tokyo, Shinagawa"
+      },
+      {
+       "lon": 135.244,
+       "lat": 34.4347,
+       "l": "Aéroport du Kansai",
+       "rouge": true,
+       "g": true
+      }
+     ],
+     "trajet": true
+    },
+    {
+     "mot": "Peter Taylor, lui, part de",
+     "type": "mot",
+     "etiquette": "Peter Taylor",
+     "texte": "Direction la Chine",
+     "note": "de son côté"
+    },
+    {
+     "mot": "Vers vingt heures, le petit",
+     "type": "heure",
+     "heure": "20 h 00",
+     "date": "29.12.2019",
+     "lieu": "un hôtel près de l'aéroport du Kansai"
+    },
+    {
+     "mot": "Vers vingt-deux heures, deux hommes",
+     "type": "heure",
+     "heure": "22 h 00",
+     "date": "29.12.2019",
+     "lieu": "deux hommes, deux caisses"
+    },
+    {
+     "mot": "Selon les procureurs, Carlos Ghosn",
+     "type": "photo",
+     "img": "images/traitees/flightcase.jpg",
+     "mise": "tirage",
+     "legende": "Une caisse de matériel audio",
+     "date": "illustration"
+    },
+    {
+     "mot": "Les caisses ne sont pas",
+     "type": "C3",
+     "phrase": "Les caisses ne sont pas inspectées."
+    },
+    {
+     "mot": "Vers vingt-trois heures dix, un",
+     "type": "heure",
+     "heure": "23 h 10",
+     "date": "29.12.2019",
+     "lieu": "décollage, destination Istanbul"
+    },
+    {
+     "mot": "Tôt le lendemain matin, l'avion",
+     "type": "D6",
+     "titre": "29 – 30 décembre 2019",
+     "centre": [
+      82,
+      37
+     ],
+     "zoom": 700,
+     "pays": [
+      "Lebanon"
+     ],
+     "points": [
+      {
+       "lon": 135.244,
+       "lat": 34.4347,
+       "l": "Osaka, Kansai",
+       "g": true
+      },
+      {
+       "lon": 28.8146,
+       "lat": 40.9769,
+       "l": "Istanbul",
+       "g": true
+      },
+      {
+       "lon": 35.5018,
+       "lat": 33.8938,
+       "l": "Beyrouth",
+       "rouge": true
+      }
+     ],
+     "trajet": true,
+     "c4": {
+      "x": 50,
+      "y": 50
+     }
+    },
+    {
+     "mot": "Le 30 décembre, il est",
+     "type": "chiffre",
+     "valeur": 9000,
+     "prefixe": "≈ ",
+     "unite": "km",
+     "legende": "de Tokyo au Liban"
+    },
+    {
+     "mot": "Le Liban n'extrade pas ses",
+     "type": "mot",
+     "etiquette": "Liban",
+     "texte": "Pas d'extradition",
+     "note": "pas de traité avec le Japon",
+     "rouge": true
+    },
+    {
+     "mot": "Les autorités libanaises disent qu'il",
+     "type": "D4",
+     "titre": "Entrée au Liban, selon les autorités",
+     "objets": [
+      {
+       "icone": "document",
+       "nom": "Passeport",
+       "date": "français"
+      },
+      {
+       "icone": "document",
+       "nom": "Carte d'identité",
+       "date": "libanaise"
+      }
+     ]
+    },
+    {
+     "mot": "À Tokyo, son avocat japonais",
+     "type": "mot",
+     "etiquette": "Junichiro Hironaka, son avocat",
+     "texte": "« Abasourdi »",
+     "note": "il n'avait pas été prévenu"
+    },
+    {
+     "mot": "En janvier 2020, toute l'équipe",
+     "type": "D3",
+     "icone": "porte",
+     "legende": "toute la défense japonaise démissionne"
+    }
+   ]
+  },
+  {
+   "titre": "Les complices",
+   "note": "notice rouge",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "le Liban reçoit une notice",
+     "type": "mot",
+     "etiquette": "Interpol — 2 janvier 2020",
+     "texte": "Notice rouge",
+     "note": "à la demande du Japon",
+     "rouge": true
+    },
+    {
+     "mot": "Un avis de recherche diffusé",
+     "type": "D3",
+     "icone": "globe",
+     "legende": "aux polices du monde entier"
+    },
+    {
+     "mot": "Le tribunal de Tokyo révoque",
+     "type": "chiffre",
+     "valeur": 1.5,
+     "dec": 1,
+     "unite": "milliard de yens",
+     "legende": "caution confisquée"
+    },
+    {
+     "mot": "Le 30 janvier, le parquet",
+     "type": "D2",
+     "titre": "Mandats d'arrêt, 30 janvier",
+     "blocs": [
+      {
+       "t": "Carlos Ghosn",
+       "s": "sortie illégale du territoire",
+       "i": "avion"
+      },
+      {
+       "t": "Trois hommes",
+       "s": "soupçonnés de l'avoir aidé",
+       "i": "personne"
+      }
+     ]
+    },
+    {
+     "mot": "Michael Taylor, Peter Taylor, et",
+     "type": "mot",
+     "etiquette": "Soupçonnés de l'avoir aidé",
+     "texte": "Trois hommes",
+     "note": "le troisième, jamais arrêté"
+    },
+    {
+     "mot": "En Turquie, l'enquête va encore",
+     "type": "D6",
+     "titre": "Turquie",
+     "centre": [
+      33,
+      39.5
+     ],
+     "zoom": 2400,
+     "points": [
+      {
+       "lon": 28.8146,
+       "lat": 40.9769,
+       "l": "Istanbul",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "La compagnie aérienne reconnaît que",
+     "type": "D4",
+     "titre": "Selon la compagnie turque",
+     "objets": [
+      {
+       "icone": "avion",
+       "nom": "Deux avions",
+       "date": "utilisés illégalement"
+      },
+      {
+       "icone": "document",
+       "nom": "Registres de vol",
+       "date": "falsifiés par un employé"
+      }
+     ]
+    },
+    {
+     "mot": "Le 24 février 2021, un",
+     "type": "D5",
+     "resume": true,
+     "source": "Tribunal d'Istanbul, 24 février 2021",
+     "citation": "un responsable de la compagnie et deux pilotes à quatre ans et deux mois de prison",
+     "surligne": "quatre ans et deux mois",
+     "reference": "deux autres pilotes et deux hôtesses acquittés"
+    },
+    {
+     "mot": "Michael et Peter Taylor sont",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 2,
+     "etiquette": "Michael et Peter Taylor",
+     "statut": "arrêtés le 20 mai 2020 — condamnés à Tokyo en 2021"
+    },
+    {
+     "mot": "dans le Massachusetts, par le",
+     "type": "D6",
+     "titre": "20 mai 2020",
+     "centre": [
+      -71.5,
+      42.2
+     ],
+     "zoom": 5000,
+     "points": [
+      {
+       "lon": -71.8,
+       "lat": 42.3,
+       "l": "Massachusetts",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Ils contestent leur extradition devant",
+     "type": "D3",
+     "icone": "balance",
+     "legende": "ils perdent"
+    },
+    {
+     "mot": "En mars 2021, après dix",
+     "type": "chiffre",
+     "valeur": 10,
+     "unite": "mois de détention",
+     "legende": "aux États-Unis, avant la remise au Japon"
+    },
+    {
+     "mot": "Le 19 juillet 2021, le",
+     "type": "D5",
+     "resume": true,
+     "source": "Tribunal de district de Tokyo, 19 juillet 2021",
+     "citation": "Michael Taylor à deux ans de prison, et Peter Taylor à un an et huit mois",
+     "surligne": "deux ans de prison",
+     "reference": "ils ont plaidé coupable"
+    },
+    {
+     "mot": "Le parquet demandait davantage : deux",
+     "type": "mot",
+     "etiquette": "Le parquet demandait",
+     "texte": "Davantage",
+     "note": "2 ans et 10 mois, 2 ans et demi"
+    },
+    {
+     "mot": "Le juge retient un mobile",
+     "type": "D3",
+     "icone": "billets",
+     "legende": "un mobile financier"
+    },
+    {
+     "mot": "Il ne déduit pas les",
+     "type": "D3",
+     "icone": "calendrier",
+     "legende": "les mois aux États-Unis ne sont pas déduits"
+    },
+    {
+     "mot": "Et il a cette phrase",
+     "type": "D5",
+     "source": "Tribunal de district de Tokyo, 19 juillet 2021",
+     "citation": "Cette affaire a permis à Ghosn, accusé d'un crime grave, de s'enfuir à l'étranger.",
+     "surligne": "s'enfuir à l'étranger"
+    },
+    {
+     "mot": "Un an et demi a",
+     "type": "D5",
+     "source": "Tribunal de district de Tokyo, 19 juillet 2021 — selon Al Jazeera",
+     "citation": "Un an et demi a passé, et il n'y a aucune perspective que le procès ait lieu.",
+     "surligne": "aucune perspective"
+    },
+    {
+     "mot": "Fin octobre 2022, les Taylor",
+     "type": "frise",
+     "titre": "Les Taylor",
+     "evts": [
+      {
+       "t": "mai 2020",
+       "l": "arrêtés"
+      },
+      {
+       "t": "mars 2021",
+       "l": "remis au Japon"
+      },
+      {
+       "t": "juillet 2021",
+       "l": "condamnés"
+      },
+      {
+       "t": "oct. 2022",
+       "l": "transférés"
+      },
+      {
+       "t": "nov. 2022",
+       "l": "libérés"
+      }
+     ]
+    },
+    {
+     "mot": "Au total, environ vingt mois",
+     "type": "chiffre",
+     "valeur": 20,
+     "prefixe": "≈ ",
+     "unite": "mois",
+     "legende": "de détention après l'extradition"
+    },
+    {
+     "mot": "À leur retour, ils affirment",
+     "type": "C3",
+     "phrase": "Ils n'auraient couvert que leurs frais."
+    }
+   ]
+  },
+  {
+   "titre": "Pas de verdict",
+   "note": "présumé innocent",
+   "humeur": "grave",
+   "plans": [
+    {
+     "mot": "Car dans ce dossier, il",
+     "type": "mot",
+     "etiquette": "Dans ce dossier",
+     "texte": "Pas de verdict",
+     "rouge": true
+    },
+    {
+     "mot": "Au Japon, on ne juge",
+     "type": "D3",
+     "icone": "balance",
+     "legende": "on ne juge pas un accusé absent"
+    },
+    {
+     "mot": "Carlos Ghosn n'a donc jamais",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Carlos Ghosn",
+     "statut": "jamais jugé au Japon — il conteste, présumé innocent"
+    },
+    {
+     "mot": "Le seul à avoir été",
+     "type": "mot",
+     "etiquette": "Affaire des rémunérations",
+     "texte": "Greg Kelly",
+     "note": "le seul jugé"
+    },
+    {
+     "mot": "Le 3 mars 2022, il",
+     "type": "D5",
+     "resume": true,
+     "source": "Tribunal de district de Tokyo, 3 mars 2022",
+     "citation": "six mois de prison avec sursis, pour un seul exercice, 2017",
+     "surligne": "avec sursis",
+     "reference": "Greg Kelly — acquitté pour les sept autres années"
+    },
+    {
+     "mot": "Et acquitté pour les sept",
+     "type": "chiffre",
+     "valeur": 7,
+     "unite": "années",
+     "legende": "Greg Kelly, acquitté"
+    },
+    {
+     "mot": "Nissan, en tant que société",
+     "type": "chiffre",
+     "valeur": 200,
+     "unite": "millions de yens",
+     "legende": "amende de Nissan"
+    },
+    {
+     "mot": "Le 1er décembre 2026, la",
+     "type": "heure",
+     "heure": "2026",
+     "date": "1er décembre 2026",
+     "lieu": "Cour suprême : condamnation de Kelly définitive"
+    },
+    {
+     "mot": "Kelly a toujours dit qu'il",
+     "type": "mot",
+     "etiquette": "Greg Kelly",
+     "texte": "Pas une seule preuve",
+     "note": "selon lui"
+    },
+    {
+     "mot": "En France, Carlos Ghosn est",
+     "type": "D2",
+     "titre": "France : deux mandats d'arrêt",
+     "blocs": [
+      {
+       "t": "Avril 2022",
+       "s": "Nanterre — Oman",
+       "i": "document"
+      },
+      {
+       "t": "Avril 2023",
+       "s": "Paris — honoraires",
+       "i": "document"
+      }
+     ]
+    },
+    {
+     "mot": "dans une enquête menée à",
+     "type": "D6",
+     "titre": "Nanterre et Paris",
+     "centre": [
+      2.28,
+      48.875
+     ],
+     "zoom": 150000,
+     "points": [
+      {
+       "lon": 2.2069,
+       "lat": 48.8924,
+       "l": "Nanterre",
+       "g": true
+      },
+      {
+       "lon": 2.3522,
+       "lat": 48.8566,
+       "l": "Paris"
+      }
+     ]
+    },
+    {
+     "mot": "pour abus de biens sociaux",
+     "type": "mot",
+     "etiquette": "Nanterre, avril 2022",
+     "texte": "Abus de biens sociaux",
+     "note": "enquête toujours en cours"
+    },
+    {
+     "mot": "Elle porte sur neuf cent",
+     "type": "chiffre",
+     "valeur": 900000,
+     "unite": "€",
+     "legende": "d'honoraires versés de 2010 à 2012"
+    },
+    {
+     "mot": "au titre d'une convention signée",
+     "type": "frise",
+     "titre": "L'affaire de Paris",
+     "evts": [
+      {
+       "t": "2009",
+       "l": "convention signée"
+      },
+      {
+       "t": "2010-2012",
+       "l": "honoraires versés"
+      },
+      {
+       "t": "avril 2023",
+       "l": "mandat d'arrêt"
+      },
+      {
+       "t": "22.07.2025",
+       "l": "renvoi au tribunal"
+      }
+     ]
+    },
+    {
+     "mot": "Le 22 juillet 2025, les",
+     "type": "D5",
+     "resume": true,
+     "source": "Juges d'instruction, Paris, 22 juillet 2025",
+     "citation": "notamment pour abus de pouvoirs, abus de confiance et corruption active",
+     "surligne": "corruption active",
+     "reference": "renvoi devant le tribunal correctionnel — présumé innocent"
+    },
+    {
+     "mot": "Le procès s'est tenu en",
+     "type": "heure",
+     "heure": "Sept. 2026",
+     "date": "septembre 2026",
+     "lieu": "jugé en son absence"
+    },
+    {
+     "mot": "Carlos Ghosn, depuis Beyrouth, a",
+     "type": "D3",
+     "icone": "ordinateur",
+     "legende": "visioconférence refusée"
+    },
+    {
+     "mot": "Le parquet national financier a",
+     "type": "D5",
+     "resume": true,
+     "source": "Réquisitions du parquet national financier, septembre 2026",
+     "citation": "quatre ans de prison et le maintien du mandat d'arrêt",
+     "surligne": "quatre ans de prison",
+     "reference": "réquisitions, pas un jugement — les prévenus contestent"
+    },
+    {
+     "mot": "Selon l'Agence France-Presse, le jugement",
+     "type": "heure",
+     "heure": "21.01.2027",
+     "date": "21 janvier 2027",
+     "lieu": "jugement attendu, selon l'AFP"
+    },
+    {
+     "mot": "D'ici là, Carlos Ghosn est",
+     "type": "C3",
+     "phrase": "D'ici là, présumé innocent."
+    },
+    {
+     "mot": "Au Japon, Nissan lui réclame",
+     "type": "chiffre",
+     "valeur": 10,
+     "unite": "milliards de yens",
+     "legende": "réclamés par Nissan, au civil"
+    },
+    {
+     "mot": "Le 9 janvier 2020, après",
+     "type": "D6",
+     "titre": "9 janvier 2020",
+     "centre": [
+      35.85,
+      33.9
+     ],
+     "zoom": 16000,
+     "pays": [
+      "Lebanon"
+     ],
+     "points": [
+      {
+       "lon": 35.5018,
+       "lat": 33.8938,
+       "l": "Beyrouth",
+       "rouge": true,
+       "g": true
+      }
+     ],
+     "c4": {
+      "x": 50,
+      "y": 50
+     }
+    },
+    {
+     "mot": "Selon ses avocats, l'interdiction s'appliquait",
+     "type": "frise",
+     "titre": "Interdiction de sortie",
+     "evts": [
+      {
+       "t": "9.01.2020",
+       "l": "parquet libanais"
+      },
+      {
+       "t": "2023",
+       "l": "toujours, selon ses avocats"
+      },
+      {
+       "t": "sept. 2026",
+       "l": "semble en vigueur"
+      }
+     ]
+    },
+    {
+     "mot": "L'homme qui a traversé le",
+     "type": "photo",
+     "img": "images/traitees/flightcase.jpg",
+     "legende": "Une caisse de matériel audio",
+     "date": "illustration",
+     "mouvement": "arriere"
+    }
+   ]
+  },
+  {
+   "titre": "La facture",
+   "note": "10.05.2023",
+   "humeur": "ironie",
+   "plans": [
+    {
+     "mot": "Le 10 mai 2023, le",
+     "type": "heure",
+     "heure": "2023",
+     "date": "10 mai 2023",
+     "lieu": "le Parlement japonais vote"
+    },
+    {
+     "mot": "un bracelet GPS aux prévenus",
+     "type": "D4",
+     "titre": "Loi du 10 mai 2023",
+     "objets": [
+      {
+       "icone": "repere",
+       "nom": "Bracelet GPS",
+       "date": "prévenus sous caution"
+      },
+      {
+       "icone": "bateau",
+       "nom": "Ports",
+       "date": "interdits d'approche"
+      },
+      {
+       "icone": "avion",
+       "nom": "Aéroports",
+       "date": "interdits d'approche"
+      }
+     ]
+    },
+    {
+     "mot": "Une réforme directement liée à",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "une réforme liée à l'affaire Ghosn"
+    },
+    {
+     "mot": "Peut-on fuir un procès qu'on",
+     "type": "C3",
+     "phrase": "Peut-on fuir un procès qu'on estime perdu d'avance ?"
+    },
+    {
+     "mot": "Carlos Ghosn répond qu'il n'avait",
+     "type": "D2",
+     "titre": "Deux points de vue",
+     "blocs": [
+      {
+       "t": "Carlos Ghosn",
+       "s": "pas le choix, selon lui",
+       "i": "personne"
+      },
+      {
+       "t": "Le juge de Tokyo",
+       "s": "procès rendu impossible",
+       "i": "balance"
+      }
+     ]
+    },
+    {
+     "mot": "Le juge de Tokyo, lui",
+     "type": "chiffre",
+     "valeur": 99,
+     "prefixe": "+ de ",
+     "unite": "%",
+     "legende": "de condamnations : l'argument de Ghosn"
+    },
+    {
+     "mot": "Et sans procès, personne ne",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "personne ne saura jamais"
+    },
+    {
+     "mot": "Faisons les comptes. Carlos Ghosn",
+     "type": "D2",
+     "titre": "Faisons les comptes",
+     "blocs": [
+      {
+       "t": "Carlos Ghosn",
+       "s": "jugé nulle part, définitivement",
+       "i": "personne"
+      },
+      {
+       "t": "Greg Kelly",
+       "s": "acquitté 7 années sur 8",
+       "i": "balance"
+      },
+      {
+       "t": "Pilotes turcs",
+       "s": "condamnés",
+       "i": "avion"
+      },
+      {
+       "t": "Les Taylor",
+       "s": "+ de 2 ans et demi de détention",
+       "i": "menottes"
+      }
+     ]
+    },
+    {
+     "mot": "mais dans un seul pays",
+     "type": "D6",
+     "titre": "Un seul pays",
+     "centre": [
+      35.6,
+      34.4
+     ],
+     "zoom": 2200,
+     "pays": [
+      "Lebanon"
+     ],
+     "points": [
+      {
+       "lon": 35.5018,
+       "lat": 33.8938,
+       "l": "Beyrouth",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "présumé innocent partout, et jugé",
+     "type": "mot",
+     "etiquette": "Carlos Ghosn",
+     "texte": "Jugé nulle part",
+     "note": "présumé innocent partout"
+    },
+    {
+     "mot": "Greg Kelly, qui est resté",
+     "type": "chiffre",
+     "valeur": 7,
+     "unite": "années sur 8",
+     "legende": "Greg Kelly, acquitté"
+    },
+    {
+     "mot": "Les deux pilotes turcs et",
+     "type": "D3",
+     "icone": "avion",
+     "legende": "pilotes et responsable : condamnés"
+    },
+    {
+     "mot": "ont passé plus de deux",
+     "type": "chiffre",
+     "valeur": 2.5,
+     "dec": 1,
+     "prefixe": "+ de ",
+     "unite": "ans",
+     "legende": "les Taylor, en détention (dont 10 mois aux États-Unis)"
+    },
+    {
+     "mot": "Pour avoir organisé l'évasion d'un",
+     "type": "photo",
+     "img": "images/traitees/road-cases-for-backstage.jpg",
+     "mise": "tirage",
+     "legende": "Caisses de matériel audio",
+     "date": "illustration"
+    },
+    {
+     "mot": "Dans cette affaire, on ne",
+     "type": "mot",
+     "etiquette": "Dans cette affaire",
+     "texte": "On ne sait toujours pas",
+     "note": "présumé innocent"
+    },
+    {
+     "mot": "Ce que l'on sait, c'est",
+     "type": "D4",
+     "titre": "La facture, à d'autres adresses",
+     "objets": [
+      {
+       "icone": "lettre",
+       "nom": "Greg Kelly",
+       "date": "6 mois avec sursis"
+      },
+      {
+       "icone": "lettre",
+       "nom": "Pilotes turcs",
+       "date": "4 ans et 2 mois"
+      },
+      {
+       "icone": "lettre",
+       "nom": "Les Taylor",
+       "date": "+ de 2 ans et demi de détention"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "humeur": "tension",
+  "plans": [
+   {
+    "mot": "Comment quitter le Japon",
+    "type": "D3",
+    "icone": "cadenas",
+    "legende": "pas le droit de quitter le Japon"
+   },
+   {
+    "mot": "Tokyo, décembre 2019. Carlos Ghosn",
+    "type": "C1",
+    "pose": "buste",
+    "nombre": 1,
+    "etiquette": "Carlos Ghosn",
+    "statut": "en liberté sous caution — présumé innocent"
+   },
+   {
+    "mot": "Accusé notamment d'avoir sous-déclaré sa",
+    "type": "mot",
+    "etiquette": "Accusé",
+    "texte": "Rémunération sous-déclarée",
+    "note": "ce qu'il conteste"
+   },
+   {
+    "mot": "Ses passeports sont gardés par",
+    "type": "D4",
+    "titre": "Sous caution",
+    "objets": [
+     {
+      "icone": "document",
+      "nom": "Passeports",
+      "date": "gardés par ses avocats"
+     },
+     {
+      "icone": "camera",
+      "nom": "Caméras",
+      "date": "surveillent son domicile"
+     }
+    ]
+   },
+   {
+    "mot": "Le 29 décembre, il sort",
+    "type": "heure",
+    "heure": "29.12",
+    "date": "29 décembre 2019",
+    "lieu": "il sort de chez lui, seul"
+   },
+   {
+    "mot": "Le soir même, à l'aéroport",
+    "type": "D6",
+    "titre": "Tokyo → Osaka",
+    "centre": [
+     137.5,
+     35.05
+    ],
+    "zoom": 3200,
+    "points": [
+     {
+      "lon": 139.7388,
+      "lat": 35.6285,
+      "l": "Tokyo"
+     },
+     {
+      "lon": 135.244,
+      "lat": 34.4347,
+      "l": "Osaka",
+      "rouge": true
+     }
+    ],
+    "trajet": true
+   },
+   {
+    "mot": "deux grandes caisses noires de",
+    "type": "photo",
+    "img": "images/traitees/road-cases-for-backstage.jpg",
+    "legende": "Caisses de matériel audio",
+    "date": "illustration",
+    "mouvement": "avant"
+   },
+   {
+    "mot": "Selon la justice japonaise, Ghosn",
+    "type": "D4",
+    "titre": "Selon la justice japonaise",
+    "objets": [
+     {
+      "icone": "coffre",
+      "nom": "Caisse n° 1",
+      "date": "matériel audio"
+     },
+     {
+      "icone": "coffre",
+      "nom": "Caisse n° 2",
+      "date": "Ghosn à l'intérieur"
+     }
+    ]
+   },
+   {
+    "mot": "Le lendemain, il est au",
+    "type": "D6",
+    "titre": "30 décembre 2019",
+    "centre": [
+     82,
+     37
+    ],
+    "zoom": 420,
+    "pays": [
+     "Lebanon"
+    ],
+    "points": [
+     {
+      "lon": 135.244,
+      "lat": 34.4347,
+      "l": "Osaka",
+      "g": true
+     },
+     {
+      "lon": 28.8146,
+      "lat": 40.9769,
+      "l": "Istanbul"
+     },
+     {
+      "lon": 35.5018,
+      "lat": 33.8938,
+      "l": "Beyrouth",
+      "rouge": true
+     }
+    ],
+    "trajet": true
+   },
+   {
+    "mot": "Un pays qui n'extrade pas",
+    "type": "mot",
+    "etiquette": "Liban",
+    "texte": "Pas d'extradition",
+    "rouge": true
+   },
+   {
+    "mot": "Lui n'a jamais été jugé",
+    "type": "D3",
+    "icone": "balance",
+    "legende": "présumé innocent"
+   },
+   {
+    "mot": "Mais ceux qui l'ont aidé",
+    "type": "C3",
+    "phrase": "Le prix d'une évasion."
+   }
+  ]
+ }
+}

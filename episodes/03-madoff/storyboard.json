@@ -1,0 +1,1761 @@
+{
+ "episode": 3,
+ "titre": "Bernard Madoff, la plus grande pyramide de l'histoire",
+ "rubrique": "Arnaques",
+ "_aide": "Chaque plan commence sur le mot « mot » (copié du script). Médias relatifs à medias/. Types : voir motion-studio/gabarits.js. Les chiffres affichés viennent tous du script (donc de faits.md).",
+ "chapitres": [
+  {
+   "titre": "Un grand mensonge",
+   "note": "10.12.2008",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "Dans un restaurant mexicain de",
+     "type": "heure",
+     "heure": "Le soir",
+     "date": "Mercredi 10 décembre 2008",
+     "lieu": "fête de fin d'année, Manhattan"
+    },
+    {
+     "mot": "Les employés sont là",
+     "type": "D3",
+     "icone": "calendrier",
+     "legende": "la fête de fin d'année"
+    },
+    {
+     "mot": "Une employée se souviendra seulement",
+     "type": "mot",
+     "etiquette": "Souvenir d'une employée",
+     "texte": "Silencieux",
+     "note": "bien plus que d'habitude"
+    },
+    {
+     "mot": "Quelques heures plus tôt, dans",
+     "type": "photo",
+     "img": "images/traitees/bernard-madoff-under-house-arrest.jpg",
+     "legende": "Son immeuble",
+     "date": "Manhattan, décembre 2008",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "une phrase qui tient en",
+     "type": "D5",
+     "source": "Selon la plainte, 10.12.2008",
+     "citation": "Tout ça n'est qu'un grand mensonge.",
+     "surligne": "un grand mensonge"
+    },
+    {
+     "mot": "Le lendemain matin, deux agents",
+     "type": "C1",
+     "pose": "debout",
+     "nombre": 2,
+     "etiquette": "Deux agents du FBI",
+     "statut": "le lendemain matin, à sa porte"
+    },
+    {
+     "mot": "Réponse du patron",
+     "type": "D5",
+     "source": "Selon la plainte, 11.12.2008",
+     "citation": "Il n'y a pas d'explication innocente.",
+     "surligne": "pas d'explication innocente"
+    },
+    {
+     "mot": "Ce patron, c'est Bernard Madoff",
+     "type": "photo",
+     "img": "images/traitees/bernardmadoff.jpg",
+     "mise": "tirage",
+     "legende": "Bernard Madoff",
+     "date": "ancien président du conseil du Nasdaq"
+    },
+    {
+     "mot": "Et l'auteur de la plus",
+     "type": "mot",
+     "etiquette": "Un pilier de Wall Street",
+     "texte": "La plus grande pyramide",
+     "note": "de l'histoire",
+     "rouge": true
+    },
+    {
+     "mot": "Sur les derniers relevés de",
+     "type": "chiffre",
+     "valeur": 64.8,
+     "dec": 1,
+     "unite": "milliards $",
+     "legende": "le total affiché sur les derniers relevés"
+    },
+    {
+     "mot": "Le problème, c'est que l'essentiel",
+     "type": "C3",
+     "phrase": "L'essentiel n'a jamais existé."
+    },
+    {
+     "mot": "Ici Minutes 13. Aujourd'hui",
+     "type": "mot",
+     "etiquette": "Minutes 13 — dossier n° 03",
+     "texte": "Le dossier Madoff",
+     "rouge": true
+    },
+    {
+     "mot": "L'histoire d'un homme qui",
+     "type": "D3",
+     "icone": "document",
+     "legende": "des milliards fabriqués avec du papier"
+    }
+   ]
+  },
+  {
+   "titre": "Le pilier de Wall Street",
+   "note": "1960",
+   "humeur": "calme",
+   "plans": [
+    {
+     "mot": "Il grandit à Laurelton, un",
+     "type": "D6",
+     "titre": "New York",
+     "centre": [
+      -73.86,
+      40.715
+     ],
+     "zoom": 60000,
+     "points": [
+      {
+       "lon": -73.97,
+       "lat": 40.76,
+       "l": "Manhattan"
+      },
+      {
+       "lon": -73.747,
+       "lat": 40.67,
+       "l": "Laurelton, Queens",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "En 1960, il fonde sa",
+     "type": "heure",
+     "heure": "1960",
+     "date": "New York",
+     "lieu": "il fonde sa société de courtage"
+    },
+    {
+     "mot": "Une partie vient de ses",
+     "type": "mot",
+     "etiquette": "Ses économies",
+     "texte": "Maître-nageur",
+     "note": "ses étés"
+    },
+    {
+     "mot": "Dès 1988, sa société automatise",
+     "type": "chiffre",
+     "valeur": 10,
+     "prefixe": "< ",
+     "unite": "secondes",
+     "legende": "par transaction, dès 1988"
+    },
+    {
+     "mot": "Madoff contribue presque seul à",
+     "type": "mot",
+     "etiquette": "Presque seul",
+     "texte": "Le troisième marché"
+    },
+    {
+     "mot": "des actions de la Bourse",
+     "type": "D2",
+     "titre": "Le troisième marché",
+     "blocs": [
+      {
+       "t": "Bourse de New York",
+       "s": "les actions",
+       "i": "colonnes"
+      },
+      {
+       "t": "Hors de la Bourse",
+       "s": "échangées ailleurs",
+       "i": "reseau"
+      }
+     ]
+    },
+    {
+     "mot": "Au début des années 1970",
+     "type": "chiffre",
+     "valeur": 5,
+     "prefixe": "top ",
+     "unite": "",
+     "legende": "des courtiers du Nasdaq, début des années 1970"
+    },
+    {
+     "mot": "À partir de 1986, il",
+     "type": "frise",
+     "titre": "Une ascension",
+     "evts": [
+      {
+       "t": "1960",
+       "l": "sa société"
+      },
+      {
+       "t": "années 1970",
+       "l": "top 5 du Nasdaq"
+      },
+      {
+       "t": "1986",
+       "l": "conseil des courtiers"
+      },
+      {
+       "t": "début 1990",
+       "l": "préside le conseil du Nasdaq"
+      }
+     ]
+    },
+    {
+     "mot": "Un poste largement honorifique, selon",
+     "type": "mot",
+     "etiquette": "Selon la presse spécialisée",
+     "texte": "Honorifique",
+     "note": "mais ça rassure"
+    },
+    {
+     "mot": "Mais sur une carte de",
+     "type": "D3",
+     "icone": "document",
+     "legende": "la carte de visite"
+    },
+    {
+     "mot": "Ses bureaux se trouvent dans",
+     "type": "photo",
+     "img": "images/traitees/lipstick-building-by-david-shankbone.jpg",
+     "legende": "Le Lipstick Building",
+     "date": "Manhattan",
+     "mouvement": "arriere"
+    },
+    {
+     "mot": "Une tour ovale de trente-quatre",
+     "type": "chiffre",
+     "valeur": 34,
+     "unite": "étages",
+     "legende": "granit rouge, achevée en 1986"
+    },
+    {
+     "mot": "dessinée par Philip Johnson et",
+     "type": "photo",
+     "img": "images/traitees/lipstick-building-new-york-city.jpg",
+     "mise": "tirage",
+     "legende": "Philip Johnson et John Burgee",
+     "date": "architectes"
+    },
+    {
+     "mot": "Son surnom vient de sa",
+     "type": "mot",
+     "etiquette": "Surnom",
+     "texte": "Lipstick Building",
+     "note": "un tube de rouge à lèvres"
+    },
+    {
+     "mot": "Madoff y occupe trois étages",
+     "type": "D2",
+     "titre": "Trois étages, depuis 1987",
+     "blocs": [
+      {
+       "t": "19e",
+       "s": "courtage",
+       "i": "ordinateur"
+      },
+      {
+       "t": "18e",
+       "s": "courtage",
+       "i": "ordinateur"
+      },
+      {
+       "t": "17e",
+       "s": "gestion de fortune",
+       "i": "coffre"
+      }
+     ]
+    },
+    {
+     "mot": "En haut, le courtage, le",
+     "type": "photo",
+     "img": "images/traitees/lipstick-building-august-2024.jpg",
+     "legende": "Lipstick Building",
+     "date": "trois étages de bureaux",
+     "mouvement": "gauche"
+    },
+    {
+     "mot": "En bas, au dix-septième, une",
+     "type": "D3",
+     "icone": "coffre",
+     "legende": "la gestion de fortune"
+    },
+    {
+     "mot": "Retiens bien ce dix-septième étage",
+     "type": "mot",
+     "etiquette": "Lipstick Building",
+     "texte": "17e étage",
+     "note": "c'est là que tout se passe",
+     "rouge": true
+    },
+    {
+     "mot": "Car en parallèle du courtage",
+     "type": "D3",
+     "icone": "billets",
+     "legende": "l'argent des clients"
+    },
+    {
+     "mot": "Des fonds spéculatifs. Des banques",
+     "type": "D4",
+     "titre": "Les clients",
+     "objets": [
+      {
+       "icone": "billets",
+       "nom": "Fonds spéculatifs"
+      },
+      {
+       "icone": "colonnes",
+       "nom": "Banques"
+      },
+      {
+       "icone": "lettre",
+       "nom": "Fondations",
+       "date": "caritatives"
+      },
+      {
+       "icone": "tableau",
+       "nom": "Écoles"
+      },
+      {
+       "icone": "personne",
+       "nom": "Particuliers"
+      }
+     ]
+    },
+    {
+     "mot": "Beaucoup ne le connaissent même",
+     "type": "D2",
+     "titre": "Les fonds « nourriciers »",
+     "blocs": [
+      {
+       "t": "Clients",
+       "s": "leur argent",
+       "i": "personne"
+      },
+      {
+       "t": "Fonds nourricier",
+       "s": "intermédiaire",
+       "i": "reseau"
+      },
+      {
+       "t": "Madoff",
+       "s": "17e étage",
+       "i": "coffre"
+      }
+     ]
+    },
+    {
+     "mot": "Et ce qu'il leur offre",
+     "type": "mot",
+     "etiquette": "La promesse",
+     "texte": "La régularité",
+     "note": "pas des gains spectaculaires"
+    },
+    {
+     "mot": "Selon une revue spécialisée, en",
+     "type": "chiffre",
+     "valeur": 4,
+     "unite": "mois de pertes",
+     "legende": "sur 139 — revue spécialisée, mai 2001"
+    },
+    {
+     "mot": "Jamais plus d'un demi-pour cent",
+     "type": "mot",
+     "etiquette": "Perte maximale",
+     "texte": "0,5 %",
+     "note": "jamais plus"
+    },
+    {
+     "mot": "Les marchés montent, les marchés",
+     "type": "C3",
+     "phrase": "Madoff, lui, monte."
+    }
+   ]
+  },
+  {
+   "titre": "Le dix-septième étage",
+   "note": "Ponzi, 1920",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "Madoff l'a dit lui-même, au",
+     "type": "photo",
+     "img": "images/traitees/moynihan-us-courthouse-from-madison-st-jeh.jpg",
+     "legende": "Tribunal fédéral de Manhattan",
+     "date": "ses aveux",
+     "c2": true
+    },
+    {
+     "mot": "Il a gardé l'argent",
+     "type": "D3",
+     "icone": "coffre",
+     "legende": "il a gardé l'argent"
+    },
+    {
+     "mot": "Et il a fait envoyer",
+     "type": "D4",
+     "titre": "Envoyés aux clients",
+     "objets": [
+      {
+       "icone": "document",
+       "nom": "Faux avis",
+       "date": "d'opérations"
+      },
+      {
+       "icone": "lettre",
+       "nom": "Faux relevés",
+       "date": "de compte"
+      }
+     ]
+    },
+    {
+     "mot": "Sur le papier, il applique",
+     "type": "mot",
+     "etiquette": "Sur le papier",
+     "texte": "Split strike conversion",
+     "note": "un nom savant"
+    },
+    {
+     "mot": "Des actions de grandes entreprises",
+     "type": "D2",
+     "titre": "La stratégie annoncée",
+     "blocs": [
+      {
+       "t": "Actions",
+       "s": "grandes entreprises",
+       "i": "usine"
+      },
+      {
+       "t": "Options",
+       "s": "une protection",
+       "i": "cadenas"
+      }
+     ]
+    },
+    {
+     "mot": "Dans la réalité, il n'y",
+     "type": "mot",
+     "etiquette": "Dans la réalité",
+     "texte": "Aucune stratégie",
+     "rouge": true
+    },
+    {
+     "mot": "Quand un client veut récupérer",
+     "type": "D2",
+     "titre": "La réalité",
+     "blocs": [
+      {
+       "t": "Un client",
+       "s": "retire",
+       "i": "personne"
+      },
+      {
+       "t": "Madoff",
+       "s": "le paie",
+       "i": "billets"
+      },
+      {
+       "t": "D'autres clients",
+       "s": "avec leur argent",
+       "i": "reseau"
+      }
+     ]
+    },
+    {
+     "mot": "Ça a un nom. Une",
+     "type": "mot",
+     "etiquette": "Ça a un nom",
+     "texte": "Pyramide de Ponzi"
+    },
+    {
+     "mot": "Du nom de Charles Ponzi",
+     "type": "heure",
+     "heure": "1920",
+     "date": "Boston",
+     "lieu": "Charles Ponzi, immigré italien"
+    },
+    {
+     "mot": "avec des coupons-réponse de la",
+     "type": "D3",
+     "icone": "lettre",
+     "legende": "des coupons-réponse de la poste"
+    },
+    {
+     "mot": "Un journal de Boston avait",
+     "type": "mot",
+     "etiquette": "Un journal de Boston",
+     "texte": "Pas assez de coupons",
+     "note": "dans le monde entier"
+    },
+    {
+     "mot": "Une pyramide ne fabrique rien",
+     "type": "D2",
+     "titre": "Une pyramide tient tant que…",
+     "blocs": [
+      {
+       "t": "L'argent qui entre",
+       "s": "dépasse",
+       "i": "billets"
+      },
+      {
+       "t": "L'argent qui sort",
+       "s": "les retraits",
+       "i": "sac"
+      }
+     ]
+    },
+    {
+     "mot": "Depuis quand ? Là, les",
+     "type": "frise",
+     "titre": "Depuis quand ?",
+     "evts": [
+      {
+       "t": "années 1970",
+       "l": "selon les procureurs"
+      },
+      {
+       "t": "1975",
+       "l": "arrivée du directeur financier"
+      },
+      {
+       "t": "début 1990",
+       "l": "selon Madoff"
+      }
+     ]
+    },
+    {
+     "mot": "pendant une récession, pour satisfaire",
+     "type": "D5",
+     "source": "Bernard Madoff au tribunal",
+     "citation": "pour satisfaire ses clients « à tout prix »",
+     "surligne": "à tout prix",
+     "resume": true
+    },
+    {
+     "mot": "Son directeur financier, entré dans",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Son directeur financier",
+     "statut": "entré dans la société en 1975"
+    },
+    {
+     "mot": "Pendant ce temps, Madoff reste",
+     "type": "mot",
+     "etiquette": "Wall Street",
+     "texte": "Un notable",
+     "note": "de la finance"
+    },
+    {
+     "mot": "En octobre 2007, lors d'une",
+     "type": "heure",
+     "heure": "2007",
+     "date": "Octobre 2007",
+     "lieu": "table ronde sur l'avenir de Wall Street"
+    },
+    {
+     "mot": "Dans l'environnement réglementaire actuel",
+     "type": "D5",
+     "source": "Bernard Madoff, table ronde, octobre 2007",
+     "citation": "Dans l'environnement réglementaire actuel, il est pratiquement impossible d'enfreindre les règles.",
+     "surligne": "pratiquement impossible d'enfreindre les règles"
+    },
+    {
+     "mot": "Il est bien placé pour",
+     "type": "C3",
+     "phrase": "Il est bien placé pour le savoir."
+    }
+   ]
+  },
+  {
+   "titre": "Cinq minutes",
+   "note": "5 minutes",
+   "humeur": "enquete",
+   "plans": [
+    {
+     "mot": "Il s'appelle Harry Markopolos. À",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Harry Markopolos",
+     "statut": "société de gestion, Boston"
+    },
+    {
+     "mot": "Son patron lui demande de",
+     "type": "D6",
+     "titre": "Fin des années 1990",
+     "centre": [
+      -72.6,
+      41.5
+     ],
+     "zoom": 9000,
+     "points": [
+      {
+       "lon": -74.006,
+       "lat": 40.713,
+       "l": "New York, Madoff"
+      },
+      {
+       "lon": -71.06,
+       "lat": 42.36,
+       "l": "Boston, Markopolos",
+       "rouge": true
+      }
+     ]
+    },
+    {
+     "mot": "Devant le Congrès américain, Markopolos",
+     "type": "D5",
+     "source": "Harry Markopolos devant le Congrès",
+     "citation": "Il m'a fallu cinq minutes.",
+     "surligne": "cinq minutes"
+    },
+    {
+     "mot": "Cinq minutes pour se douter",
+     "type": "chiffre",
+     "valeur": 5,
+     "unite": "minutes",
+     "legende": "pour se douter que c'était faux"
+    },
+    {
+     "mot": "Puis environ quatre heures de",
+     "type": "chiffre",
+     "valeur": 4,
+     "prefixe": "≈ ",
+     "unite": "heures",
+     "legende": "de calculs pour le démontrer"
+    },
+    {
+     "mot": "Ses arguments tiennent en trois",
+     "type": "D2",
+     "titre": "Trois signaux",
+     "blocs": [
+      {
+       "t": "Le secret",
+       "s": "obsessionnel",
+       "i": "cadenas"
+      },
+      {
+       "t": "Les rendements",
+       "s": "trop réguliers",
+       "i": "piece"
+      },
+      {
+       "t": "Les options",
+       "s": "un volume qui n'existe pas",
+       "i": "document"
+      }
+     ]
+    },
+    {
+     "mot": "En mai 2000, il alerte",
+     "type": "heure",
+     "heure": "2000",
+     "date": "Mai 2000",
+     "lieu": "huit pages à la SEC"
+    },
+    {
+     "mot": "Il écrit que soit les",
+     "type": "D2",
+     "titre": "Mai 2000 : deux hypothèses",
+     "blocs": [
+      {
+       "t": "Soit",
+       "s": "autre chose que la stratégie",
+       "i": "loupe"
+      },
+      {
+       "t": "Soit",
+       "s": "une pyramide de Ponzi",
+       "i": "reseau"
+      }
+     ]
+    },
+    {
+     "mot": "En mars 2001, il recommence",
+     "type": "frise",
+     "titre": "Les alertes de Markopolos",
+     "evts": [
+      {
+       "t": "mai 2000",
+       "l": "huit pages"
+      },
+      {
+       "t": "mars 2001",
+       "l": "il recommence"
+      },
+      {
+       "t": "oct. 2005",
+       "l": "un nouveau mémo"
+      }
+     ]
+    },
+    {
+     "mot": "Son titre ne laisse aucune",
+     "type": "D5",
+     "source": "Mémo de Harry Markopolos, octobre 2005",
+     "citation": "Le plus grand fonds spéculatif du monde est une fraude",
+     "surligne": "est une fraude"
+    },
+    {
+     "mot": "Une trentaine de signaux d'alerte",
+     "type": "chiffre",
+     "valeur": 30,
+     "prefixe": "≈ ",
+     "unite": "signaux d'alerte",
+     "legende": "octobre 2005"
+    },
+    {
+     "mot": "Il envoie ses rapports sans",
+     "type": "mot",
+     "etiquette": "Ses rapports",
+     "texte": "Sans signature",
+     "note": "par crainte"
+    },
+    {
+     "mot": "Il n'est pas seul à",
+     "type": "D4",
+     "titre": "Mai 2001, presse spécialisée",
+     "objets": [
+      {
+       "icone": "document",
+       "nom": "Deux articles",
+       "date": "mai 2001"
+      },
+      {
+       "icone": "loupe",
+       "nom": "Une question",
+       "date": "trop de régularité"
+      }
+     ]
+    },
+    {
+     "mot": "Et la SEC ? En",
+     "type": "mot",
+     "etiquette": "Rapport de l'inspecteur général, 2009",
+     "texte": "Et la SEC ?"
+    },
+    {
+     "mot": "De juin 1992 à décembre",
+     "type": "chiffre",
+     "valeur": 6,
+     "unite": "plaintes sérieuses",
+     "legende": "reçues par la SEC, juin 1992 – décembre 2008"
+    },
+    {
+     "mot": "Elle a mené trois examens",
+     "type": "D2",
+     "titre": "La SEC, 1992-2008",
+     "blocs": [
+      {
+       "t": "6 plaintes",
+       "i": "lettre"
+      },
+      {
+       "t": "3 examens",
+       "i": "loupe"
+      },
+      {
+       "t": "2 enquêtes",
+       "i": "document"
+      },
+      {
+       "t": "0 vérification",
+       "s": "auprès d'un tiers",
+       "i": "cadenas"
+      }
+     ]
+    },
+    {
+     "mot": "L'inspecteur général précise qu'il n'a",
+     "type": "mot",
+     "etiquette": "Selon l'inspecteur général",
+     "texte": "Ni collusion",
+     "note": "ni relation inappropriée"
+    },
+    {
+     "mot": "Juste un dossier qu'on n'a",
+     "type": "D3",
+     "icone": "document",
+     "legende": "un dossier pas ouvert jusqu'au bout"
+    },
+    {
+     "mot": "Le rapport remonte même à",
+     "type": "heure",
+     "heure": "1992",
+     "date": "Rapport de l'inspecteur général",
+     "lieu": "une petite société de placement"
+    },
+    {
+     "mot": "environ quatre cent quarante et",
+     "type": "chiffre",
+     "valeur": 441,
+     "prefixe": "≈ ",
+     "unite": "millions $",
+     "legende": "de plus de 3 200 clients… confiés à Madoff"
+    },
+    {
+     "mot": "Les clients sont remboursés. Mais",
+     "type": "mot",
+     "etiquette": "1992",
+     "texte": "D'où vient l'argent ?",
+     "note": "personne ne cherche"
+    },
+    {
+     "mot": "Selon l'inspecteur général, une simple",
+     "type": "D2",
+     "titre": "Selon l'inspecteur général",
+     "blocs": [
+      {
+       "t": "Une simple demande",
+       "s": "au dépositaire central",
+       "i": "lettre"
+      },
+      {
+       "t": "La pyramide",
+       "s": "d'excellentes chances de la révéler",
+       "i": "loupe"
+      }
+     ]
+    },
+    {
+     "mot": "Et puis il y a",
+     "type": "heure",
+     "heure": "2006",
+     "date": "19 mai 2006",
+     "lieu": "témoignage devant la SEC"
+    },
+    {
+     "mot": "De son plein gré. Sans",
+     "type": "mot",
+     "etiquette": "Témoignage à la SEC",
+     "texte": "Sans avocat",
+     "note": "de son plein gré"
+    },
+    {
+     "mot": "Et il donne lui-même le",
+     "type": "D3",
+     "icone": "cle",
+     "legende": "le numéro de son compte"
+    },
+    {
+     "mot": "Il racontera plus tard à",
+     "type": "D5",
+     "source": "Rapport de l'inspecteur général de la SEC",
+     "citation": "J'ai cru que c'était la fin. Lundi matin, ils appelleront le dépositaire et ce sera fini.",
+     "surligne": "J'ai cru que c'était la fin.",
+     "resume": true
+    },
+    {
+     "mot": "Et il ajoute : «",
+     "type": "C3",
+     "phrase": "Ce n'est jamais arrivé."
+    },
+    {
+     "mot": "Il s'en est dit stupéfait",
+     "type": "mot",
+     "etiquette": "L'escroc",
+     "texte": "Surpris",
+     "note": "de ne pas être pris"
+    },
+    {
+     "mot": "Ce qui va arrêter Madoff",
+     "type": "D3",
+     "icone": "cadenas",
+     "legende": "pas un contrôle : la crise"
+    }
+   ]
+  },
+  {
+   "titre": "La chute",
+   "note": "11.12.2008",
+   "humeur": "tension",
+   "plans": [
+    {
+     "mot": "Lehman Brothers dépose le bilan",
+     "type": "heure",
+     "heure": "2008",
+     "date": "15 septembre 2008",
+     "lieu": "Lehman Brothers dépose le bilan"
+    },
+    {
+     "mot": "Partout, les investisseurs veulent récupérer",
+     "type": "D3",
+     "icone": "sac",
+     "legende": "tout le monde veut récupérer son argent"
+    },
+    {
+     "mot": "Selon l'accusation, début décembre, Madoff",
+     "type": "chiffre",
+     "valeur": 7,
+     "prefixe": "≈ ",
+     "unite": "milliards $",
+     "legende": "de retraits demandés, selon l'accusation"
+    },
+    {
+     "mot": "Et qu'il peine à réunir",
+     "type": "D3",
+     "icone": "coffre",
+     "legende": "il peine à réunir l'argent"
+    },
+    {
+     "mot": "Mercredi 10 décembre 2008. Madoff",
+     "type": "heure",
+     "heure": "10.12",
+     "date": "Mercredi 10 décembre 2008",
+     "lieu": "au bureau, puis l'appartement"
+    },
+    {
+     "mot": "Puis il emmène ses fils",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 2,
+     "etiquette": "Ses deux fils",
+     "statut": "emmenés dans son appartement"
+    },
+    {
+     "mot": "Là, selon la plainte, il",
+     "type": "D5",
+     "source": "Selon la plainte, 10.12.2008",
+     "citation": "Tout ça n'est qu'un grand mensonge. En gros, une pyramide de Ponzi géante.",
+     "surligne": "une pyramide de Ponzi géante"
+    },
+    {
+     "mot": "Et encore : « Je suis",
+     "type": "D5",
+     "source": "Selon la plainte, 10.12.2008",
+     "citation": "Je suis fini. Je n'ai absolument plus rien.",
+     "surligne": "absolument plus rien"
+    },
+    {
+     "mot": "Il estime lui-même les pertes",
+     "type": "chiffre",
+     "valeur": 50,
+     "prefixe": "≥ ",
+     "unite": "milliards $",
+     "legende": "de pertes, selon sa propre estimation"
+    },
+    {
+     "mot": "Il lui reste, dit-il, deux",
+     "type": "chiffre",
+     "valeur": 300,
+     "prefixe": "200 à ",
+     "unite": "millions $",
+     "legende": "ce qu'il lui reste, dit-il"
+    },
+    {
+     "mot": "Il veut les distribuer à",
+     "type": "D2",
+     "titre": "Son plan",
+     "blocs": [
+      {
+       "t": "Distribuer",
+       "s": "employés, proches, amis",
+       "i": "billets"
+      },
+      {
+       "t": "Attendre",
+       "s": "une semaine",
+       "i": "calendrier"
+      },
+      {
+       "t": "Se rendre",
+       "i": "menottes"
+      }
+     ]
+    },
+    {
+     "mot": "Ils n'attendent pas. Dans l'après-midi",
+     "type": "C3",
+     "phrase": "Ils n'attendent pas."
+    },
+    {
+     "mot": "Le jour même, ils font",
+     "type": "mot",
+     "etiquette": "10.12.2008, le jour même",
+     "texte": "Déposition",
+     "note": "procureurs fédéraux et SEC"
+    },
+    {
+     "mot": "Et le soir, Madoff va",
+     "type": "mot",
+     "etiquette": "Le soir même",
+     "texte": "Fête de Noël",
+     "note": "le restaurant mexicain"
+    },
+    {
+     "mot": "Jeudi 11 décembre, au matin",
+     "type": "heure",
+     "heure": "11.12",
+     "date": "Jeudi 11 décembre 2008",
+     "lieu": "le FBI à sa porte"
+    },
+    {
+     "mot": "Il est arrêté le jour",
+     "type": "D3",
+     "icone": "menottes",
+     "legende": "arrêté le jour même"
+    },
+    {
+     "mot": "Il ressort sous caution, dix",
+     "type": "chiffre",
+     "valeur": 10,
+     "unite": "millions $",
+     "legende": "de caution, assigné à résidence"
+    },
+    {
+     "mot": "Devant son immeuble, les photographes",
+     "type": "photo",
+     "img": "images/traitees/bernard-madoff-under-house-arrest.jpg",
+     "legende": "Devant son immeuble",
+     "date": "Manhattan, assigné à résidence",
+     "mouvement": "gauche"
+    },
+    {
+     "mot": "Sur les derniers relevés, datés",
+     "type": "chiffre",
+     "valeur": 64.8,
+     "dec": 1,
+     "unite": "milliards $",
+     "legende": "sur les relevés du 30 novembre 2008"
+    },
+    {
+     "mot": "Mais l'argent réellement versé, et",
+     "type": "mot",
+     "etiquette": "Argent réellement versé",
+     "texte": "Bien plus faible"
+    },
+    {
+     "mot": "Environ dix-sept milliards et demi",
+     "type": "D2",
+     "titre": "L'argent réellement perdu",
+     "blocs": [
+      {
+       "t": "≈ 17,5 milliards $",
+       "s": "liquidateur et AP",
+       "i": "billets"
+      },
+      {
+       "t": "≈ 20 milliards $",
+       "s": "estimation récente du liquidateur",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "La différence, quarante-cinq milliards environ,",
+     "type": "chiffre",
+     "valeur": 45,
+     "prefixe": "≈ ",
+     "unite": "milliards $",
+     "legende": "de gains qui n'ont jamais existé"
+    },
+    {
+     "mot": "En 2010, un juge des",
+     "type": "D5",
+     "source": "Juge des faillites, 2010",
+     "citation": "Entièrement fictifs.",
+     "surligne": "Entièrement fictifs"
+    },
+    {
+     "mot": "Les victimes, elles, sont bien",
+     "type": "chiffre",
+     "valeur": 120,
+     "prefixe": "+ de ",
+     "unite": "pays",
+     "legende": "des dizaines de milliers de victimes"
+    },
+    {
+     "mot": "Deux grandes fondations, qui avaient",
+     "type": "mot",
+     "etiquette": "Décembre 2008",
+     "texte": "Deux fondations",
+     "note": "vont fermer"
+    },
+    {
+     "mot": "En Europe, plusieurs grandes banques",
+     "type": "D2",
+     "titre": "En Europe",
+     "blocs": [
+      {
+       "t": "Banques",
+       "s": "leurs clients",
+       "i": "colonnes"
+      },
+      {
+       "t": "Fonds proposés",
+       "s": "aux clients",
+       "i": "reseau"
+      },
+      {
+       "t": "Madoff",
+       "s": "des centaines de millions",
+       "i": "coffre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Cent cinquante ans",
+   "note": "150 ans",
+   "humeur": "grave",
+   "plans": [
+    {
+     "mot": "Bernard Madoff plaide coupable. Onze",
+     "type": "photo",
+     "img": "images/traitees/daniel-patrick-moynihan-u-s-courthouse-manhattan-n.jpg",
+     "legende": "Tribunal fédéral de Manhattan",
+     "date": "12 mars 2009",
+     "mouvement": "avant"
+    },
+    {
+     "mot": "fraude boursière, fraude postale, blanchiment",
+     "type": "D4",
+     "titre": "Onze chefs d'accusation",
+     "objets": [
+      {
+       "icone": "document",
+       "nom": "Fraude boursière"
+      },
+      {
+       "icone": "lettre",
+       "nom": "Fraude postale"
+      },
+      {
+       "icone": "billets",
+       "nom": "Blanchiment"
+      },
+      {
+       "icone": "balance",
+       "nom": "Parjure"
+      },
+      {
+       "icone": "document",
+       "nom": "Faux documents"
+      }
+     ]
+    },
+    {
+     "mot": "Il n'a passé aucun accord",
+     "type": "mot",
+     "etiquette": "12 mars 2009",
+     "texte": "Aucun accord",
+     "note": "avec le parquet"
+    },
+    {
+     "mot": "Le juge Denny Chin révoque",
+     "type": "D3",
+     "icone": "menottes",
+     "legende": "le juge Denny Chin révoque la caution"
+    },
+    {
+     "mot": "Dans sa déclaration, il dit",
+     "type": "D5",
+     "source": "Déclaration de Bernard Madoff, 12.03.2009",
+     "citation": "Je savais que ce que je faisais était mal, et même criminel.",
+     "surligne": "et même criminel"
+    },
+    {
+     "mot": "Il se dit profondément désolé",
+     "type": "mot",
+     "etiquette": "Au tribunal",
+     "texte": "Désolé et honteux",
+     "note": "dit-il"
+    },
+    {
+     "mot": "Il explique qu'il avait cru",
+     "type": "D3",
+     "icone": "chrono",
+     "legende": "il croyait que tout s'arrêterait vite"
+    },
+    {
+     "mot": "Le 26 juin, le juge",
+     "type": "chiffre",
+     "valeur": 170.8,
+     "dec": 1,
+     "unite": "milliards $",
+     "legende": "confisqués le 26 juin 2009"
+    },
+    {
+     "mot": "Ce n'est pas la somme",
+     "type": "mot",
+     "etiquette": "Confiscation",
+     "texte": "Pas la somme volée",
+     "note": "tout l'argent passé par la fraude"
+    },
+    {
+     "mot": "Le 29 juin 2009, la",
+     "type": "heure",
+     "heure": "29 juin",
+     "date": "2009",
+     "lieu": "la peine tombe"
+    },
+    {
+     "mot": "La défense demandait douze ans",
+     "type": "D2",
+     "titre": "Les demandes",
+     "blocs": [
+      {
+       "t": "12 ans",
+       "s": "la défense",
+       "i": "personne"
+      },
+      {
+       "t": "50 ans",
+       "s": "la probation",
+       "i": "document"
+      },
+      {
+       "t": "150 ans",
+       "s": "le juge Chin",
+       "i": "balance"
+      }
+     ]
+    },
+    {
+     "mot": "Le juge Chin prononce cent",
+     "type": "chiffre",
+     "valeur": 150,
+     "unite": "ans de prison",
+     "legende": "le maximum"
+    },
+    {
+     "mot": "Il qualifie la fraude d'«",
+     "type": "D5",
+     "source": "Juge Denny Chin, 29.06.2009",
+     "citation": "Extraordinairement maléfique.",
+     "surligne": "Extraordinairement maléfique"
+    },
+    {
+     "mot": "Madoff a soixante et onze",
+     "type": "photo",
+     "img": "images/traitees/bernardmadoff.jpg",
+     "c2": true,
+     "legende": "Bernard Madoff",
+     "date": "71 ans"
+    },
+    {
+     "mot": "Neuf victimes ont témoigné à",
+     "type": "chiffre",
+     "valeur": 9,
+     "unite": "victimes",
+     "legende": "ont témoigné à l'audience"
+    },
+    {
+     "mot": "Dans les affaires financières, les",
+     "type": "D4",
+     "titre": "Lettres de soutien",
+     "objets": [
+      {
+       "icone": "lettre",
+       "nom": "Proches",
+       "date": "aucune"
+      },
+      {
+       "icone": "lettre",
+       "nom": "Amis",
+       "date": "aucune"
+      },
+      {
+       "icone": "lettre",
+       "nom": "Collègues",
+       "date": "aucune"
+      }
+     ]
+    },
+    {
+     "mot": "L'absence d'un tel soutien",
+     "type": "D5",
+     "source": "Juge Denny Chin, 29.06.2009",
+     "citation": "L'absence d'un tel soutien en dit long.",
+     "surligne": "en dit long"
+    },
+    {
+     "mot": "Le 14 juillet 2009, il",
+     "type": "D6",
+     "titre": "14 juillet 2009",
+     "centre": [
+      -76.4,
+      38.5
+     ],
+     "zoom": 5000,
+     "points": [
+      {
+       "lon": -74.006,
+       "lat": 40.713,
+       "l": "Manhattan"
+      },
+      {
+       "lon": -78.75,
+       "lat": 36.14,
+       "l": "Butner",
+       "rouge": true
+      }
+     ],
+     "trajet": true,
+     "c4": {
+      "x": 50,
+      "y": 50
+     }
+    },
+    {
+     "mot": "Détenu numéro 61727-054",
+     "type": "photo",
+     "img": "images/traitees/butner-fci.jpg",
+     "legende": "Prison fédérale de Butner",
+     "date": "détenu n° 61727-054",
+     "mouvement": "droite"
+    },
+    {
+     "mot": "Son frère, directeur de la",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Son frère",
+     "statut": "condamné en 2012 à dix ans de prison"
+    },
+    {
+     "mot": "En 2014, cinq anciens employés",
+     "type": "frise",
+     "titre": "Les autres condamnés",
+     "evts": [
+      {
+       "t": "2012",
+       "l": "son frère, 10 ans"
+      },
+      {
+       "t": "2014",
+       "l": "cinq employés, 2 ans ½ à 10 ans"
+      },
+      {
+       "t": "2015",
+       "l": "mort du directeur financier"
+      }
+     ]
+    },
+    {
+     "mot": "Son directeur financier, qui avait",
+     "type": "mot",
+     "etiquette": "Directeur financier",
+     "texte": "Mort en 2015",
+     "note": "avant d'être condamné"
+    },
+    {
+     "mot": "Quant à l'auditeur chargé de",
+     "type": "D3",
+     "icone": "loupe",
+     "legende": "l'auditeur"
+    },
+    {
+     "mot": "Deux associés, dont un seul",
+     "type": "D4",
+     "titre": "Le cabinet d'audit",
+     "objets": [
+      {
+       "icone": "personne",
+       "nom": "Un associé",
+       "date": "en activité"
+      },
+      {
+       "icone": "personne",
+       "nom": "Un associé",
+       "date": "pas en activité"
+      },
+      {
+       "icone": "telephone",
+       "nom": "Une secrétaire",
+       "date": "à temps partiel"
+      }
+     ]
+    },
+    {
+     "mot": "Il plaide coupable, coopère, et",
+     "type": "mot",
+     "etiquette": "L'auditeur",
+     "texte": "1 an",
+     "note": "de détention à domicile"
+    },
+    {
+     "mot": "Ses deux fils, eux, qui",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 2,
+     "etiquette": "Ses deux fils",
+     "statut": "jamais poursuivis"
+    },
+    {
+     "mot": "En 2020, gravement malade des",
+     "type": "heure",
+     "heure": "2020",
+     "date": "Libération pour raisons humanitaires",
+     "lieu": "refusée par le juge Chin"
+    },
+    {
+     "mot": "Son intention, écrit-il, était qu'il",
+     "type": "C3",
+     "phrase": "Le reste de sa vie en prison."
+    },
+    {
+     "mot": "Bernard Madoff meurt le 14",
+     "type": "frise",
+     "titre": "Bernard Madoff",
+     "evts": [
+      {
+       "t": "1938",
+       "l": "naissance"
+      },
+      {
+       "t": "1960",
+       "l": "sa société"
+      },
+      {
+       "t": "2008",
+       "l": "arrestation"
+      },
+      {
+       "t": "2009",
+       "l": "150 ans"
+      },
+      {
+       "t": "2021",
+       "l": "mort à Butner, 82 ans"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La facture",
+   "note": "≈ 15,5 milliards",
+   "humeur": "ironie",
+   "plans": [
+    {
+     "mot": "Irving Picard, le cherche",
+     "type": "mot",
+     "etiquette": "Liquidateur depuis décembre 2008",
+     "texte": "Irving Picard",
+     "note": "toujours en poste"
+    },
+    {
+     "mot": "Fin novembre 2026, il avait",
+     "type": "chiffre",
+     "valeur": 15.5,
+     "dec": 1,
+     "prefixe": "≈ ",
+     "unite": "milliards $",
+     "legende": "récupérés ou obtenus par accord, fin novembre 2026"
+    },
+    {
+     "mot": "Auprès de banques, de fonds",
+     "type": "D4",
+     "titre": "Récupérés auprès de",
+     "objets": [
+      {
+       "icone": "colonnes",
+       "nom": "Banques"
+      },
+      {
+       "icone": "reseau",
+       "nom": "Fonds intermédiaires"
+      },
+      {
+       "icone": "personne",
+       "nom": "Clients",
+       "date": "retiré plus que versé"
+      }
+     ]
+    },
+    {
+     "mot": "En 2010, la succession d'un",
+     "type": "chiffre",
+     "valeur": 7.2,
+     "dec": 1,
+     "unite": "milliards $",
+     "legende": "rendus par une succession, 2010"
+    },
+    {
+     "mot": "La plus grosse confiscation de",
+     "type": "mot",
+     "etiquette": "Selon le parquet",
+     "texte": "Record",
+     "note": "de l'histoire des États-Unis"
+    },
+    {
+     "mot": "En 2014, la banque JPMorgan",
+     "type": "chiffre",
+     "valeur": 1.7,
+     "dec": 1,
+     "unite": "milliard $",
+     "legende": "JPMorgan Chase, 2014 : activité suspecte non signalée"
+    },
+    {
+     "mot": "Après dix-sept distributions, les clients",
+     "type": "chiffre",
+     "valeur": 72,
+     "prefixe": "≥ ",
+     "unite": "%",
+     "legende": "de leur mise rendue aux clients directs, après 17 distributions"
+    },
+    {
+     "mot": "Un second fonds, créé par",
+     "type": "D2",
+     "titre": "Deux circuits",
+     "blocs": [
+      {
+       "t": "Le liquidateur",
+       "s": "clients directs : ≥ 72 %",
+       "i": "balance"
+      },
+      {
+       "t": "Le fonds du ministère",
+       "s": "autres victimes : 93 %",
+       "i": "billets"
+      }
+     ]
+    },
+    {
+     "mot": "à quarante mille neuf cent",
+     "type": "chiffre",
+     "valeur": 40930,
+     "unite": "victimes",
+     "legende": "dans 127 pays — plus de 4,3 milliards $ versés"
+    },
+    {
+     "mot": "En moyenne, quatre-vingt-treize pour cent",
+     "type": "mot",
+     "etiquette": "En moyenne",
+     "texte": "93 %",
+     "note": "de leurs pertes"
+    },
+    {
+     "mot": "Ce fonds est dirigé par",
+     "type": "C1",
+     "pose": "buste",
+     "nombre": 1,
+     "etiquette": "Richard Breeden",
+     "statut": "ancien président de la SEC"
+    },
+    {
+     "mot": "L'institution qui était passée à",
+     "type": "D3",
+     "icone": "balance",
+     "legende": "l'institution passée à côté"
+    },
+    {
+     "mot": "En novembre 2009, les biens",
+     "type": "heure",
+     "heure": "2009",
+     "date": "Novembre 2009",
+     "lieu": "vente aux enchères, au profit des victimes"
+    },
+    {
+     "mot": "Sa veste de baseball des",
+     "type": "D4",
+     "titre": "Vente aux enchères, novembre 2009",
+     "objets": [
+      {
+       "icone": "gilet",
+       "nom": "Veste de baseball",
+       "date": "New York Mets"
+      },
+      {
+       "icone": "billets",
+       "nom": "Estimation",
+       "date": "720 $ au plus"
+      }
+     ]
+    },
+    {
+     "mot": "part pour quatorze mille cinq",
+     "type": "chiffre",
+     "valeur": 14500,
+     "de": 720,
+     "unite": "$",
+     "legende": "la seule chose de Madoff qui ait pris de la valeur"
+    },
+    {
+     "mot": "Le signal d'alerte n'était pas",
+     "type": "D2",
+     "titre": "Le signal d'alerte",
+     "blocs": [
+      {
+       "t": "Gagner beaucoup",
+       "s": "non",
+       "i": "billets"
+      },
+      {
+       "t": "Gagner tout le temps",
+       "s": "oui",
+       "i": "chrono"
+      }
+     ]
+    },
+    {
+     "mot": "Mois après mois. Année après",
+     "type": "C3",
+     "phrase": "Mois après mois. Année après année."
+    },
+    {
+     "mot": "Dès 2001, Markopolos écrivait que",
+     "type": "mot",
+     "etiquette": "Markopolos, 2001",
+     "texte": "Trop beaux",
+     "note": "pour être vrais"
+    },
+    {
+     "mot": "Un homme a eu besoin",
+     "type": "frise",
+     "titre": "Le doute",
+     "evts": [
+      {
+       "t": "5 minutes",
+       "l": "pour un doute"
+      },
+      {
+       "t": "16 ans",
+       "l": "de plaintes"
+      },
+      {
+       "t": "2008",
+       "l": "une crise mondiale"
+      }
+     ]
+    },
+    {
+     "mot": "Et c'est une crise mondiale",
+     "type": "D3",
+     "icone": "globe",
+     "legende": "la crise a fait le travail"
+    },
+    {
+     "mot": "Alors la prochaine fois qu'on",
+     "type": "mot",
+     "etiquette": "La prochaine fois",
+     "texte": "Jamais une mauvaise année ?",
+     "rouge": true
+    },
+    {
+     "mot": "pense au dix-septième étage du",
+     "type": "photo",
+     "img": "images/traitees/lipstick-building-august-2024.jpg",
+     "legende": "Lipstick Building",
+     "date": "17e étage",
+     "mouvement": "avant"
+    }
+   ]
+  }
+ ],
+ "short": {
+  "humeur": "tension",
+  "plans": [
+   {
+    "mot": "Soixante-cinq milliards de dollars",
+    "type": "chiffre",
+    "valeur": 65,
+    "unite": "milliards $",
+    "legende": "sans braquer une seule banque"
+   },
+   {
+    "mot": "Et la plupart n'ont jamais",
+    "type": "mot",
+    "etiquette": "Ces milliards",
+    "texte": "Jamais existé",
+    "rouge": true
+   },
+   {
+    "mot": "New York. Bernard Madoff est",
+    "type": "photo",
+    "img": "images/traitees/bernardmadoff.jpg",
+    "legende": "Bernard Madoff",
+    "date": "pilier de Wall Street",
+    "mouvement": "avant"
+   },
+   {
+    "mot": "Il a même présidé le",
+    "type": "mot",
+    "etiquette": "Nasdaq",
+    "texte": "Président du conseil"
+   },
+   {
+    "mot": "Ses clients ? Des banques,",
+    "type": "D4",
+    "titre": "Ses clients",
+    "objets": [
+     {
+      "icone": "colonnes",
+      "nom": "Banques"
+     },
+     {
+      "icone": "lettre",
+      "nom": "Fondations"
+     },
+     {
+      "icone": "personne",
+      "nom": "Particuliers"
+     }
+    ]
+   },
+   {
+    "mot": "Ce qu'il leur offre :",
+    "type": "chiffre",
+    "valeur": 4,
+    "unite": "mois de pertes",
+    "legende": "sur 139"
+   },
+   {
+    "mot": "Son secret ? Au tribunal,",
+    "type": "D3",
+    "icone": "coffre",
+    "legende": "il n'a jamais investi l'argent"
+   },
+   {
+    "mot": "Quand un client retire, il",
+    "type": "mot",
+    "etiquette": "Pyramide de Ponzi",
+    "texte": "L'argent des autres"
+   },
+   {
+    "mot": "En 2000, un analyste de",
+    "type": "C1",
+    "pose": "buste",
+    "nombre": 1,
+    "etiquette": "Harry Markopolos",
+    "statut": "analyste, Boston"
+   },
+   {
+    "mot": "Il recommence en 2001. Puis",
+    "type": "D5",
+    "source": "Mémo de Harry Markopolos, 2005",
+    "citation": "Le plus grand fonds spéculatif du monde est une fraude",
+    "surligne": "est une fraude"
+   },
+   {
+    "mot": "Et en 2006, Madoff témoigne",
+    "type": "heure",
+    "heure": "2006",
+    "date": "19 mai 2006",
+    "lieu": "devant la SEC"
+   },
+   {
+    "mot": "Il est persuadé que c'est",
+    "type": "D5",
+    "source": "Rapport de l'inspecteur général de la SEC",
+    "citation": "J'ai cru que c'était la fin.",
+    "surligne": "c'était la fin",
+    "resume": true
+   },
+   {
+    "mot": "Ce n'est jamais arrivé",
+    "type": "C3",
+    "phrase": "Ce n'est jamais arrivé."
+   }
+  ]
+ }
+}
