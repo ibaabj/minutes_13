@@ -20,7 +20,7 @@ Licences acceptées : domaine public, CC0, CC BY, CC BY-SA (toutes versions). To
 Les originaux sont rangés dans medias/images/originaux/ ou medias/videos/originaux/ ; traitement.py écrit les
 versions traitées à côté. credits.csv et credits-description.txt sont mis à jour à chaque prise.
 """
-import argparse, csv, html, json, os, re, sys, time, urllib.parse, urllib.request, urllib.error
+import argparse, csv, html, json, os, re, shutil, sys, time, urllib.parse, urllib.request, urllib.error
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -431,6 +431,26 @@ def prendre(ep, ident, nom):
     if not c['accepte']:
         sys.exit(f"Refusé : licence « {c['licence']} » non acceptée (section 6).")
     typ = c.get('type', 'image')
+    arrive = next(iter(sorted((RACINE / 'arrivee' / ep.name).glob(f'{nom}.*'))), None)
+    if arrive:   # fichier téléchargé à la main (navigateur) : voir arrivee/A-TELECHARGER.md
+        dossier = ep / 'medias' / ('videos' if typ == 'video' else 'images') / 'originaux'; dossier.mkdir(parents=True, exist_ok=True)
+        dest = dossier / f'{nom}{arrive.suffix.lower()}'
+        shutil.move(str(arrive), dest)
+        modif = 'aucune (original)'
+        if typ == 'video':
+            modif = 'aucune (transcodage WebM de Wikimedia)' if dest.suffix == '.webm' and 'commons' in c.get('url_source', '') else modif
+        else:
+            try:
+                from PIL import Image
+                w = Image.open(dest).width; w0 = int(str(c.get('taille', '0x0')).split('x')[0] or 0)
+                if w0 and w < w0:
+                    modif = f'aucune (vignette Wikimedia standard de {w} px de large)'
+            except Exception:  # noqa: BLE001
+                pass
+        rel = dest.relative_to(ep / 'medias').as_posix()
+        ecrire_credit(ep, {'fichier': rel, 'titre': c['titre'], 'auteur': c['auteur'], 'url_source': c['url_source'],
+                           'licence': c['licence'], 'url_licence': c['url_licence'], 'modifications': modif})
+        return print(f'{dest} (arrivé à la main, {dest.stat().st_size // 1024} Ko) — {c["licence"]} — crédit ajouté')
     url = c['url_media'] or (fichier_archive(ident.split(':', 1)[1], typ) if ident.startswith('archive:') else '')
     if not url:
         sys.exit('Pas d\'URL de média.')

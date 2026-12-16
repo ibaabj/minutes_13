@@ -27,3 +27,6 @@ episodes/*/export/mix*.wav
 # voix off (publiées en pré-version GitHub « voix-rNN », pas dans git)
 episodes/*/voix/*.mp3
 episodes/*/voix/test/
+
+# fichiers téléchargés à la main (navigateur) en attente de traitement : voir arrivee/A-TELECHARGER.md
+!arrivee/*/*.webm

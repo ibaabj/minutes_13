@@ -1,5 +1,6 @@
 # Minutes 13 — collecte des médias libres (Commons, Openverse, Library of Congress, Internet Archive) sur GitHub Actions.
-# Déclenchement : pousser un episodes/NN-slug/medias/demande.json (voir outils/medias_demande.py), ou lancer à la main.
+# Déclenchement : pousser un episodes/NN-slug/medias/demande.json (voir outils/medias_demande.py), ou des fichiers
+# téléchargés à la main dans arrivee/NN-slug/ (voir arrivee/A-TELECHARGER.md), ou lancer à la main.
 # Un job par épisode qui a encore du travail (chaque machine a sa propre adresse IP, donc ses propres limites de débit).
 # Dans chaque épisode : d'abord les médias choisis (« prendre »), puis les nouvelles recherches (« chercher »).
 # Le résultat (candidats.json, planches d'aperçus, originaux, versions traitées, credits.csv) est commité sur la branche.
@@ -7,7 +8,7 @@ name: Collecter les médias
 
 on:
   push:
-    paths: ['episodes/*/medias/demande.json']
+    paths: ['episodes/*/medias/demande.json', 'arrivee/*/**']
   workflow_dispatch:
     inputs:
       prendre_seulement:
@@ -88,6 +89,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add episodes/${{ matrix.ep }}/medias
+          git add -A arrivee 2>/dev/null || true   # fichiers arrivés à la main, déplacés dans l'épisode
           git diff --cached --quiet && { echo "Rien de nouveau"; exit 0; }
           git commit -q -m "Médias collectés : ${{ matrix.ep }} (workflow ${{ github.run_number }})"
           for i in 1 2 3 4 5 6; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((RANDOM % 20 + 10)); done
