@@ -6,7 +6,7 @@
 - [x] VALIDATION 1 accordée le 15/12/2026 (« validé 02 à 10 ») ; titre retenu : celui proposé dans validation/validation1-lot-02-07.md
 - [ ] D. Voix
 - [ ] E. Storyboard
-- [ ] VALIDATION 2
+- [x] VALIDATION 2 accordée le 16/12/2026 (« oui fais ce qui est bon, compile ce qu'il faut … je veux les 10 vidéos à la fin »)
 - [ ] F. Médias libres
 - [ ] G. Reconstitutions
 - [ ] H. Animation

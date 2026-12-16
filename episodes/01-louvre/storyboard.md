@@ -21,7 +21,7 @@ _0:02.9 → 1:07.7 · fond papier_
 | 3 | 0:11.2 | 3.8 s (2 plans) | Disons que tu es agent de surveillance au Louvre ce matin-là. | Photo : Musée du Louvre | mouvement lent + gros plan | ✔ images/traitees/louvre-pyramide.jpg | Archive photo |
 | 4 | 0:15.0 | 1.9 s | Les premiers visiteurs entrent. | Photo : Le Louvre | mouvement lent | ✔ images/traitees/louvre-grande-galerie.jpg | Archive photo |
 | 5 | 0:16.9 | 5.4 s (2 plans) | Certains filent vers la Joconde. D'autres prennent leur temps. Une journée comme les autres. | Photo : La Joconde | mouvement lent + gros plan | ✔ images/traitees/joconde.jpg | Archive photo |
-| 6 | 0:22.4 | 5.7 s (2 plans) | Sauf que dehors, côté Seine, un camion vient de se mettre en place au pied de la façade. | Extrait vidéo : La Seine, au pont des Arts | poussée légère + gros plan | ✔ videos/traitees/seine-louvre-2022 | Archive vidéo |
+| 6 | 0:22.4 | 5.7 s (2 plans) | Sauf que dehors, côté Seine, un camion vient de se mettre en place au pied de la façade. | Photo : Le Louvre, côté Seine | mouvement lent + gros plan | ✔ images/traitees/facade-louvre-seine.jpg | Archive photo |
 | 7 | 0:28.0 | 4.6 s (2 plans) | Un camion avec une nacelle, une plateforme qui monte le long des murs. | Mot clé : « Camion-nacelle » + note « plateforme qui monte » | poussée lente + gros plan | — | Doc. mot clé |
 | 8 | 0:32.7 | 8.1 s (3 plans) | À bord, deux hommes en gilets de chantier. À Paris, des ouvriers devant un monument, c'est presque du mobilier urbain. | Silhouette (2) : Deux hommes — en gilets de chantier | poussée lente + gros plan | — | C1 |
 | 9 | 0:40.7 | 2.9 s | Vers neuf heures trente, la nacelle monte. | Heure : 9 h 30 (19.10.2025) — la nacelle monte | poussée vers le cadran | — | Doc. heure |

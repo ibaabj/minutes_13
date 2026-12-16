@@ -41,11 +41,12 @@
      "date": "Léonard de Vinci"
     },
     {
-     "type": "video",
+     "type": "photo",
      "mot": "Sauf que dehors",
-     "dossier": "videos/traitees/seine-louvre-2022",
-     "legende": "La Seine, au pont des Arts",
-     "date": "images d'archives"
+     "img": "images/traitees/facade-louvre-seine.jpg",
+     "legende": "Le Louvre, côté Seine",
+     "date": "quai François-Mitterrand",
+     "mouvement": "avant"
     },
     {
      "mot": "Un camion avec une nacelle",

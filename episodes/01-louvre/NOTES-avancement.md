@@ -6,7 +6,7 @@
 - [x] VALIDATION 1 accordée le 15/12/2026 (« si c'est bon et que les sources sont bien vérifiées ») ; vérification finale : grille de 2003 et « trente secondes » relues dans le compte rendu n° 42 de l'AN, formulations ajustées
 - [ ] D. Voix
 - [ ] E. Storyboard
-- [ ] VALIDATION 2
+- [x] VALIDATION 2 accordée le 16/12/2026 (« oui fais ce qui est bon, compile ce qu'il faut … je veux les 10 vidéos à la fin »)
 - [ ] F. Médias libres
 - [ ] G. Reconstitutions
 - [ ] H. Animation
@@ -30,3 +30,6 @@ Ces mesures disent si la balise change le rendu, pas si l'intention est réussie
 ## Extraits vidéo — 16/12/2026
 - Ajoutés au storyboard à la demande « compiler avec videos » : seine-louvre-2022 (« Sauf que dehors »), galerie-apollon-video (« À l'intérieur, il y a des visiteurs »)
 - Images récentes légendées « images récentes » quand elles illustrent un moment passé ; aucune source TV, YouTube ou IA.
+
+## Choix du 16/12/2026
+- Plan de 0:22 (« Sauf que dehors… au pied de la façade ») : photo facade-louvre-seine (quai François-Mitterrand) à la place de l'extrait de la Seine au pont des Arts, qui montrait la rive d'en face. Choix validé par l'utilisateur. L'extrait seine-louvre-2022 reste dans medias/ mais n'est plus utilisé.

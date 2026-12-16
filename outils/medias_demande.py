@@ -138,6 +138,17 @@ def main():
             fait['chercher'].append(cle)
         fait_f.write_text(json.dumps(fait, ensure_ascii=False, indent=1))
     print(f'\n{ep} : {len(fait["chercher"])} recherches faites, {len(fait["prendre"])} médias pris, {echecs_total} échecs à retenter')
+    # Échec visible (job rouge) si un média choisi n'est pas traité ou si un fichier attend encore dans arrivee/ :
+    # l'étape de commit du workflow tourne quand même (if: always()), donc le travail fait est gardé.
+    faits = set(fait['prendre']) | set(fait.get('refuses', []))
+    non_traites = [r['nom'] for r in dem.get('prendre', []) if r['nom'] not in faits]
+    restes = sorted(f.name for f in (OUTILS.parent / 'arrivee' / ep.name).glob('*')) if (OUTILS.parent / 'arrivee' / ep.name).is_dir() else []
+    if non_traites or restes:
+        if non_traites:
+            print(f'::error::{ep.name} : {len(non_traites)} média(s) choisi(s) non traité(s) : {", ".join(non_traites)}')
+        if restes:
+            print(f'::error::{ep.name} : fichier(s) encore dans arrivee/{ep.name}/ : {", ".join(restes)}')
+        sys.exit(1)
 
 
 if __name__ == '__main__':
