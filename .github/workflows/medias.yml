@@ -69,7 +69,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: for i in 1 2 3; do sudo apt-get update -qq || true; sudo apt-get install -y -qq ffmpeg && break; sleep 20; done; command -v ffmpeg   # un dépôt tiers en panne (ex. packages.microsoft.com 403) ne doit pas bloquer
       - run: pip install -q numpy scipy pillow rembg onnxruntime
       - name: Cache du modèle de détourage
         uses: actions/cache@v4
