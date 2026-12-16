@@ -32,6 +32,7 @@ jobs:
       - id: liste
         env:
           MEDIAS_PRENDRE_SEULEMENT: ${{ github.event.inputs.prendre_seulement || '1' }}
+          WIKIMEDIA_CONTACT: ${{ vars.WIKIMEDIA_CONTACT || secrets.WIKIMEDIA_CONTACT }}
         run: |
           python3 - <<'EOF'
           import json, os
@@ -60,7 +61,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      max-parallel: 2      # Wikimedia limite le débit par plage d'adresses : 6 jobs simultanés déclenchaient des HTTP 429 en rafale
+      max-parallel: 1      # Wikimedia : 2 connexions au plus en tout (politique robots) ; 1 job à la fois
       matrix:
         ep: ${{ fromJson(needs.preparer.outputs.episodes) }}
     steps:
@@ -78,6 +79,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           EUROPEANA_API_KEY: ${{ secrets.EUROPEANA_API_KEY }}
           NARA_API_KEY: ${{ secrets.NARA_API_KEY }}
+          WIKIMEDIA_CONTACT: ${{ vars.WIKIMEDIA_CONTACT || secrets.WIKIMEDIA_CONTACT }}
           MEDIAS_PRENDRE_SEULEMENT: ${{ github.event.inputs.prendre_seulement || '1' }}
         run: python outils/medias_demande.py episodes/${{ matrix.ep }}
       - name: Commit des médias

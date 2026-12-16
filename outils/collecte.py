@@ -42,10 +42,19 @@ def env(k):
     return ''
 
 
+# Politique User-Agent de Wikimedia (https://w.wiki/4wJS) : nom/version (contact) bibliothèque/version.
+# Le contact (e-mail ou site) vient de WIKIMEDIA_CONTACT (.env ou variable du dépôt), jamais écrit en dur ici.
+CONTACT_WIKIMEDIA = env('WIKIMEDIA_CONTACT')
+UA_WIKIMEDIA = f'Minutes13MediaBot/1.1 ({CONTACT_WIKIMEDIA}) Python-urllib/{sys.version_info.major}.{sys.version_info.minor}'
+
+
 def get(url, params=None, essais=3, brut=False, headers=None):
     if params:
         url += ('&' if '?' in url else '?') + urllib.parse.urlencode(params)
-    h = {'User-Agent': UA, 'Accept': '*/*' if brut else 'application/json'}
+    if 'wikimedia.org' in url and not CONTACT_WIKIMEDIA:
+        raise RuntimeError('WIKIMEDIA_CONTACT absent : la politique User-Agent de Wikimedia exige un contact '
+                           '(e-mail ou site web). Renseigne-le dans .env ou en variable du dépôt, puis relance.')
+    h = {'User-Agent': UA_WIKIMEDIA if 'wikimedia.org' in url else UA, 'Accept': '*/*' if brut else 'application/json'}
     h.update(headers or {})
     for n in range(essais + 1):
         try:
