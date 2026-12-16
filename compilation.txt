@@ -1,3 +1,4 @@
 # Épisodes à compiler sur GitHub Actions (un dossier par ligne, sans le préfixe episodes/).
 # Modifier ce fichier et pousser lance .github/workflows/compiler.yml.
 # Un épisode n'est compilé que si NOTES-avancement.md coche la VALIDATION 1 et la VALIDATION 2 (ou « mode autonome »).
+07-cooper

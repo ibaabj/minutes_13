@@ -67,7 +67,7 @@ Présomption d'innocence : Carlos Ghosn est « accusé », « poursuivi », « p
 | 20 mai 2020, arrestation des Taylor dans le Massachusetts par les U.S. Marshals. | F36 |
 | Extradition contestée, perdue ; remis au Japon en mars 2021 après dix mois. | F37 |
 | Plaidoyers de culpabilité ; 19 juillet 2021 : 2 ans et 1 an 8 mois ; réquisitions 2 ans 10 mois et 2 ans 6 mois ; mobile financier ; détention américaine non déduite. | F38 |
-| Citations du juge. | F39 |
+| Citations du juge. La seconde n'a qu'une source (S05) : attribuée à l'oral (« selon Al Jazeera », ajouté le 16/12/2026) et à l'écran. | F39 |
 | Transfert fin octobre 2022, libération en novembre ; environ 20 mois ; « n'avoir couvert que leurs frais ». | F40, F53 |
 
 ### Verdict

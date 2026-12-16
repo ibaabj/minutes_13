@@ -1,8 +1,5 @@
 # Épisodes dont la voix off est à générer (un dossier par ligne). Modifier ce fichier et pousser lance .github/workflows/voix.yml.
 # Seuls les épisodes dont NOTES-avancement.md coche la VALIDATION 1 sont traités.
 # 2026-12-16 : retouche des morceaux sautés (voix/retouches.json), un appel Fish par morceau
-02-lustig
-03-madoff
-06-hushpuppi
-09-joconde
-10-alcatraz
+# 2026-12-16 : 04-ghosn, morceau 46 (attribution « selon Al Jazeera »)
+04-ghosn

@@ -41,13 +41,15 @@ def retoucher(ep: Path, tag: str) -> int:
     a_faire = retouches(ep)
     sauve = ep / 'voix' / '_retouche'; sauve.mkdir(exist_ok=True)
     texte = {'voix': 'script.txt', 'voix-short': 'short.txt'}
-    for nom, ids in a_faire.items():
+    # chaque voix est reconstruite : morceaux listés + morceaux dont le texte a changé régénérés, les autres découpés
+    for nom in texte:
+        ids = a_faire.get(nom, [])
         mp3, mj = ep / 'voix' / f'{nom}.mp3', ep / 'voix' / f'{nom}.morceaux.json'
         shutil.copy(mp3, sauve / f'{nom}.mp3'); shutil.copy(mj, sauve / f'{nom}.morceaux.json')
         M = json.loads(mj.read_text(encoding='utf-8'))
         cmd = [sys.executable, str(Path(__file__).parent / 'fish_tts.py'), str(ep / texte[nom]), '--out', str(mp3),
                '--avant', str(M.get('avant_s', 0)), '--apres', str(M.get('apres_s', 0)),
-               '--reprendre-de', str(sauve / f'{nom}.mp3'), '--regenerer', ','.join(map(str, ids))]
+               '--reprendre-de', str(sauve / f'{nom}.mp3')] + (['--regenerer', ','.join(map(str, ids))] if ids else [])
         print(' '.join(cmd[1:]), flush=True)
         if subprocess.run(cmd).returncode != 0:
             return 1
@@ -77,10 +79,9 @@ def main():
     if not src.exists():
         print(f'{n} : aucune voix publiée notée ({src} absent)'); return 1
     s = json.loads(src.read_text(encoding='utf-8'))
-    if s.get('empreinte') != empreinte(ep):
-        print(f'{n} : le texte a changé depuis {s.get("release")} : nouvelle génération nécessaire'); return 1
     if not (ep / 'voix' / 'voix.morceaux.json').exists():
         print(f'{n} : voix.morceaux.json absent : nouvelle génération nécessaire'); return 1
+    change = s.get('empreinte') != empreinte(ep)
     with tempfile.TemporaryDirectory() as d:
         for local, distant in s['fichiers'].items():
             r = subprocess.run(['gh', 'release', 'download', s['release'], '-p', distant, '-D', d, '--clobber'],
@@ -88,6 +89,9 @@ def main():
             if r.returncode != 0 or not (Path(d) / distant).exists():
                 print(f'{n} : {distant} introuvable dans {s["release"]} ({r.stderr.strip()[:200]})'); return 1
             shutil.move(str(Path(d) / distant), ep / 'voix' / local)
+    if change:
+        # texte modifié : seuls les morceaux dont le texte envoyé a changé seront régénérés (--retoucher)
+        print(f'{n} : le texte a changé depuis {s.get("release")} : retouche des morceaux modifiés'); return 2
     print(f'{n} : voix reprise de {s["release"]} (texte inchangé, aucun appel Fish)')
     if retouches(ep) != s.get('retouches', {}):
         print(f'{n} : morceaux à régénérer : {retouches(ep)} (voix/retouches.json)'); return 2
