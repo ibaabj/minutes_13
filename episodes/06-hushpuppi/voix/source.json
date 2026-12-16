@@ -1,6 +1,6 @@
 {
- "release": "voix-r5",
- "run": "49751408189",
+ "release": "voix-r6",
+ "run": "49753212605",
  "empreinte": "02f80056304ce9e860efe4ea358d664f81e91a87bec2929354e5cba356d6b838",
  "fichiers": {
   "voix.mp3": "06-hushpuppi-voix.mp3",
@@ -8,6 +8,9 @@
  },
  "retouches": {
   "voix": [
+   9
+  ],
+  "egaliser:voix": [
    9
   ]
  }

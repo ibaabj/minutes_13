@@ -1,6 +1,6 @@
 # Réécoute automatique — voix-short.mp3
 
-Mots du script retrouvés dans la transcription : 150/153 (98.0%). Seuil par morceau : 85%.
+Mots du script retrouvés dans la transcription : 148/153 (96.7%). Seuil par morceau : 85%.
 
 Morceaux à vérifier à l'oreille puis régénérer : aucun
 
@@ -8,7 +8,7 @@ Morceaux à vérifier à l'oreille puis régénérer : aucun
 
 | Morceau | Partie | Mots retrouvés | État | Écarts (script → entendu) |
 |---|---|---|---|---|
-| 4 | 1 | 97% | ok | « charger » → « charg » |
+| 3 | 1 | 100% | ok | « ∅ » → « le » |
+| 4 | 1 | 91% | ok | « le » → « ∅ »<br>« charger » → « charg »<br>« ghosn » → « gon » |
 | 5 | 1 | 93% | ok | « extrad » → « extrat » |
-| 7 | 1 | 100% | ok | « ∅ » → « le » |
-| 8 | 1 | 86% | ok | « le » → « ∅ » |
+| 8 | 1 | 86% | ok | « est » → « et » |
